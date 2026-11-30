@@ -7,25 +7,26 @@
 ## 🔦 Today's Most Interesting Insights
 
 **MEMORANDUM**
-
 **TO:** Investment Committee
 **FROM:** Senior Economist
-**DATE:** November 23, 2026
-**RE:** Analysis of Recent Federal Reserve District Research
+**DATE:** November 30, 2026
+**SUBJECT:** Analysis of Recent Federal Reserve District Research
 
-I have reviewed the latest research cycle from the Fed districts. While some entries are purely methodological, several papers provide critical signals regarding structural labor constraints and systemic risk. Here are the most analytically significant takeaways:
+I have reviewed the latest research outputs from the regional banks. While some entries are methodological, there are critical signals regarding structural labor constraints and systemic risk that we must integrate into our current models.
 
-1. **[NY] Foreign Trends and U.S. Labor Force Dynamics:** The research highlights a precarious convergence of near-zero working-age population growth and declining net immigration. This suggests a structural shift toward a permanent labor shortage, which will likely sustain upward pressure on nominal wages and constrain potential GDP growth regardless of monetary policy.
+1. **[NY] What Do Foreign Trends Tell Us About Future U.S. Labor Force Dynamics?**
+The research highlights a critical inflection point: the U.S. working-age population growth has stalled due to a sharp decline in net immigration. This suggests a structural shift toward a permanent labor shortage, which will likely sustain upward pressure on nominal wages and constrain potential GDP growth regardless of Fed policy.
 
-2. **[NY] Worker Predictions on Job Finding/Loss:** This analysis suggests a decoupling between aggregate labor statistics and individual worker perceptions. If workers are miscalculating their employment probabilities, we may see unexpected volatility in consumer spending and "precautionary saving" behaviors that defy standard macroeconomic models.
+2. **[NY] Has U.S. Monetary Policy Really Improved? A 150‑Year Perspective**
+This paper challenges the "Great Moderation" narrative, questioning whether modern policy success is due to institutional skill or simply more favorable exogenous conditions. If the latter is true, the Fed may be overestimating its ability to "fine-tune" the economy, increasing the risk of policy errors in the current volatile regime.
 
-3. **[NY] 150-Year Perspective on Monetary Policy:** This provocative piece questions whether the "Great Moderation" was a result of superior policy or simply favorable exogenous conditions. If the Fed’s perceived mastery of the business cycle is largely a product of luck, we should apply a higher risk premium to current forward guidance and expect more policy errors in the current volatile regime.
+3. **[NY] How Do Banking Supervisors Deal with Failing Banks?**
+The findings suggest that bank failures often stem from supervisory gaps in identifying and disciplining distressed institutions. This implies that "hidden" systemic risks may persist in the banking sector despite apparent regulatory compliance, necessitating a more cautious approach to financial sector valuations.
 
-4. **[NY] Banking Supervision and Failing Banks:** The findings indicate that bank failures are often a failure of the supervisory process rather than sudden market shocks. This implies that "hidden" systemic risks may be more prevalent than reported, suggesting we should maintain a defensive posture on regional banking exposures.
+4. **[NY] Can Workers Predict Job Finding and Job Loss?**
+The analysis indicates a disconnect between individual worker perceptions and aggregate labor statistics. This divergence can lead to "sticky" wage expectations and misaligned consumer spending patterns, as workers may ignore macro headwinds until unemployment spikes, potentially delaying the transmission of monetary tightening.
 
-5. **[STL] Risky College Admissions and Talent Misallocation:** While focused on education, this addresses the long-term efficiency of human capital allocation. Misallocation of talent at the entry level creates a drag on total factor productivity (TFP), limiting the economy's ability to grow out of debt through innovation.
-
-**Synthesis:** The overarching theme is a transition from a period of "lucky" stability to one of structural fragility, characterized by a shrinking labor supply and potential supervisory blind spots. We should pivot our models to account for higher structural inflation and increased systemic volatility in the financial sector.
+**Synthesis:** The overarching theme is a transition from a period of abundance (labor and stability) to one of structural scarcity and institutional uncertainty. We should pivot our outlook to account for higher structural inflation driven by labor demographics and a higher probability of "black swan" banking events due to supervisory blind spots.
 
 ---
 
