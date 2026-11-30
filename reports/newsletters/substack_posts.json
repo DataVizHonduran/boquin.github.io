@@ -1,6 +1,18 @@
 {
   "junkbondinvestor.substack.com": [
     {
+      "title": "Credit Weekly: Record AI CDS, Read Carefully",
+      "url": "https://www.junkbondinvestor.com/p/credit-weekly-record-ai-cds-read",
+      "date": "2026-11-29",
+      "description": "Protection costs are flashing red but the bonds don&#8217;t always agree."
+    },
+    {
+      "title": "Where the AI Credit Crunch Shows Up First",
+      "url": "https://www.junkbondinvestor.com/p/where-the-ai-credit-crunch-shows",
+      "date": "2026-11-25",
+      "description": "An interview on mid-market neocloud financing, rising deposits and the GPU rental rates lenders are counting on"
+    },
+    {
       "title": "Credit Weekly: A Goldilocks Slowdown",
       "url": "https://www.junkbondinvestor.com/p/credit-weekly-a-goldilocks-slowdown",
       "date": "2026-11-22",
@@ -17,18 +29,6 @@
       "url": "https://www.junkbondinvestor.com/p/credit-weekly-4-things-credit-investors",
       "date": "2026-11-16",
       "description": "Nearly $1tn of commitments, plenty of cash, and contracts that bind it very differently"
-    },
-    {
-      "title": "CoreWeave ($CRWV): What Do You Have to Believe? (Part 3)",
-      "url": "https://www.junkbondinvestor.com/p/coreweave-crwv-what-do-you-have-to",
-      "date": "2026-11-11",
-      "description": "The economics of a GPU, the value of a second contract, and how I&#8217;m thinking about the unsecured notes"
-    },
-    {
-      "title": "Credit Weekly: Who Funds the Delay?",
-      "url": "https://www.junkbondinvestor.com/p/credit-weekly-who-funds-the-delay",
-      "date": "2026-11-09",
-      "description": "Why the midterm backlash is a funding problem for data center developers and a mixed picture for their bondholders"
     }
   ],
   "www.semianalysis.com": [
@@ -99,6 +99,12 @@
   "hfiresearch.substack.com": [],
   "www.notboring.co": [
     {
+      "title": "Weekly Dose of Optimism #221",
+      "url": "https://www.notboring.co/p/weekly-dose-of-optimism-221",
+      "date": "2026-11-27",
+      "description": "Riemann and quantum gravity, Elonverse Bonus, BAAJA, Hadrian SF, Capable, Pig Kidney + Extra Doses"
+    },
+    {
       "title": "Weekly Dose of Optimism #220",
       "url": "https://www.notboring.co/p/weekly-dose-of-optimism-220",
       "date": "2026-11-20",
@@ -121,12 +127,6 @@
       "url": "https://www.notboring.co/p/weekly-dose-of-optimism-218",
       "date": "2026-11-06",
       "description": "Plasmid DNA Immunotherapy, Zipline, DREADDs, NOM4D, Reincarnation + Extra Doses"
-    },
-    {
-      "title": "Weekly Dose of Optimism #217",
-      "url": "https://www.notboring.co/p/weekly-dose-of-optimism-217",
-      "date": "2026-10-30",
-      "description": "Anduril BlueChip, OpenAI Science, Anthropic Drugs, Robot Brain Surgery, Readwise Books, Reta, Neuralink VOICE + Extra Doses"
     }
   ],
   "macrocreditthinking.substack.com": [
@@ -163,6 +163,12 @@
   ],
   "macromostly.substack.com": [
     {
+      "title": "High Frequency Labor Market Indicators (11/25)",
+      "url": "https://macromostly.substack.com/p/high-frequency-labor-market-indicators-581",
+      "date": "2026-11-26",
+      "description": "The Slow Labor Market Recovery Keeps Grinding Along"
+    },
+    {
       "title": "High Frequency Labor Market Indicators (11/19)",
       "url": "https://macromostly.substack.com/p/high-frequency-labor-market-indicators-4ee",
       "date": "2026-11-20",
@@ -185,15 +191,15 @@
       "url": "https://macromostly.substack.com/p/i-called-this-labor-market-nerdvana",
       "date": "2026-11-06",
       "description": "A recording from Guy Berger and Kathryn Anne Edwards's live video"
-    },
-    {
-      "title": "High Frequency Labor Market Indicators (11/05)",
-      "url": "https://macromostly.substack.com/p/high-frequency-labor-market-indicators-242",
-      "date": "2026-11-06",
-      "description": "Alternative and High-Frequency Data Slowed Over the Past Month"
     }
   ],
   "rupakghose.substack.com": [
+    {
+      "title": "Citadel Securities revenue growth slows",
+      "url": "https://rupakghose.substack.com/p/citadel-securities-revenue-growth",
+      "date": "2026-11-25",
+      "description": "Q3 2026 growth lags Virtu and bank trading desks after period of outperformance"
+    },
     {
       "title": "Are multi-manager hedge funds too diversified?",
       "url": "https://rupakghose.substack.com/p/are-multi-manager-hedge-funds-too",
@@ -217,15 +223,27 @@
       "url": "https://rupakghose.substack.com/p/citadel-keeps-winning-while-walleye",
       "date": "2026-11-04",
       "description": "Two ends of the multi-manager world"
-    },
-    {
-      "title": "Is the hedge fund industry too large?",
-      "url": "https://rupakghose.substack.com/p/is-the-hedge-fund-industry-too-large",
-      "date": "2026-10-30",
-      "description": "Age old question of alpha generation vs asset gathering"
     }
   ],
   "www.newcomer.co": [
+    {
+      "title": "SCOOP: Benchmark to Back Overland & Bindwell in New Defense & Bio Deals",
+      "url": "https://www.newcomer.co/p/scoop-benchmark-to-back-overland",
+      "date": "2026-11-27",
+      "description": "The venerable VC had hit a rough patch but is now on a roll"
+    },
+    {
+      "title": "VC Funding Keeps Flowing as Nvidia Whiplash & Market Gyrations Shadow the AI Boom",
+      "url": "https://www.newcomer.co/p/vc-funding-keeps-flowing-as-nvidia",
+      "date": "2026-11-25",
+      "description": "Plus, the trouble with Jensen Huang&#8217;s reinstatement & the math world splits over a landmark AI achievement"
+    },
+    {
+      "title": "SCOOP: AI Search Platform Exa in Talks to Raise Fresh Funds at Around a $7 Billion Valuation",
+      "url": "https://www.newcomer.co/p/scoop-ai-search-platform-exa-in-talks",
+      "date": "2026-11-24",
+      "description": "Menlo Ventures is set to lead the Series D round"
+    },
     {
       "title": "After Anthropic Euphoria, Nvidia, AMD & the Broader Market Offer a Harsh Reality Check",
       "url": "https://www.newcomer.co/p/after-anthropic-euphoria-nvidia-amd",
@@ -237,27 +255,21 @@
       "url": "https://www.newcomer.co/p/anthropic-broke-all-the-startup-rules",
       "date": "2026-11-19",
       "description": "IPO enthusiasm sweeps Wall Street & revives the AI trade (for today)"
-    },
-    {
-      "title": "13 Videos from CVAI: Igor Babuschkin, Ryan Daniels, Guillermo Rauch & More",
-      "url": "https://www.newcomer.co/p/13-videos-from-cvai-igor-babuschkin",
-      "date": "2026-11-17",
-      "description": "See the onstage conversations from the Cerebral Valley AI Summit"
-    },
-    {
-      "title": "The Top Takes from Newcomer\u2019s Cerebral Valley AI Summit",
-      "url": "https://www.newcomer.co/p/top-takes-from-cvai-2026",
-      "date": "2026-11-17",
-      "description": "Hear about the industry&#8217;s agenda for the year ahead from Ali Ghodsi, Hemant Taneja, Nikesh Arora & many more"
-    },
-    {
-      "title": "Nvidia Crises, Anthropic IPO & Off-the-Charts Demand Have the AI World in a Tizzy",
-      "url": "https://www.newcomer.co/p/nvidia-crises-anthropic-ipo-and-off",
-      "date": "2026-11-13",
-      "description": "Our Cerebral Valley AI Summit in San Francisco presented a fascinating split-screen of an industry in overdrive"
     }
   ],
   "globalmacromethod.substack.com": [
+    {
+      "title": "Weekly Recap: The Week That Was and The Week That Is",
+      "url": "https://www.globalmacromethod.net/p/weekly-recap-the-week-that-was-and-fd2",
+      "date": "2026-11-29",
+      "description": "Growth is slowing before the Fed has room to help"
+    },
+    {
+      "title": "Macro Report: The US Economy Is Losing Room for Error",
+      "url": "https://www.globalmacromethod.net/p/macro-report-the-us-economy-is-losing",
+      "date": "2026-11-26",
+      "description": "The risk I keep coming back to is that US growth slows before inflation gives the Fed room to respond."
+    },
     {
       "title": "Weekly Recap: The selloff is testing the growth story",
       "url": "https://www.globalmacromethod.net/p/weekly-recap-the-selloff-is-testing",
@@ -275,21 +287,15 @@
       "url": "https://www.globalmacromethod.net/p/weekly-recap-the-week-that-was-and-9d7",
       "date": "2026-11-15",
       "description": "Week ended 13 November 2026 | Looking ahead to 16&#8211;20 November."
-    },
-    {
-      "title": "Macro Report: Strong Jobs Give the Fed Room to Focus on Inflation",
-      "url": "https://www.globalmacromethod.net/p/macro-report-strong-jobs-give-the",
-      "date": "2026-11-09",
-      "description": "US macro outlook for the week of 9&#8211;13 November 2026"
-    },
-    {
-      "title": "Macro Report: Global Macro",
-      "url": "https://www.globalmacromethod.net/p/macro-report-global-macro",
-      "date": "2026-11-06",
-      "description": "Politics and Financing Teshape The Investment Cycle"
     }
   ],
   "thematicmarkets.substack.com": [
+    {
+      "title": "Inflation problems",
+      "url": "https://thematicmarkets.substack.com/p/inflation-problems",
+      "date": "2026-11-23",
+      "description": "Central banks&#8217; prioritization of growth over inflation comes home to roost"
+    },
     {
       "title": "Episode 027: What to do about China with Brad Setser",
       "url": "https://thematicmarkets.substack.com/p/episode-027-what-to-do-about-china",
@@ -313,15 +319,15 @@
       "url": "https://thematicmarkets.substack.com/p/episode-026-post-election-focus-on",
       "date": "2026-11-04",
       "description": "Why Fed, ECB and BoJ policy errors may fuel inflation, higher rates and post-election volatility."
-    },
-    {
-      "title": "What the polls are missing: The US Midterms and what comes next",
-      "url": "https://thematicmarkets.substack.com/p/what-the-polls-are-missing-the-us",
-      "date": "2026-10-31",
-      "description": "The Grant Williams Podcast"
     }
   ],
   "thesundaydrive.substack.com": [
+    {
+      "title": "The Sunday Drive - 11/29/2026 Edition [#243]",
+      "url": "https://www.mikeallison.com/p/the-sunday-drive-11292026-edition",
+      "date": "2026-11-29",
+      "description": "Musings and Meanderings of a Financial Provocateur"
+    },
     {
       "title": "The Sunday Drive - 11/22/2026 Edition [#242]",
       "url": "https://www.mikeallison.com/p/the-sunday-drive-11222026-edition",
@@ -345,16 +351,16 @@
       "url": "https://www.mikeallison.com/p/the-sunday-drive-11012026-edition",
       "date": "2026-11-01",
       "description": "Musings and Meanderings of a Financial Provocateur"
-    },
-    {
-      "title": "The Sunday Drive - 10/25/2026 Edition [#238]",
-      "url": "https://www.mikeallison.com/p/the-sunday-drive-10252026-edition",
-      "date": "2026-10-25",
-      "description": "Musings and Meanderings of a Financial Provocateur"
     }
   ],
   "www.doomberg.com": [],
   "technically.substack.com": [
+    {
+      "title": "What is prompt caching?",
+      "url": "https://read.technically.dev/p/what-is-prompt-caching",
+      "date": "2026-11-24",
+      "description": "The thin line keeping AI agents mostly affordable."
+    },
     {
       "title": "Back to the stone age: all about platform engineering",
       "url": "https://read.technically.dev/p/back-to-the-stone-ages-all-about",
@@ -378,12 +384,6 @@
       "url": "https://read.technically.dev/p/how-ai-learns-by-doing",
       "date": "2026-11-05",
       "description": "What DeepSeek figured out, and why you probably shouldn't try to copy it."
-    },
-    {
-      "title": "The Vibe Coder\u2019s Guide to Observability",
-      "url": "https://read.technically.dev/p/the-vibe-coders-guide-to-observability",
-      "date": "2026-11-03",
-      "description": "How to find out your app broke before your users do."
     }
   ],
   "openinsights.substack.com": [
@@ -420,6 +420,24 @@
   ],
   "www.chinatalk.media": [
     {
+      "title": "The Remote Access Rule Buys Six Months of Compute Lead",
+      "url": "https://www.chinatalk.media/p/the-remote-access-rule-will-slow",
+      "date": "2026-11-24",
+      "description": "If Lutnick enforces it..."
+    },
+    {
+      "title": "Jensen Returns",
+      "url": "https://www.chinatalk.media/p/jensen-returns",
+      "date": "2026-11-24",
+      "description": "With Chris McGuire and Peter Harrell"
+    },
+    {
+      "title": "The Agentic State",
+      "url": "https://www.chinatalk.media/p/the-agentic-state",
+      "date": "2026-11-23",
+      "description": "How AI can transform government for the better"
+    },
+    {
       "title": "AI and The Ethnic Unity Law",
       "url": "https://www.chinatalk.media/p/the-role-of-ai-in-enforcing-chinas",
       "date": "2026-11-22",
@@ -430,24 +448,6 @@
       "url": "https://www.chinatalk.media/p/we-went-to-austin-to-see-robots",
       "date": "2026-11-20",
       "description": "A CoRL Trip Report"
-    },
-    {
-      "title": "New Congress, New Rare Earths Policy?",
-      "url": "https://www.chinatalk.media/p/new-congress-new-rare-earths-policy",
-      "date": "2026-11-19",
-      "description": "Congress Should Build Upon, Not Replace, Trump&#8217;s Rare Earths Policy"
-    },
-    {
-      "title": "BIS Takes on Compute Leakage",
-      "url": "https://www.chinatalk.media/p/bis-finally-takes-a-stand",
-      "date": "2026-11-17",
-      "description": "Is the era of compute leakage over?"
-    },
-    {
-      "title": "MOFCOM's New Rules: Digging For Leverage",
-      "url": "https://www.chinatalk.media/p/mofcoms-new-weapons-of-mass-construction",
-      "date": "2026-11-16",
-      "description": "Solar! Drones! Boring Machines! Mud Boats!"
     }
   ],
   "capitalmischief.substack.com": [],
@@ -485,42 +485,48 @@
   ],
   "robinjbrooks.substack.com": [
     {
-      "title": "How will markets trade next week?",
-      "url": "https://robinjbrooks.substack.com/p/how-will-markets-trade-next-week-06a",
-      "date": "2026-11-22",
+      "title": "The Fed fear factor driving gold and the Dollar",
+      "url": "https://robinjbrooks.substack.com/p/the-fed-fear-factor-driving-gold",
+      "date": "2026-11-29",
       "description": "A recording from Robin J Brooks's live video"
     },
     {
-      "title": "What My Founders Think About the Sell-Off",
-      "url": "https://robinjbrooks.substack.com/p/what-my-founders-think-about-the",
-      "date": "2026-11-22",
-      "description": "Everyone agrees the Fed needs to make a dovish pivot, but no one thinks it&#8217;s going to"
+      "title": "Fear of the Fed Hurt Gold and Lifted the Dollar",
+      "url": "https://robinjbrooks.substack.com/p/fear-of-the-fed-hurt-gold-and-lifted",
+      "date": "2026-11-29",
+      "description": "The hawkish Fed this month unleashed a fear factor that hurt gold and lifted the Dollar"
     },
     {
-      "title": "How Will Markets Trade Next Week?",
-      "url": "https://robinjbrooks.substack.com/p/how-will-markets-trade-next-week",
-      "date": "2026-11-22",
-      "description": "The Fed needs to do a dovish pivot before the blackout or next week will be ugly"
-    },
-    {
-      "title": "Why is gold falling so much?",
-      "url": "https://robinjbrooks.substack.com/p/why-is-gold-falling-so-much-5e6",
-      "date": "2026-11-21",
+      "title": "Why is the Dollar so strong?",
+      "url": "https://robinjbrooks.substack.com/p/why-is-the-dollar-so-strong-75c",
+      "date": "2026-11-28",
       "description": "A recording from Robin J Brooks's live video"
     },
     {
-      "title": "The Fed Is Causing This Meltdown",
-      "url": "https://robinjbrooks.substack.com/p/how-the-fed-broke-markets",
-      "date": "2026-11-21",
-      "description": "If you run backward-looking monetary policy off stale CPI data, markets blow up"
+      "title": "Why Is The Dollar So Strong?",
+      "url": "https://robinjbrooks.substack.com/p/why-is-the-dollar-so-strong-ad5",
+      "date": "2026-11-28",
+      "description": "Today&#8217;s post looks at why the Dollar has risen so much even though oil is down"
+    },
+    {
+      "title": "How Much More Downside for Gold?",
+      "url": "https://robinjbrooks.substack.com/p/how-much-more-downside-for-gold",
+      "date": "2026-11-27",
+      "description": "Fed hawkishness is played out as a catalyst - the key risk now is a return to a &#8220;hot&#8221; war"
     }
   ],
   "www.parentdata.org": [
     {
-      "title": "The Latest: Phone bans in school are a good thing. But the data looks confusing.",
+      "title": "The Latest: Do you need a booster for measles? Maybe.",
       "url": "https://parentdata.org/grown-ups/latest/",
-      "date": "2026-11-22",
-      "description": "Plus the latest on red meat\nContinue reading on ParentData"
+      "date": "2026-11-29",
+      "description": "Plus the latest on Ozempic for kids\nContinue reading on ParentData"
+    },
+    {
+      "title": "Still Pregnant on Your Due Date?",
+      "url": "https://parentdata.org/pregnancy/still-pregnant-due-date/",
+      "date": "2026-11-23",
+      "description": "We\u2019ve got you covered\nContinue reading on ParentData"
     },
     {
       "title": "Do Anxious Parents Have Anxious Kids?",
@@ -539,15 +545,15 @@
       "url": "https://parentdata.org/pregnancy/new-research-does-choline-raise-iq/",
       "date": "2026-11-04",
       "description": "Subscribe to ParentData You\u2019ve used all of your free article views. Subscribe today to get: Unlimited access to articles on ParentData Personalized newsletters delivered to your inbox Invitations to v"
-    },
-    {
-      "title": "Headline of the Week: Beware Annie\u2019s Cheddar Bunnies! (Or not)",
-      "url": "https://parentdata.org/kids/headline-of-the-week-beware-annies-cheddar-bunnies-or-not/",
-      "date": "2026-10-21",
-      "description": "Subscribe to ParentData You\u2019ve used all of your free article views. Subscribe today to get: Unlimited access to articles on ParentData Personalized newsletters delivered to your inbox Invitations to v"
     }
   ],
   "debtserious.substack.com": [
+    {
+      "title": "Round #70: The Federal Reserve, Your Job, and Jensen",
+      "url": "https://debtserious.substack.com/p/round-70-the-federal-reserve-your",
+      "date": "2026-11-25",
+      "description": "He&#8217;s Back; Send Your Resume; Federal Reserve Fin. Stability; Notable Deals; Bulletin Board."
+    },
     {
       "title": "WEEKENDER | 21 November 2026",
       "url": "https://debtserious.substack.com/p/weekender-21-november-2026",
@@ -571,15 +577,15 @@
       "url": "https://debtserious.substack.com/p/weekender-14-november-2026",
       "date": "2026-11-14",
       "description": "News | Transactions | Rates | Chart(s) of the Week"
-    },
-    {
-      "title": "DILIGENCE CALL #4: Loan Restructuring: Banks vs Private Credit",
-      "url": "https://debtserious.substack.com/p/diligence-call-4-loan-restructuring",
-      "date": "2026-11-13",
-      "description": "Watch now (92 mins) | Michael Bedore, Fmr. Head of Ops and Workout, Ivy Hill Asset Management (Ares)"
     }
   ],
   "cartadocondado.substack.com": [
+    {
+      "title": "Game of Condado: O Duque de Osasco",
+      "url": "https://cartadocondado.substack.com/p/game-of-condado-o-duque-de-osasco",
+      "date": "2026-11-29",
+      "description": "Certa vez, em um tempo de que j&#225; n&#227;o se guarda mem&#243;ria, existiu uma antiga regi&#227;o no al&#233;m-mar, atr&#225;s das montanhas, chamada d&#8217;O Condado."
+    },
     {
       "title": "A gera\u00e7\u00e3o que ganhou acesso a tudo e propriedade de nada",
       "url": "https://cartadocondado.substack.com/p/a-geracao-que-ganhou-acesso-a-tudo",
@@ -603,16 +609,16 @@
       "url": "https://cartadocondado.substack.com/p/a-semana-em-que-o-brl-foi-parar-no",
       "date": "2026-11-01",
       "description": "Come&#231;amos a &#250;ltima semana de outubro no melhor estilo Halloween: um banho de sangue no mercado, e fechamos a segunda-feira (26) p&#243;s elei&#231;&#245;es presidenciais com d&#243;lar subin"
-    },
-    {
-      "title": "O que a economia vai lembrar de cada presidente do Brasil?",
-      "url": "https://cartadocondado.substack.com/p/o-que-a-economia-vai-lembrar-de-cada",
-      "date": "2026-10-25",
-      "description": "De poupan&#231;as confiscadas a moedas estabilizadas, de booms de commodities a pandemias mundiais: uma retrospectiva econ&#244;mica da Nova Rep&#250;blica."
     }
   ],
   "thecentralbankswatcher.substack.com": [],
   "10xdisruptivestocks.substack.com": [
+    {
+      "title": "The AI Selloff Has Five Causes. One Could Last Through 2028.",
+      "url": "https://10xdisruptivestocks.substack.com/p/the-ai-selloff-has-five-causes-one",
+      "date": "2026-11-23",
+      "description": "Walk into any investing group chat this weekend and you will find the same three words doing all the work."
+    },
     {
       "title": "Space 2.0: SpaceX\u2019s $1 Trillion Ambition and Where the Real Opportunities Are",
       "url": "https://10xdisruptivestocks.substack.com/p/space-20-spacexs-1-trillion-ambition",
@@ -636,12 +642,6 @@
       "url": "https://10xdisruptivestocks.substack.com/p/ais-next-memory-boom-will-be-bigger",
       "date": "2026-09-21",
       "description": "At the AI Infrastructure Forum in Santa Clara on September 15, Intel CEO Lip-Bu Tan was asked what problem he wanted AI infrastructure founders to solve."
-    },
-    {
-      "title": "AI\u2019s Next Bottleneck Is Power: 2 Stocks Behind the Data Center Buildout",
-      "url": "https://10xdisruptivestocks.substack.com/p/ai-power-stocks-data-center-infrastructure",
-      "date": "2026-09-08",
-      "description": "Everyone is watching the chip race."
     }
   ],
   "yetanothervalueblog.substack.com": [
@@ -743,6 +743,18 @@
   "quantseeker.substack.com": [
     {
       "title": "Weekly Research Recap",
+      "url": "https://www.quantseeker.com/p/weekly-research-recap-021",
+      "date": "2026-11-26",
+      "description": "Latest research on investing and trading"
+    },
+    {
+      "title": "Revisiting Intraday Momentum: Across Asset Classes",
+      "url": "https://www.quantseeker.com/p/revisiting-intraday-momentum-across",
+      "date": "2026-11-25",
+      "description": "Testing the strategy across equities, real estate, bonds, the US dollar, commodities, and Bitcoin"
+    },
+    {
+      "title": "Weekly Research Recap",
       "url": "https://www.quantseeker.com/p/weekly-research-recap-a18",
       "date": "2026-11-18",
       "description": "Latest research on investing and trading"
@@ -757,18 +769,6 @@
       "title": "Weekly Research Recap",
       "url": "https://www.quantseeker.com/p/weekly-research-recap-7c9",
       "date": "2026-11-10",
-      "description": "Latest research on investing and trading"
-    },
-    {
-      "title": "The Midterm Rally: What Happened in 2026, and What Comes Next?",
-      "url": "https://www.quantseeker.com/p/the-midterm-rally-what-happened-in",
-      "date": "2026-11-08",
-      "description": "A century of data shows that post-midterm rallies have often occurred even after weak pre-election markets"
-    },
-    {
-      "title": "Weekly Research Recap",
-      "url": "https://www.quantseeker.com/p/weekly-research-recap-a4f",
-      "date": "2026-11-04",
       "description": "Latest research on investing and trading"
     }
   ],
@@ -879,37 +879,43 @@
   ],
   "www.publicnotice.co": [
     {
-      "title": "Trump is turning us all into conspiracy nuts",
-      "url": "https://www.publicnotice.co/p/trump-conspiracy-theories",
-      "date": "2026-11-21",
-      "description": "And the damage will be long-lasting."
+      "title": "In conversation with Leah Stokes",
+      "url": "https://www.publicnotice.co/p/leah-stokes-interview-the-carbon-wave",
+      "date": "2026-11-28",
+      "description": "&#8220;Donald Trump is a very strange character. He&#8217;s sort of a giant advertisement for electrification around the world.&#8221;"
     },
     {
-      "title": "WTF was that Trump press conference?",
-      "url": "https://www.publicnotice.co/p/wtf-was-that-trump-press-conference",
-      "date": "2026-11-20",
-      "description": "Paul and I try to make sense of the insanity."
+      "title": "Trump\u2019s DC golf scheme goes into the drink",
+      "url": "https://www.publicnotice.co/p/trump-east-potomac-golf-legal-setbacks",
+      "date": "2026-11-27",
+      "description": "He&#8217;s trying to hack his way through the courts and it&#8217;s not going well."
     },
     {
-      "title": "Sex, lies, and export controls",
-      "url": "https://www.publicnotice.co/p/trump-huang-export-controls-nvidia",
-      "date": "2026-11-20",
-      "description": "Trump&#8217;s personalist regime made Huang-gate possible."
+      "title": "The extremely sordid resurrection of Jensen Huang",
+      "url": "https://www.publicnotice.co/p/jensen-huang-scandal",
+      "date": "2026-11-25",
+      "description": "It&#8217;s a nesting doll of scandal."
     },
     {
-      "title": "The National Popular Vote Plan, explained",
-      "url": "https://www.publicnotice.co/p/national-popular-vote-plan-explained",
-      "date": "2026-11-19",
-      "description": "Getting rid of the Electoral College is no longer a pipe dream. But is it a good idea?"
+      "title": "The GTA backlash is why the right loses the culture war",
+      "url": "https://www.publicnotice.co/p/gta-6-republican-backlash",
+      "date": "2026-11-24",
+      "description": "A game that promotes human connections alongside the mayhem? Egad!"
     },
     {
-      "title": "White House prepares to give Congress the finger",
-      "url": "https://www.publicnotice.co/p/trump-oversight",
-      "date": "2026-11-18",
-      "description": "The law is not on their side."
+      "title": "Jim Jordan\u2019s rise shows the GOP learned nothing",
+      "url": "https://www.publicnotice.co/p/jim-jordan",
+      "date": "2026-11-23",
+      "description": "They&#8217;re doubling down on an ugly, losing hand."
     }
   ],
   "lbmacro.substack.com": [
+    {
+      "title": "Fed \"Higher For Longer\"",
+      "url": "https://lbmacro.substack.com/p/fed-higher-for-longer",
+      "date": "2026-11-29",
+      "description": "LB Macro Weekly 29.11.2026"
+    },
     {
       "title": "It's The Macro, Stupid!",
       "url": "https://lbmacro.substack.com/p/its-the-macro-stupid",
@@ -933,12 +939,6 @@
       "url": "https://lbmacro.substack.com/p/steep-tech-deleveraging-post-midterms",
       "date": "2026-11-06",
       "description": "LB MACRO Daily 06.11.2026"
-    },
-    {
-      "title": "The Contagion of Risky Assets Continues, As Central Banks Point to Dec Hikes",
-      "url": "https://lbmacro.substack.com/p/the-contagion-of-risky-assets-continues",
-      "date": "2026-11-01",
-      "description": "LB MACRO Weekly 01.11.2026"
     }
   ],
   "quantumnomia.substack.com": [],
@@ -978,6 +978,12 @@
   "helenemeisler.substack.com": [
     {
       "title": "Saturday Chart Fest",
+      "url": "https://helenemeisler.substack.com/p/saturday-chart-fest-ee2",
+      "date": "2026-11-28",
+      "description": "Good Saturday Morning Chart Fans!"
+    },
+    {
+      "title": "Saturday Chart Fest",
       "url": "https://helenemeisler.substack.com/p/saturday-chart-fest-655",
       "date": "2026-11-21",
       "description": "Good Saturday Morning Chart Fans!"
@@ -999,16 +1005,22 @@
       "url": "https://helenemeisler.substack.com/p/saturday-chart-fest-c0a",
       "date": "2026-10-31",
       "description": "Good Saturday Morning Chart Fans!"
-    },
-    {
-      "title": "Saturday Chart Fest",
-      "url": "https://helenemeisler.substack.com/p/saturday-chart-fest-e79",
-      "date": "2026-10-24",
-      "description": "You don&#8217;t need me to tell you how bad everything looks ex-energy and drugs and staples but everyone hates staples."
     }
   ],
   "quantenthusiasts.substack.com": [],
   "www.commoditycontext.com": [
+    {
+      "title": "Oil Context Weekly (W48)",
+      "url": "https://www.commoditycontext.com/p/ocw48w26",
+      "date": "2026-11-27",
+      "description": "Crude prices bounced sharply this week as slowing Middle Eastern oil exports and a flurry of headline risk ran headlong into the net-shortest speculative positioning since the June-July MOU."
+    },
+    {
+      "title": "Global Oil Data Deck (November 2026)",
+      "url": "https://www.commoditycontext.com/p/global-oil-data-deck-november-2026",
+      "date": "2026-11-24",
+      "description": "Oil markets lingered in modest supply deficit through September, roughly unchanged from August despite boosted Middle Eastern production; oil on water builds offset steep onshore draws."
+    },
     {
       "title": "Oil Context Weekly (W47)",
       "url": "https://www.commoditycontext.com/p/ocw47w26",
@@ -1026,22 +1038,16 @@
       "url": "https://www.commoditycontext.com/p/opec-data-deck-november-2026",
       "date": "2026-11-12",
       "description": "Middle Eastern oil production rose to the highest level of the war in October, though Gulf exports remain precarious, expensive, and are increasingly choppy as Hormuz attacks remain heavy."
-    },
-    {
-      "title": "Oil Context Weekly (W45)",
-      "url": "https://www.commoditycontext.com/p/ocw45w26",
-      "date": "2026-11-06",
-      "description": "Crude suffered steepest weekly decline since April as escalation failed to materialize and Democratic Midterm landslide seen lowering odds of future strikes, but status quo remains unsustainable."
-    },
-    {
-      "title": "North American Oil Data Deck (November 2026)",
-      "url": "https://www.commoditycontext.com/p/north-american-oil-data-deck-november-2026",
-      "date": "2026-11-03",
-      "description": "Continental output slipped in August while demand weakened under the weight of high prices."
     }
   ],
   "energyoutlookadvisors.substack.com": [],
   "chartstorm.substack.com": [
+    {
+      "title": "Weekly S&P500 ChartStorm - 29 November 2026",
+      "url": "https://www.chartstorm.info/p/weekly-s-and-p500-chartstorm-29-november",
+      "date": "2026-11-29",
+      "description": "This week: technicals check, cyclicals vs defensives, stocks vs bonds, growth & momentum, margin debt, GTA6, earnings outlook, semis, tech risk..."
+    },
     {
       "title": "Weekly S&P500 ChartStorm - 22 November 2026",
       "url": "https://www.chartstorm.info/p/weekly-s-and-p500-chartstorm-22-november",
@@ -1065,16 +1071,28 @@
       "url": "https://www.chartstorm.info/p/weekly-s-and-p500-chartstorm-8-november",
       "date": "2026-11-08",
       "description": "This week: turning markets upside down, history-repeat, semiconductors, tech CDS, valuations, leveraged trading, seasonals, coke and fridges, positioning..."
-    },
-    {
-      "title": "Weekly S&P500 ChartStorm - 1 November 2026",
-      "url": "https://www.chartstorm.info/p/weekly-s-and-p500-chartstorm-1-november",
-      "date": "2026-11-01",
-      "description": "This week: monthly chart, midterms, seasonality, value stocks, global earnings momentum, invert, the biggest, capex domination, US earnings-macro pulse..."
     }
   ],
   "damnang.substack.com": [],
   "macrocharts.substack.com": [
+    {
+      "title": "ON THE EDGE.",
+      "url": "https://www.macrocharts.com/p/on-the-edge",
+      "date": "2026-11-29",
+      "description": "One KEY scenario. Two big NEW Themes on watch. Complete updated Stock Scan. Five Charts for the week ahead, Top Signals I&#8217;m watching, and my Portfolio Plan."
+    },
+    {
+      "title": "Market Update & Signals 11/25/26",
+      "url": "https://www.macrocharts.com/p/market-update-and-signals-112426",
+      "date": "2026-11-25",
+      "description": "Following up on key signals in Tech & Nasdaq. Special Update on Precious Metals: historic conditions developing."
+    },
+    {
+      "title": "Market Update & Signals 11/24/26",
+      "url": "https://www.macrocharts.com/p/market-update-and-signals-112326",
+      "date": "2026-11-24",
+      "description": "Extreme two-way volatility remains the driving force. Updated analysis of key markets. Signal watch and next steps."
+    },
     {
       "title": "A Crisis of Historic Magnitude and Significance.",
       "url": "https://www.macrocharts.com/p/a-crisis-of-historic-magnitude-and",
@@ -1086,27 +1104,15 @@
       "url": "https://www.macrocharts.com/p/market-update-and-signals-112026",
       "date": "2026-11-20",
       "description": "The worst day of 2026. Defensives broken. What I&#8217;m looking at (and I think everyone should be watching closely here). Stay on high alert..."
-    },
-    {
-      "title": "Market Update & Signals 11/19/26",
-      "url": "https://www.macrocharts.com/p/market-update-and-signals-111926",
-      "date": "2026-11-19",
-      "description": "A CRITICAL follow-up on Sentiment and Positioning. Next steps and pending signals. My ideal scenario is *in motion*."
-    },
-    {
-      "title": "Market Update & Signals 11/18/26",
-      "url": "https://www.macrocharts.com/p/market-update-and-signals-111826",
-      "date": "2026-11-18",
-      "description": "KEY PORTFOLIO CHANGES. Next steps and pending signals. A follow-up on Sentiment and Positioning. My ideal scenario is in motion."
-    },
-    {
-      "title": "Market Update & Signals 11/17/26",
-      "url": "https://www.macrocharts.com/p/market-update-and-signals-111726",
-      "date": "2026-11-17",
-      "description": "An important update on Sentiment and Positioning. My ideal scenario is *in motion*. Tracking next steps."
     }
   ],
   "polimetrics.substack.com": [
+    {
+      "title": "What a Tax-Exempt Church Does for the Neighborhood Around It",
+      "url": "https://polimetrics.substack.com/p/what-a-new-mormon-temple-does-to",
+      "date": "2026-11-25",
+      "description": "Home values and the tax base go up, poverty doesn&#8217;t move, and the lowest-income families closest to the temple might leave."
+    },
     {
       "title": "What ICE\u2019s Agreements with Mesa, Arizona Say",
       "url": "https://polimetrics.substack.com/p/what-mesa-arizonas-agreements-with",
@@ -1130,15 +1136,21 @@
       "url": "https://polimetrics.substack.com/p/snap-caseloads-one-year-after-the",
       "date": "2026-11-07",
       "description": "Arizona still has seen the shapes drop in participants since the law was signed"
-    },
-    {
-      "title": "The Government Started Talking Like Trump",
-      "url": "https://polimetrics.substack.com/p/the-government-started-talking-like",
-      "date": "2026-11-03",
-      "description": "Across 254,082 official posts, federal agency accounts barely used the rhetoric scholars associate with fascism for nine years. In January 2025, they started."
     }
   ],
   "dualityresearch.substack.com": [
+    {
+      "title": "Week 48",
+      "url": "https://dualityresearch.substack.com/p/week-48-5e7",
+      "date": "2026-11-28",
+      "description": "SectorSnap"
+    },
+    {
+      "title": "The VIX Just Hit 40. History Has Something to Say About That.",
+      "url": "https://dualityresearch.substack.com/p/the-vix-just-hit-40-history-has-something",
+      "date": "2026-11-23",
+      "description": "Thoughts on the Market"
+    },
     {
       "title": "Week 47",
       "url": "https://dualityresearch.substack.com/p/week-47-e70",
@@ -1156,22 +1168,16 @@
       "url": "https://dualityresearch.substack.com/p/week-46-6d0",
       "date": "2026-11-14",
       "description": "SectorSnap"
-    },
-    {
-      "title": "Duality Research on Smac Talk",
-      "url": "https://dualityresearch.substack.com/p/duality-research-on-smac-talk",
-      "date": "2026-11-11",
-      "description": "Podcast"
-    },
-    {
-      "title": "\ud83d\udcb8 CPI \u2013 October",
-      "url": "https://dualityresearch.substack.com/p/cpi-october",
-      "date": "2026-11-10",
-      "description": "MacroDrip"
     }
   ],
   "www.capitalwars.com": [],
   "thesignal.substack.com": [
+    {
+      "title": "Jensen Huang Returns, Elon Musk Goes Orbital, Dario Amodei Speaks Up",
+      "url": "https://thesignal.substack.com/p/jensen-huang-returns-elon-musk-goes",
+      "date": "2026-11-29",
+      "description": "This week in AI: Washington puts Jensen back at Nvidia, Anthropic releases Claude Ship, and SpaceX plans data centres in space."
+    },
     {
       "title": "Anthropic Floats, OpenAI Chips In, and Agents Go Free",
       "url": "https://thesignal.substack.com/p/anthropic-floats-openai-chips-in",
@@ -1195,16 +1201,22 @@
       "url": "https://thesignal.substack.com/p/i-was-wrong-about-jensen-huang",
       "date": "2026-11-13",
       "description": "What Nvidia lost when Jensen left."
-    },
-    {
-      "title": "Bug Hunters, Cell Mysteries, and Kids Logged Out",
-      "url": "https://thesignal.substack.com/p/bug-hunters-cell-mysteries-and-kids",
-      "date": "2026-11-08",
-      "description": "This week in AI: OpenAI&#8217;s bug-hunting model, Anthropic&#8217;s warning about AI that builds AI, and Google switching off AI for kids."
     }
   ],
   "asgoghie.substack.com": [],
   "worksinprogress.substack.com": [
+    {
+      "title": "How to make a lovable city",
+      "url": "https://www.worksinprogress.news/p/how-to-make-a-lovable-city",
+      "date": "2026-11-24",
+      "description": "Camillo Sitte made the blueprint for beautiful cities. Here are his five principles."
+    },
+    {
+      "title": "The unfair edge of biotech hedge funds",
+      "url": "https://www.worksinprogress.news/p/the-unfair-edge-of-biotech-hedge",
+      "date": "2026-11-23",
+      "description": "It&#8217;s almost impossible to make money from investing in biotech, unless you know the right people."
+    },
     {
       "title": "The trouble with serendipity",
       "url": "https://www.worksinprogress.news/p/the-trouble-with-serendipity",
@@ -1222,21 +1234,15 @@
       "url": "https://www.worksinprogress.news/p/sichuan-and-the-sun-belt",
       "date": "2026-11-16",
       "description": "Sichuan and the Sun Belt"
-    },
-    {
-      "title": "China will not reform",
-      "url": "https://www.worksinprogress.news/p/moscow-rules",
-      "date": "2026-11-09",
-      "description": "Thinking like a Party elite."
-    },
-    {
-      "title": "Now in store at Barnes & Noble and Hudson News stores across America",
-      "url": "https://www.worksinprogress.news/p/now-in-store-at-barnes-and-noble",
-      "date": "2026-11-04",
-      "description": "Get a free Works in Progress tote bag for showing us your copy outside a store."
     }
   ],
   "demographyunplugged.substack.com": [
+    {
+      "title": "Death Penalty Support Falls Below 50%",
+      "url": "https://www.demographyunplugged.com/p/death-penalty-support-falls-below",
+      "date": "2026-11-23",
+      "description": "Americans are turning away from capital punishment."
+    },
     {
       "title": "Episode 110: Espionage, Tech Failures, and Corruption",
       "url": "https://www.demographyunplugged.com/p/episode-110-espionage-tech-failures",
@@ -1260,15 +1266,15 @@
       "url": "https://www.demographyunplugged.com/p/voter-engagement-hits-record-high",
       "date": "2026-10-31",
       "description": "Americans are paying more attention to the midterms than ever before."
-    },
-    {
-      "title": "Episode 108: Elections Around the World",
-      "url": "https://www.demographyunplugged.com/p/episode-108-elections-around-the",
-      "date": "2026-10-30",
-      "description": "This week, we discuss elections in the United States, Brazil, Spain, France, and Israel."
     }
   ],
   "bojwatchtower.substack.com": [
+    {
+      "title": "Another hike before the neutral debates start",
+      "url": "https://bojwatchtower.substack.com/p/another-hike-before-the-neutral-debates",
+      "date": "2026-11-27",
+      "description": "Groundwork laid, weak Q3 growth, parading the hawks, Yen strength delivers the pause"
+    },
     {
       "title": "Converting a 2% reflation target into an anchor",
       "url": "https://bojwatchtower.substack.com/p/converting-a-2-reflation-target-into",
@@ -1292,12 +1298,6 @@
       "url": "https://bojwatchtower.substack.com/p/octobers-collective-management",
       "date": "2026-10-10",
       "description": "Ueda & Warsh in Bangkok, busy Diet schedule, cues from ECB"
-    },
-    {
-      "title": "How Oct meeting becomes live",
-      "url": "https://bojwatchtower.substack.com/p/how-oct-meeting-becomes-live",
-      "date": "2026-09-30",
-      "description": "Global tightening cycle?, Japan&#8217;s growth can handle it, strong yen policy"
     }
   ],
   "tscs.substack.com": [
@@ -1309,6 +1309,12 @@
     }
   ],
   "michaelwgreen.substack.com": [
+    {
+      "title": "Defeating Cowardice",
+      "url": "https://www.yesigiveafig.com/p/defeating-cowardice",
+      "date": "2026-11-29",
+      "description": "Knowing is getting cheaper. What about the cost of acting?"
+    },
     {
       "title": "Your Life is Not a Lie",
       "url": "https://www.yesigiveafig.com/p/your-life-is-not-a-lie",
@@ -1332,12 +1338,6 @@
       "url": "https://www.yesigiveafig.com/p/californication",
       "date": "2026-11-01",
       "description": "The origins of the Piketty-Saez Audit debate spur an examination of Props 40, 41, and 42 ahead of the California election"
-    },
-    {
-      "title": "Re-release: Pay Attention to Our Privates",
-      "url": "https://www.yesigiveafig.com/p/re-release-pay-attention-to-our-privates",
-      "date": "2026-11-01",
-      "description": "New information in the High Yield markets makes a Revisitation worthwhile"
     }
   ],
   "latinamericariskreport.substack.com": []
