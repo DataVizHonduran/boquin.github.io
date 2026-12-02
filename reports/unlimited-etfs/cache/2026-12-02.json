@@ -1,0 +1,1390 @@
+{
+  "date": "2026-12-02",
+  "etfs": {
+    "HFND": [
+      {
+        "StockTicker": "FGXXX",
+        "SecurityName": "First American Government Obligations Fund 12/01/2031",
+        "Shares": 22013452.0,
+        "Price": 100.0,
+        "MarketValue": 22013451.72,
+        "Weightings": 61.45,
+        "NetAssets": 35823445.0
+      },
+      {
+        "StockTicker": "IBYH7 Index",
+        "SecurityName": "iBoxx iSh $HY Fut Mar27",
+        "Shares": 55.0,
+        "Price": 181.45,
+        "MarketValue": 9979750.0,
+        "Weightings": 27.86,
+        "NetAssets": 35823445.0
+      },
+      {
+        "StockTicker": "MESZ6 Index",
+        "SecurityName": "MSCI EmgMkt       Dec26",
+        "Shares": 68.0,
+        "Price": 1540.5,
+        "MarketValue": 5237700.0,
+        "Weightings": 14.62,
+        "NetAssets": 35823445.0
+      },
+      {
+        "StockTicker": "Cash&Other",
+        "SecurityName": "Cash & Other",
+        "Shares": 2697057.0,
+        "Price": 1.0,
+        "MarketValue": 2697057.47,
+        "Weightings": 7.53,
+        "NetAssets": 35823445.0
+      },
+      {
+        "StockTicker": "ESZ6 Index",
+        "SecurityName": "S&P500 EMINI FUT  Dec26",
+        "Shares": 7.0,
+        "Price": 7415.25,
+        "MarketValue": 2595337.5,
+        "Weightings": 7.24,
+        "NetAssets": 35823445.0
+      },
+      {
+        "StockTicker": "UXZ6 Index",
+        "SecurityName": "CBOE VIX FUTURE   Dec26",
+        "Shares": 70.0,
+        "Price": 19.5987,
+        "MarketValue": 1371909.0,
+        "Weightings": 3.83,
+        "NetAssets": 35823445.0
+      },
+      {
+        "StockTicker": "AGZ",
+        "SecurityName": "iShares Agency Bond ETF",
+        "Shares": 11610.0,
+        "Price": 106.715,
+        "MarketValue": 1238961.15,
+        "Weightings": 3.46,
+        "NetAssets": 35823445.0
+      },
+      {
+        "StockTicker": "VTV",
+        "SecurityName": "Vanguard Morningstar Value ETF",
+        "Shares": 5352.0,
+        "Price": 223.84,
+        "MarketValue": 1197991.68,
+        "Weightings": 3.34,
+        "NetAssets": 35823445.0
+      },
+      {
+        "StockTicker": "VUG",
+        "SecurityName": "Vanguard Morningstar Growth ETF",
+        "Shares": 13640.0,
+        "Price": 83.01,
+        "MarketValue": 1132256.4,
+        "Weightings": 3.16,
+        "NetAssets": 35823445.0
+      },
+      {
+        "StockTicker": "ICVT",
+        "SecurityName": "iShares Convertible Bond ETF",
+        "Shares": 11394.0,
+        "Price": 92.84,
+        "MarketValue": 1057818.96,
+        "Weightings": 2.95,
+        "NetAssets": 35823445.0
+      },
+      {
+        "StockTicker": "VGZ6 Index",
+        "SecurityName": "EURO STOXX 50     Dec26",
+        "Shares": 14.0,
+        "Price": 6147.0,
+        "MarketValue": 935880.98,
+        "Weightings": 2.61,
+        "NetAssets": 35823445.0
+      },
+      {
+        "StockTicker": "VFMO",
+        "SecurityName": "Vanguard US Momentum Factor ETF",
+        "Shares": 4446.0,
+        "Price": 209.29,
+        "MarketValue": 930503.34,
+        "Weightings": 2.6,
+        "NetAssets": 35823445.0
+      },
+      {
+        "StockTicker": "NXZ6 Index",
+        "SecurityName": "NIKKEI 225  (CME) Dec26",
+        "Shares": 3.0,
+        "Price": 61205.0,
+        "MarketValue": 918075.0,
+        "Weightings": 2.56,
+        "NetAssets": 35823445.0
+      },
+      {
+        "StockTicker": "XLK",
+        "SecurityName": "State Street Technology Select Sector SPDR ETF",
+        "Shares": 5493.0,
+        "Price": 165.54,
+        "MarketValue": 909311.22,
+        "Weightings": 2.54,
+        "NetAssets": 35823445.0
+      },
+      {
+        "StockTicker": "MFSZ6 Index",
+        "SecurityName": "MSCI EAFE         Dec26",
+        "Shares": 6.0,
+        "Price": 3020.1,
+        "MarketValue": 906030.0,
+        "Weightings": 2.53,
+        "NetAssets": 35823445.0
+      },
+      {
+        "StockTicker": "DNZ6 Index",
+        "SecurityName": "BCOM Comdty Ind   Dec26",
+        "Shares": 68.0,
+        "Price": 129.8647,
+        "MarketValue": 883079.96,
+        "Weightings": 2.47,
+        "NetAssets": 35823445.0
+      },
+      {
+        "StockTicker": "XLI",
+        "SecurityName": "State Street Industrial Select Sector SPDR ETF",
+        "Shares": 5105.0,
+        "Price": 170.02,
+        "MarketValue": 867952.1,
+        "Weightings": 2.42,
+        "NetAssets": 35823445.0
+      },
+      {
+        "StockTicker": "EMHY",
+        "SecurityName": "iShares J.P. Morgan EM High Yield Bond ETF",
+        "Shares": 22091.0,
+        "Price": 37.8,
+        "MarketValue": 835039.8,
+        "Weightings": 2.33,
+        "NetAssets": 35823445.0
+      },
+      {
+        "StockTicker": "RTYZ6 Index",
+        "SecurityName": "E-Mini Russ 2000  Dec26",
+        "Shares": 6.0,
+        "Price": 2771.1,
+        "MarketValue": 831330.0,
+        "Weightings": 2.32,
+        "NetAssets": 35823445.0
+      },
+      {
+        "StockTicker": "VO",
+        "SecurityName": "Vanguard Morningstar Mid-Cap ETF",
+        "Shares": 9090.0,
+        "Price": 81.33,
+        "MarketValue": 739289.7,
+        "Weightings": 2.06,
+        "NetAssets": 35823445.0
+      },
+      {
+        "StockTicker": "ADZ6 Curncy",
+        "SecurityName": "AUDUSD Crncy Fut  Dec26",
+        "Shares": 10.0,
+        "Price": 66.27,
+        "MarketValue": 662700.0,
+        "Weightings": 1.85,
+        "NetAssets": 35823445.0
+      },
+      {
+        "StockTicker": "LQD",
+        "SecurityName": "iShares iBoxx USD Investment Grade Corporate Bond ETF",
+        "Shares": 4453.0,
+        "Price": 102.85,
+        "MarketValue": 457991.05,
+        "Weightings": 1.28,
+        "NetAssets": 35823445.0
+      },
+      {
+        "StockTicker": "XLB",
+        "SecurityName": "State Street Materials Select Sector SPDR ETF",
+        "Shares": 7117.0,
+        "Price": 51.7,
+        "MarketValue": 367948.9,
+        "Weightings": 1.03,
+        "NetAssets": 35823445.0
+      },
+      {
+        "StockTicker": "XRT",
+        "SecurityName": "State Street SPDR S&P Retail ETF",
+        "Shares": 4151.0,
+        "Price": 88.55,
+        "MarketValue": 367571.05,
+        "Weightings": 1.03,
+        "NetAssets": 35823445.0
+      },
+      {
+        "StockTicker": "RXZ6 Comdty",
+        "SecurityName": "EURO-BUND FUTURE  Dec26",
+        "Shares": 2.0,
+        "Price": 122.43,
+        "MarketValue": 266285.32,
+        "Weightings": 0.74,
+        "NetAssets": 35823445.0
+      },
+      {
+        "StockTicker": "VWOB",
+        "SecurityName": "Vanguard Emerging Markets Government Bond ETF",
+        "Shares": 4071.0,
+        "Price": 62.49,
+        "MarketValue": 254396.79,
+        "Weightings": 0.71,
+        "NetAssets": 35823445.0
+      },
+      {
+        "StockTicker": "DXZ6 Curncy",
+        "SecurityName": "DOLLAR INDEX      Dec26",
+        "Shares": 2.0,
+        "Price": 104.68,
+        "MarketValue": 209360.0,
+        "Weightings": 0.58,
+        "NetAssets": 35823445.0
+      },
+      {
+        "StockTicker": "XLF",
+        "SecurityName": "State Street Financial Select Sector SPDR ETF",
+        "Shares": 2760.0,
+        "Price": 56.84,
+        "MarketValue": 156878.4,
+        "Weightings": 0.44,
+        "NetAssets": 35823445.0
+      },
+      {
+        "StockTicker": "XBI",
+        "SecurityName": "State Street SPDR S&P Biotech ETF",
+        "Shares": 941.0,
+        "Price": 160.36,
+        "MarketValue": 150898.76,
+        "Weightings": 0.42,
+        "NetAssets": 35823445.0
+      },
+      {
+        "StockTicker": "XLY",
+        "SecurityName": "State Street Consumer Discretionary Select Sector SPDR ETF",
+        "Shares": 1150.0,
+        "Price": 121.41,
+        "MarketValue": 139621.5,
+        "Weightings": 0.39,
+        "NetAssets": 35823445.0
+      },
+      {
+        "StockTicker": "XLE",
+        "SecurityName": "State Street Energy Select Sector SPDR ETF",
+        "Shares": 2207.0,
+        "Price": 63.09,
+        "MarketValue": 139239.63,
+        "Weightings": 0.39,
+        "NetAssets": 35823445.0
+      },
+      {
+        "StockTicker": "EWY",
+        "SecurityName": "iShares MSCI South Korea ETF",
+        "Shares": 407.0,
+        "Price": 149.04,
+        "MarketValue": 60659.28,
+        "Weightings": 0.17,
+        "NetAssets": 35823445.0
+      },
+      {
+        "StockTicker": "PFF",
+        "SecurityName": "iShares Preferred and Income Securities ETF",
+        "Shares": 1791.0,
+        "Price": 27.87,
+        "MarketValue": 49915.17,
+        "Weightings": 0.14,
+        "NetAssets": 35823445.0
+      },
+      {
+        "StockTicker": "EWW",
+        "SecurityName": "iShares MSCI Mexico ETF",
+        "Shares": 447.0,
+        "Price": 73.24,
+        "MarketValue": 32738.28,
+        "Weightings": 0.09,
+        "NetAssets": 35823445.0
+      },
+      {
+        "StockTicker": "XLV",
+        "SecurityName": "State Street Health Care Select Sector SPDR ETF",
+        "Shares": 88.0,
+        "Price": 180.79,
+        "MarketValue": 15909.52,
+        "Weightings": 0.04,
+        "NetAssets": 35823445.0
+      },
+      {
+        "StockTicker": "XHB",
+        "SecurityName": "State Street SPDR S&P Homebuilders ETF",
+        "Shares": 113.0,
+        "Price": 102.08,
+        "MarketValue": 11535.04,
+        "Weightings": 0.03,
+        "NetAssets": 35823445.0
+      },
+      {
+        "StockTicker": "EUR",
+        "SecurityName": "EURO",
+        "Shares": -52.0,
+        "Price": 1.0,
+        "MarketValue": -57.09,
+        "Weightings": 0.0,
+        "NetAssets": 35823445.0
+      },
+      {
+        "StockTicker": "BPZ6 Curncy",
+        "SecurityName": "BP CURRENCY FUT   Dec26",
+        "Shares": -1.0,
+        "Price": 130.15,
+        "MarketValue": -81343.75,
+        "Weightings": -0.23,
+        "NetAssets": 35823445.0
+      },
+      {
+        "StockTicker": "SFZ6 Curncy",
+        "SecurityName": "CHF CURRENCY FUT  Dec26",
+        "Shares": -1.0,
+        "Price": 118.26,
+        "MarketValue": -147825.0,
+        "Weightings": -0.41,
+        "NetAssets": 35823445.0
+      },
+      {
+        "StockTicker": "JYZ6 Curncy",
+        "SecurityName": "JPN YEN CURR FUT  Dec26",
+        "Shares": -3.0,
+        "Price": 62.24,
+        "MarketValue": -233400.0,
+        "Weightings": -0.65,
+        "NetAssets": 35823445.0
+      },
+      {
+        "StockTicker": "XARZ6 Index",
+        "SecurityName": "Emini S&P ReEstateDec26",
+        "Shares": -5.0,
+        "Price": 213.45,
+        "MarketValue": -266812.5,
+        "Weightings": -0.74,
+        "NetAssets": 35823445.0
+      },
+      {
+        "StockTicker": "UBZ6 Comdty",
+        "SecurityName": "EURO-BUXL 30Y BND Dec26",
+        "Shares": -4.0,
+        "Price": 105.04,
+        "MarketValue": -456924.11,
+        "Weightings": -1.28,
+        "NetAssets": 35823445.0
+      },
+      {
+        "StockTicker": "USH7 Comdty",
+        "SecurityName": "US LONG BOND(CBT) Mar27",
+        "Shares": -5.0,
+        "Price": 105.65625,
+        "MarketValue": -528281.25,
+        "Weightings": -1.47,
+        "NetAssets": 35823445.0
+      },
+      {
+        "StockTicker": "OEZ6 Comdty",
+        "SecurityName": "EURO-BOBL FUTURE  Dec26",
+        "Shares": -5.0,
+        "Price": 113.18,
+        "MarketValue": -615416.4,
+        "Weightings": -1.72,
+        "NetAssets": 35823445.0
+      },
+      {
+        "StockTicker": "CDZ6 Curncy",
+        "SecurityName": "C$ CURRENCY FUT   Dec26",
+        "Shares": -11.0,
+        "Price": 70.095,
+        "MarketValue": -771045.0,
+        "Weightings": -2.15,
+        "NetAssets": 35823445.0
+      },
+      {
+        "StockTicker": "ECZ6 Curncy",
+        "SecurityName": "EURO FX CURR FUT  Dec26",
+        "Shares": -7.0,
+        "Price": 1.0867,
+        "MarketValue": -950862.5,
+        "Weightings": -2.65,
+        "NetAssets": 35823445.0
+      },
+      {
+        "StockTicker": "TUH7 Comdty",
+        "SecurityName": "US 2YR NOTE (CBT) Mar27",
+        "Shares": -5.0,
+        "Price": 101.75,
+        "MarketValue": -1017500.0,
+        "Weightings": -2.84,
+        "NetAssets": 35823445.0
+      },
+      {
+        "StockTicker": "DUZ6 Comdty",
+        "SecurityName": "EURO-SCHATZ FUT   Dec26",
+        "Shares": -10.0,
+        "Price": 104.885,
+        "MarketValue": -1140624.66,
+        "Weightings": -3.18,
+        "NetAssets": 35823445.0
+      },
+      {
+        "StockTicker": "TYH7 Comdty",
+        "SecurityName": "US 10YR NOTE (CBT)Mar27",
+        "Shares": -16.0,
+        "Price": 105.6875,
+        "MarketValue": -1691000.0,
+        "Weightings": -4.72,
+        "NetAssets": 35823445.0
+      },
+      {
+        "StockTicker": "FVH7 Comdty",
+        "SecurityName": "US 5YR NOTE (CBT) Mar27",
+        "Shares": -87.0,
+        "Price": 104.117188,
+        "MarketValue": -9058195.36,
+        "Weightings": -25.29,
+        "NetAssets": 35823445.0
+      }
+    ],
+    "HFGM": [
+      {
+        "StockTicker": "FGXXX",
+        "SecurityName": "First American Government Obligations Fund 12/01/2031",
+        "Shares": 74818291.0,
+        "Price": 100.0,
+        "MarketValue": 74818290.91,
+        "Weightings": 68.03,
+        "NetAssets": 109983072.0
+      },
+      {
+        "StockTicker": "ESZ6 Index",
+        "SecurityName": "S&P500 EMINI FUT  Dec26",
+        "Shares": 149.0,
+        "Price": 7415.25,
+        "MarketValue": 55243612.5,
+        "Weightings": 50.23,
+        "NetAssets": 109983072.0
+      },
+      {
+        "StockTicker": "IBYH7 Index",
+        "SecurityName": "iBoxx iSh $HY Fut Mar27",
+        "Shares": 244.0,
+        "Price": 181.45,
+        "MarketValue": 44273800.0,
+        "Weightings": 40.26,
+        "NetAssets": 109983072.0
+      },
+      {
+        "StockTicker": "ADZ6 Curncy",
+        "SecurityName": "AUDUSD Crncy Fut  Dec26",
+        "Shares": 539.0,
+        "Price": 66.27,
+        "MarketValue": 35719530.0,
+        "Weightings": 32.48,
+        "NetAssets": 109983072.0
+      },
+      {
+        "StockTicker": "Cash&Other",
+        "SecurityName": "Cash & Other",
+        "Shares": 32732271.0,
+        "Price": 1.0,
+        "MarketValue": 32732270.78,
+        "Weightings": 29.76,
+        "NetAssets": 109983072.0
+      },
+      {
+        "StockTicker": "RTYZ6 Index",
+        "SecurityName": "E-Mini Russ 2000  Dec26",
+        "Shares": 140.0,
+        "Price": 2771.1,
+        "MarketValue": 19397700.0,
+        "Weightings": 17.64,
+        "NetAssets": 109983072.0
+      },
+      {
+        "StockTicker": "RXZ6 Comdty",
+        "SecurityName": "EURO-BUND FUTURE  Dec26",
+        "Shares": 134.0,
+        "Price": 122.43,
+        "MarketValue": 17841116.21,
+        "Weightings": 16.22,
+        "NetAssets": 109983072.0
+      },
+      {
+        "StockTicker": "DXZ6 Curncy",
+        "SecurityName": "DOLLAR INDEX      Dec26",
+        "Shares": 119.0,
+        "Price": 104.68,
+        "MarketValue": 12456920.0,
+        "Weightings": 11.33,
+        "NetAssets": 109983072.0
+      },
+      {
+        "StockTicker": "S F7 Comdty",
+        "SecurityName": "SOYBEAN FUTURE    Jan27",
+        "Shares": 156.0,
+        "Price": 1271.0,
+        "MarketValue": 9913800.0,
+        "Weightings": 9.01,
+        "NetAssets": 109983072.0
+      },
+      {
+        "StockTicker": "SBH7 Comdty",
+        "SecurityName": "SUGAR #11 (WORLD) Mar27",
+        "Shares": 432.0,
+        "Price": 18.3,
+        "MarketValue": 8854272.0,
+        "Weightings": 8.05,
+        "NetAssets": 109983072.0
+      },
+      {
+        "StockTicker": "GCG7 Comdty",
+        "SecurityName": "GOLD 100 OZ FUTR  Feb27",
+        "Shares": 22.0,
+        "Price": 3627.7,
+        "MarketValue": 7980940.0,
+        "Weightings": 7.26,
+        "NetAssets": 109983072.0
+      },
+      {
+        "StockTicker": "CLF7 Comdty",
+        "SecurityName": "WTI CRUDE FUTURE  Jan27",
+        "Shares": 92.0,
+        "Price": 86.41,
+        "MarketValue": 7949720.0,
+        "Weightings": 7.23,
+        "NetAssets": 109983072.0
+      },
+      {
+        "StockTicker": "NXZ6 Index",
+        "SecurityName": "NIKKEI 225  (CME) Dec26",
+        "Shares": 24.0,
+        "Price": 61205.0,
+        "MarketValue": 7344600.0,
+        "Weightings": 6.68,
+        "NetAssets": 109983072.0
+      },
+      {
+        "StockTicker": "HGH7 Comdty",
+        "SecurityName": "COPPER FUTURE     Mar27",
+        "Shares": 51.0,
+        "Price": 558.7,
+        "MarketValue": 7123425.0,
+        "Weightings": 6.48,
+        "NetAssets": 109983072.0
+      },
+      {
+        "StockTicker": "UXZ6 Index",
+        "SecurityName": "CBOE VIX FUTURE   Dec26",
+        "Shares": 295.0,
+        "Price": 19.5987,
+        "MarketValue": 5781616.5,
+        "Weightings": 5.26,
+        "NetAssets": 109983072.0
+      },
+      {
+        "StockTicker": "C H7 Comdty",
+        "SecurityName": "CORN FUTURE       Mar27",
+        "Shares": 247.0,
+        "Price": 460.5,
+        "MarketValue": 5687175.0,
+        "Weightings": 5.17,
+        "NetAssets": 109983072.0
+      },
+      {
+        "StockTicker": "CTH7 Comdty",
+        "SecurityName": "COTTON NO.2 FUTR  Mar27",
+        "Shares": 57.0,
+        "Price": 88.54,
+        "MarketValue": 2523390.0,
+        "Weightings": 2.29,
+        "NetAssets": 109983072.0
+      },
+      {
+        "StockTicker": "VWOB",
+        "SecurityName": "Vanguard Emerging Markets Government Bond ETF",
+        "Shares": 39217.0,
+        "Price": 62.49,
+        "MarketValue": 2450670.33,
+        "Weightings": 2.23,
+        "NetAssets": 109983072.0
+      },
+      {
+        "StockTicker": "NGH27 Comdty",
+        "SecurityName": "NATURAL GAS FUTR  Mar27",
+        "Shares": 78.0,
+        "Price": 2.378,
+        "MarketValue": 1854840.0,
+        "Weightings": 1.69,
+        "NetAssets": 109983072.0
+      },
+      {
+        "StockTicker": "CCH7 COMDTY",
+        "SecurityName": "COCOA FUTURE      Mar27",
+        "Shares": 30.0,
+        "Price": 5216.0,
+        "MarketValue": 1564800.0,
+        "Weightings": 1.42,
+        "NetAssets": 109983072.0
+      },
+      {
+        "StockTicker": "LAZ26 Comdty",
+        "SecurityName": "LME PRI ALUM FUTR Dec26",
+        "Shares": 17.0,
+        "Price": 2950.51,
+        "MarketValue": 1253966.75,
+        "Weightings": 1.14,
+        "NetAssets": 109983072.0
+      },
+      {
+        "StockTicker": "LNZ6 Comdty",
+        "SecurityName": "LME NICKEL FUTURE Dec26",
+        "Shares": 5.0,
+        "Price": 15927.5898,
+        "MarketValue": 477827.69,
+        "Weightings": 0.43,
+        "NetAssets": 109983072.0
+      },
+      {
+        "StockTicker": "HKD",
+        "SecurityName": "HONG KONG DOLLAR",
+        "Shares": -4946.0,
+        "Price": 1.0,
+        "MarketValue": -631.11,
+        "Weightings": 0.0,
+        "NetAssets": 109983072.0
+      },
+      {
+        "StockTicker": "EUR",
+        "SecurityName": "EURO",
+        "Shares": -757.0,
+        "Price": 1.0,
+        "MarketValue": -823.04,
+        "Weightings": 0.0,
+        "NetAssets": 109983072.0
+      },
+      {
+        "StockTicker": "GBP",
+        "SecurityName": "BRITISH POUNDS",
+        "Shares": -22.0,
+        "Price": 1.0,
+        "MarketValue": -29.25,
+        "Weightings": 0.0,
+        "NetAssets": 109983072.0
+      },
+      {
+        "StockTicker": "KCH7 Comdty",
+        "SecurityName": "COFFEE 'C' FUTURE Mar27",
+        "Shares": -2.0,
+        "Price": 263.45,
+        "MarketValue": -197587.5,
+        "Weightings": -0.18,
+        "NetAssets": 109983072.0
+      },
+      {
+        "StockTicker": "VGZ6 Index",
+        "SecurityName": "EURO STOXX 50     Dec26",
+        "Shares": -4.0,
+        "Price": 6147.0,
+        "MarketValue": -267394.57,
+        "Weightings": -0.24,
+        "NetAssets": 109983072.0
+      },
+      {
+        "StockTicker": "HIZ6 Index",
+        "SecurityName": "HANG SENG IDX FUT Dec26",
+        "Shares": -7.0,
+        "Price": 22820.0,
+        "MarketValue": -1019048.96,
+        "Weightings": -0.93,
+        "NetAssets": 109983072.0
+      },
+      {
+        "StockTicker": "G H7 Comdty",
+        "SecurityName": "LONG GILT FUTURE  Mar27",
+        "Shares": -20.0,
+        "Price": 85.89,
+        "MarketValue": -2238117.57,
+        "Weightings": -2.03,
+        "NetAssets": 109983072.0
+      },
+      {
+        "StockTicker": "MESZ6 Index",
+        "SecurityName": "MSCI EmgMkt       Dec26",
+        "Shares": -36.0,
+        "Price": 1540.5,
+        "MarketValue": -2772900.0,
+        "Weightings": -2.52,
+        "NetAssets": 109983072.0
+      },
+      {
+        "StockTicker": "LHG7 Comdty",
+        "SecurityName": "LEAN HOGS FUTURE  Feb27",
+        "Shares": -224.0,
+        "Price": 60.1,
+        "MarketValue": -5384960.0,
+        "Weightings": -4.9,
+        "NetAssets": 109983072.0
+      },
+      {
+        "StockTicker": "NQZ6 Index",
+        "SecurityName": "NASDAQ 100 E-MINI Dec26",
+        "Shares": -11.0,
+        "Price": 27563.25,
+        "MarketValue": -6063915.0,
+        "Weightings": -5.51,
+        "NetAssets": 109983072.0
+      },
+      {
+        "StockTicker": "LCG7 Comdty",
+        "SecurityName": "LIVE CATTLE FUTR  Feb27",
+        "Shares": -68.0,
+        "Price": 228.55,
+        "MarketValue": -6216560.0,
+        "Weightings": -5.65,
+        "NetAssets": 109983072.0
+      },
+      {
+        "StockTicker": "SFZ6 Curncy",
+        "SecurityName": "CHF CURRENCY FUT  Dec26",
+        "Shares": -66.0,
+        "Price": 118.26,
+        "MarketValue": -9756450.0,
+        "Weightings": -8.87,
+        "NetAssets": 109983072.0
+      },
+      {
+        "StockTicker": "JYZ6 Curncy",
+        "SecurityName": "JPN YEN CURR FUT  Dec26",
+        "Shares": -133.0,
+        "Price": 62.24,
+        "MarketValue": -10347400.0,
+        "Weightings": -9.41,
+        "NetAssets": 109983072.0
+      },
+      {
+        "StockTicker": "MFSZ6 Index",
+        "SecurityName": "MSCI EAFE         Dec26",
+        "Shares": -69.0,
+        "Price": 3020.1,
+        "MarketValue": -10419345.0,
+        "Weightings": -9.47,
+        "NetAssets": 109983072.0
+      },
+      {
+        "StockTicker": "BPZ6 Curncy",
+        "SecurityName": "BP CURRENCY FUT   Dec26",
+        "Shares": -179.0,
+        "Price": 130.15,
+        "MarketValue": -14560531.25,
+        "Weightings": -13.24,
+        "NetAssets": 109983072.0
+      },
+      {
+        "StockTicker": "UBZ6 Comdty",
+        "SecurityName": "EURO-BUXL 30Y BND Dec26",
+        "Shares": -220.0,
+        "Price": 105.04,
+        "MarketValue": -25130826.28,
+        "Weightings": -22.85,
+        "NetAssets": 109983072.0
+      },
+      {
+        "StockTicker": "USH7 Comdty",
+        "SecurityName": "US LONG BOND(CBT) Mar27",
+        "Shares": -298.0,
+        "Price": 105.65625,
+        "MarketValue": -31485562.5,
+        "Weightings": -28.63,
+        "NetAssets": 109983072.0
+      },
+      {
+        "StockTicker": "CDZ6 Curncy",
+        "SecurityName": "C$ CURRENCY FUT   Dec26",
+        "Shares": -478.0,
+        "Price": 70.095,
+        "MarketValue": -33505410.0,
+        "Weightings": -30.46,
+        "NetAssets": 109983072.0
+      },
+      {
+        "StockTicker": "OEZ6 Comdty",
+        "SecurityName": "EURO-BOBL FUTURE  Dec26",
+        "Shares": -326.0,
+        "Price": 113.18,
+        "MarketValue": -40125149.53,
+        "Weightings": -36.48,
+        "NetAssets": 109983072.0
+      },
+      {
+        "StockTicker": "ECZ6 Curncy",
+        "SecurityName": "EURO FX CURR FUT  Dec26",
+        "Shares": -374.0,
+        "Price": 1.0867,
+        "MarketValue": -50803225.0,
+        "Weightings": -46.19,
+        "NetAssets": 109983072.0
+      },
+      {
+        "StockTicker": "DUZ6 Comdty",
+        "SecurityName": "EURO-SCHATZ FUT   Dec26",
+        "Shares": -483.0,
+        "Price": 104.885,
+        "MarketValue": -55092171.09,
+        "Weightings": -50.09,
+        "NetAssets": 109983072.0
+      },
+      {
+        "StockTicker": "TYH7 Comdty",
+        "SecurityName": "US 10YR NOTE (CBT)Mar27",
+        "Shares": -561.0,
+        "Price": 105.6875,
+        "MarketValue": -59290687.5,
+        "Weightings": -53.91,
+        "NetAssets": 109983072.0
+      },
+      {
+        "StockTicker": "TUH7 Comdty",
+        "SecurityName": "US 2YR NOTE (CBT) Mar27",
+        "Shares": -328.0,
+        "Price": 101.75,
+        "MarketValue": -66748000.0,
+        "Weightings": -60.69,
+        "NetAssets": 109983072.0
+      },
+      {
+        "StockTicker": "FVH7 Comdty",
+        "SecurityName": "US 5YR NOTE (CBT) Mar27",
+        "Shares": -945.0,
+        "Price": 104.117188,
+        "MarketValue": -98390742.66,
+        "Weightings": -89.46,
+        "NetAssets": 109983072.0
+      }
+    ],
+    "HFMF": [
+      {
+        "StockTicker": "FGXXX",
+        "SecurityName": "First American Government Obligations Fund 12/01/2031",
+        "Shares": 18464708.0,
+        "Price": 100.0,
+        "MarketValue": 18464708.33,
+        "Weightings": 76.6,
+        "NetAssets": 24105984.0
+      },
+      {
+        "StockTicker": "ESZ6 Index",
+        "SecurityName": "S&P500 EMINI FUT  Dec26",
+        "Shares": 22.0,
+        "Price": 7415.25,
+        "MarketValue": 8156775.0,
+        "Weightings": 33.84,
+        "NetAssets": 24105984.0
+      },
+      {
+        "StockTicker": "ADZ6 Curncy",
+        "SecurityName": "AUDUSD Crncy Fut  Dec26",
+        "Shares": 87.0,
+        "Price": 66.27,
+        "MarketValue": 5765490.0,
+        "Weightings": 23.92,
+        "NetAssets": 24105984.0
+      },
+      {
+        "StockTicker": "Cash&Other",
+        "SecurityName": "Cash & Other",
+        "Shares": 5642634.0,
+        "Price": 1.0,
+        "MarketValue": 5642634.47,
+        "Weightings": 23.41,
+        "NetAssets": 24105984.0
+      },
+      {
+        "StockTicker": "RXZ6 Comdty",
+        "SecurityName": "EURO-BUND FUTURE  Dec26",
+        "Shares": 33.0,
+        "Price": 122.43,
+        "MarketValue": 4393707.72,
+        "Weightings": 18.23,
+        "NetAssets": 24105984.0
+      },
+      {
+        "StockTicker": "RTYZ6 Index",
+        "SecurityName": "E-Mini Russ 2000  Dec26",
+        "Shares": 21.0,
+        "Price": 2771.1,
+        "MarketValue": 2909655.0,
+        "Weightings": 12.07,
+        "NetAssets": 24105984.0
+      },
+      {
+        "StockTicker": "S F7 Comdty",
+        "SecurityName": "SOYBEAN FUTURE    Jan27",
+        "Shares": 35.0,
+        "Price": 1271.0,
+        "MarketValue": 2224250.0,
+        "Weightings": 9.23,
+        "NetAssets": 24105984.0
+      },
+      {
+        "StockTicker": "SBH7 Comdty",
+        "SecurityName": "SUGAR #11 (WORLD) Mar27",
+        "Shares": 99.0,
+        "Price": 18.3,
+        "MarketValue": 2029104.0,
+        "Weightings": 8.42,
+        "NetAssets": 24105984.0
+      },
+      {
+        "StockTicker": "CLF7 Comdty",
+        "SecurityName": "WTI CRUDE FUTURE  Jan27",
+        "Shares": 20.0,
+        "Price": 86.41,
+        "MarketValue": 1728200.0,
+        "Weightings": 7.17,
+        "NetAssets": 24105984.0
+      },
+      {
+        "StockTicker": "C H7 Comdty",
+        "SecurityName": "CORN FUTURE       Mar27",
+        "Shares": 58.0,
+        "Price": 460.5,
+        "MarketValue": 1335450.0,
+        "Weightings": 5.54,
+        "NetAssets": 24105984.0
+      },
+      {
+        "StockTicker": "HGH7 Comdty",
+        "SecurityName": "COPPER FUTURE     Mar27",
+        "Shares": 8.0,
+        "Price": 558.7,
+        "MarketValue": 1117400.0,
+        "Weightings": 4.64,
+        "NetAssets": 24105984.0
+      },
+      {
+        "StockTicker": "UXZ6 Index",
+        "SecurityName": "CBOE VIX FUTURE   Dec26",
+        "Shares": 36.0,
+        "Price": 19.5987,
+        "MarketValue": 705553.2,
+        "Weightings": 2.93,
+        "NetAssets": 24105984.0
+      },
+      {
+        "StockTicker": "CTH7 Comdty",
+        "SecurityName": "COTTON NO.2 FUTR  Mar27",
+        "Shares": 13.0,
+        "Price": 88.54,
+        "MarketValue": 575510.0,
+        "Weightings": 2.39,
+        "NetAssets": 24105984.0
+      },
+      {
+        "StockTicker": "NGH27 Comdty",
+        "SecurityName": "NATURAL GAS FUTR  Mar27",
+        "Shares": 14.0,
+        "Price": 2.378,
+        "MarketValue": 332920.0,
+        "Weightings": 1.38,
+        "NetAssets": 24105984.0
+      },
+      {
+        "StockTicker": "CCH7 COMDTY",
+        "SecurityName": "COCOA FUTURE      Mar27",
+        "Shares": 3.0,
+        "Price": 5216.0,
+        "MarketValue": 156480.0,
+        "Weightings": 0.65,
+        "NetAssets": 24105984.0
+      },
+      {
+        "StockTicker": "KCH7 Comdty",
+        "SecurityName": "COFFEE 'C' FUTURE Mar27",
+        "Shares": -1.0,
+        "Price": 263.45,
+        "MarketValue": -98793.75,
+        "Weightings": -0.41,
+        "NetAssets": 24105984.0
+      },
+      {
+        "StockTicker": "G H7 Comdty",
+        "SecurityName": "LONG GILT FUTURE  Mar27",
+        "Shares": -4.0,
+        "Price": 85.89,
+        "MarketValue": -447623.51,
+        "Weightings": -1.86,
+        "NetAssets": 24105984.0
+      },
+      {
+        "StockTicker": "VGZ6 Index",
+        "SecurityName": "EURO STOXX 50     Dec26",
+        "Shares": -9.0,
+        "Price": 6147.0,
+        "MarketValue": -601637.78,
+        "Weightings": -2.5,
+        "NetAssets": 24105984.0
+      },
+      {
+        "StockTicker": "GCG7 Comdty",
+        "SecurityName": "GOLD 100 OZ FUTR  Feb27",
+        "Shares": -3.0,
+        "Price": 3627.7,
+        "MarketValue": -1088310.0,
+        "Weightings": -4.51,
+        "NetAssets": 24105984.0
+      },
+      {
+        "StockTicker": "NQZ6 Index",
+        "SecurityName": "NASDAQ 100 E-MINI Dec26",
+        "Shares": -2.0,
+        "Price": 27563.25,
+        "MarketValue": -1102530.0,
+        "Weightings": -4.57,
+        "NetAssets": 24105984.0
+      },
+      {
+        "StockTicker": "LHG7 Comdty",
+        "SecurityName": "LEAN HOGS FUTURE  Feb27",
+        "Shares": -55.0,
+        "Price": 60.1,
+        "MarketValue": -1322200.0,
+        "Weightings": -5.48,
+        "NetAssets": 24105984.0
+      },
+      {
+        "StockTicker": "LCG7 Comdty",
+        "SecurityName": "LIVE CATTLE FUTR  Feb27",
+        "Shares": -19.0,
+        "Price": 228.55,
+        "MarketValue": -1736980.0,
+        "Weightings": -7.21,
+        "NetAssets": 24105984.0
+      },
+      {
+        "StockTicker": "JYZ6 Curncy",
+        "SecurityName": "JPN YEN CURR FUT  Dec26",
+        "Shares": -27.0,
+        "Price": 62.24,
+        "MarketValue": -2100600.0,
+        "Weightings": -8.71,
+        "NetAssets": 24105984.0
+      },
+      {
+        "StockTicker": "NXZ6 Index",
+        "SecurityName": "NIKKEI 225  (CME) Dec26",
+        "Shares": -7.0,
+        "Price": 61205.0,
+        "MarketValue": -2142175.0,
+        "Weightings": -8.89,
+        "NetAssets": 24105984.0
+      },
+      {
+        "StockTicker": "MESZ6 Index",
+        "SecurityName": "MSCI EmgMkt       Dec26",
+        "Shares": -43.0,
+        "Price": 1540.5,
+        "MarketValue": -3312075.0,
+        "Weightings": -13.74,
+        "NetAssets": 24105984.0
+      },
+      {
+        "StockTicker": "MFSZ6 Index",
+        "SecurityName": "MSCI EAFE         Dec26",
+        "Shares": -28.0,
+        "Price": 3020.1,
+        "MarketValue": -4228140.0,
+        "Weightings": -17.54,
+        "NetAssets": 24105984.0
+      },
+      {
+        "StockTicker": "BPZ6 Curncy",
+        "SecurityName": "BP CURRENCY FUT   Dec26",
+        "Shares": -67.0,
+        "Price": 130.15,
+        "MarketValue": -5450031.25,
+        "Weightings": -22.61,
+        "NetAssets": 24105984.0
+      },
+      {
+        "StockTicker": "UBZ6 Comdty",
+        "SecurityName": "EURO-BUXL 30Y BND Dec26",
+        "Shares": -54.0,
+        "Price": 105.04,
+        "MarketValue": -6168475.54,
+        "Weightings": -25.59,
+        "NetAssets": 24105984.0
+      },
+      {
+        "StockTicker": "CDZ6 Curncy",
+        "SecurityName": "C$ CURRENCY FUT   Dec26",
+        "Shares": -90.0,
+        "Price": 70.095,
+        "MarketValue": -6308550.0,
+        "Weightings": -26.17,
+        "NetAssets": 24105984.0
+      },
+      {
+        "StockTicker": "USH7 Comdty",
+        "SecurityName": "US LONG BOND(CBT) Mar27",
+        "Shares": -75.0,
+        "Price": 105.65625,
+        "MarketValue": -7924218.75,
+        "Weightings": -32.87,
+        "NetAssets": 24105984.0
+      },
+      {
+        "StockTicker": "OEZ6 Comdty",
+        "SecurityName": "EURO-BOBL FUTURE  Dec26",
+        "Shares": -80.0,
+        "Price": 113.18,
+        "MarketValue": -9846662.46,
+        "Weightings": -40.85,
+        "NetAssets": 24105984.0
+      },
+      {
+        "StockTicker": "ECZ6 Curncy",
+        "SecurityName": "EURO FX CURR FUT  Dec26",
+        "Shares": -85.0,
+        "Price": 1.0867,
+        "MarketValue": -11546187.5,
+        "Weightings": -47.9,
+        "NetAssets": 24105984.0
+      },
+      {
+        "StockTicker": "DUZ6 Comdty",
+        "SecurityName": "EURO-SCHATZ FUT   Dec26",
+        "Shares": -119.0,
+        "Price": 104.885,
+        "MarketValue": -13573433.46,
+        "Weightings": -56.31,
+        "NetAssets": 24105984.0
+      },
+      {
+        "StockTicker": "TYH7 Comdty",
+        "SecurityName": "US 10YR NOTE (CBT)Mar27",
+        "Shares": -139.0,
+        "Price": 105.6875,
+        "MarketValue": -14690562.5,
+        "Weightings": -60.94,
+        "NetAssets": 24105984.0
+      },
+      {
+        "StockTicker": "TUH7 Comdty",
+        "SecurityName": "US 2YR NOTE (CBT) Mar27",
+        "Shares": -81.0,
+        "Price": 101.75,
+        "MarketValue": -16483500.0,
+        "Weightings": -68.38,
+        "NetAssets": 24105984.0
+      },
+      {
+        "StockTicker": "FVH7 Comdty",
+        "SecurityName": "US 5YR NOTE (CBT) Mar27",
+        "Shares": -161.0,
+        "Price": 104.117188,
+        "MarketValue": -16762867.27,
+        "Weightings": -69.54,
+        "NetAssets": 24105984.0
+      }
+    ],
+    "HFEQ": [
+      {
+        "StockTicker": "FGXXX",
+        "SecurityName": "First American Government Obligations Fund 12/01/2031",
+        "Shares": 5091251.0,
+        "Price": 100.0,
+        "MarketValue": 5091250.52,
+        "Weightings": 48.18,
+        "NetAssets": 10567990.0
+      },
+      {
+        "StockTicker": "MESZ6 Index",
+        "SecurityName": "MSCI EmgMkt       Dec26",
+        "Shares": 39.0,
+        "Price": 1540.5,
+        "MarketValue": 3003975.0,
+        "Weightings": 28.43,
+        "NetAssets": 10567990.0
+      },
+      {
+        "StockTicker": "NQZ6 Index",
+        "SecurityName": "NASDAQ 100 E-MINI Dec26",
+        "Shares": 3.0,
+        "Price": 27563.25,
+        "MarketValue": 1653795.0,
+        "Weightings": 15.65,
+        "NetAssets": 10567990.0
+      },
+      {
+        "StockTicker": "ESZ6 Index",
+        "SecurityName": "S&P500 EMINI FUT  Dec26",
+        "Shares": 4.0,
+        "Price": 7415.25,
+        "MarketValue": 1483050.0,
+        "Weightings": 14.03,
+        "NetAssets": 10567990.0
+      },
+      {
+        "StockTicker": "Cash&Other",
+        "SecurityName": "Cash & Other",
+        "Shares": 1248281.0,
+        "Price": 1.0,
+        "MarketValue": 1248281.37,
+        "Weightings": 11.81,
+        "NetAssets": 10567990.0
+      },
+      {
+        "StockTicker": "MFSZ6 Index",
+        "SecurityName": "MSCI EAFE         Dec26",
+        "Shares": 8.0,
+        "Price": 3020.1,
+        "MarketValue": 1208040.0,
+        "Weightings": 11.43,
+        "NetAssets": 10567990.0
+      },
+      {
+        "StockTicker": "VTV",
+        "SecurityName": "Vanguard Morningstar Value ETF",
+        "Shares": 4462.0,
+        "Price": 223.84,
+        "MarketValue": 998774.08,
+        "Weightings": 9.45,
+        "NetAssets": 10567990.0
+      },
+      {
+        "StockTicker": "NXZ6 Index",
+        "SecurityName": "NIKKEI 225  (CME) Dec26",
+        "Shares": 3.0,
+        "Price": 61205.0,
+        "MarketValue": 918075.0,
+        "Weightings": 8.69,
+        "NetAssets": 10567990.0
+      },
+      {
+        "StockTicker": "VFMO",
+        "SecurityName": "Vanguard US Momentum Factor ETF",
+        "Shares": 4223.0,
+        "Price": 209.29,
+        "MarketValue": 883831.67,
+        "Weightings": 8.36,
+        "NetAssets": 10567990.0
+      },
+      {
+        "StockTicker": "VGZ6 Index",
+        "SecurityName": "EURO STOXX 50     Dec26",
+        "Shares": 12.0,
+        "Price": 6147.0,
+        "MarketValue": 802183.7,
+        "Weightings": 7.59,
+        "NetAssets": 10567990.0
+      },
+      {
+        "StockTicker": "VO",
+        "SecurityName": "Vanguard Morningstar Mid-Cap ETF",
+        "Shares": 7658.0,
+        "Price": 81.33,
+        "MarketValue": 622825.14,
+        "Weightings": 5.89,
+        "NetAssets": 10567990.0
+      },
+      {
+        "StockTicker": "UXZ6 Index",
+        "SecurityName": "CBOE VIX FUTURE   Dec26",
+        "Shares": 31.0,
+        "Price": 19.5987,
+        "MarketValue": 607559.7,
+        "Weightings": 5.75,
+        "NetAssets": 10567990.0
+      },
+      {
+        "StockTicker": "XLI",
+        "SecurityName": "State Street Industrial Select Sector SPDR ETF",
+        "Shares": 3315.0,
+        "Price": 170.02,
+        "MarketValue": 563616.3,
+        "Weightings": 5.33,
+        "NetAssets": 10567990.0
+      },
+      {
+        "StockTicker": "RTYZ6 Index",
+        "SecurityName": "E-Mini Russ 2000  Dec26",
+        "Shares": 4.0,
+        "Price": 2771.1,
+        "MarketValue": 554220.0,
+        "Weightings": 5.24,
+        "NetAssets": 10567990.0
+      },
+      {
+        "StockTicker": "XRT",
+        "SecurityName": "State Street SPDR S&P Retail ETF",
+        "Shares": 4688.0,
+        "Price": 88.55,
+        "MarketValue": 415122.4,
+        "Weightings": 3.93,
+        "NetAssets": 10567990.0
+      },
+      {
+        "StockTicker": "XLB",
+        "SecurityName": "State Street Materials Select Sector SPDR ETF",
+        "Shares": 6138.0,
+        "Price": 51.7,
+        "MarketValue": 317334.6,
+        "Weightings": 3.0,
+        "NetAssets": 10567990.0
+      },
+      {
+        "StockTicker": "XBI",
+        "SecurityName": "State Street SPDR S&P Biotech ETF",
+        "Shares": 1149.0,
+        "Price": 160.36,
+        "MarketValue": 184253.64,
+        "Weightings": 1.74,
+        "NetAssets": 10567990.0
+      },
+      {
+        "StockTicker": "IXAZ6 Index",
+        "SecurityName": "XAF Financial     Dec26",
+        "Shares": 1.0,
+        "Price": 700.29,
+        "MarketValue": 175072.5,
+        "Weightings": 1.66,
+        "NetAssets": 10567990.0
+      },
+      {
+        "StockTicker": "XLY",
+        "SecurityName": "State Street Consumer Discretionary Select Sector SPDR ETF",
+        "Shares": 1095.0,
+        "Price": 121.41,
+        "MarketValue": 132943.95,
+        "Weightings": 1.26,
+        "NetAssets": 10567990.0
+      },
+      {
+        "StockTicker": "XLE",
+        "SecurityName": "State Street Energy Select Sector SPDR ETF",
+        "Shares": 1744.0,
+        "Price": 63.09,
+        "MarketValue": 110028.96,
+        "Weightings": 1.04,
+        "NetAssets": 10567990.0
+      },
+      {
+        "StockTicker": "XARZ6 Index",
+        "SecurityName": "Emini S&P ReEstateDec26",
+        "Shares": -6.0,
+        "Price": 213.45,
+        "MarketValue": -320175.0,
+        "Weightings": -3.03,
+        "NetAssets": 10567990.0
+      }
+    ]
+  }
+}
