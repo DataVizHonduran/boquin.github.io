@@ -172,7 +172,7 @@
     <h1>🛢️ Crude Oil — December Futures Strip</h1>
   </div>
   <div class="header-badges">
-    <span class="badge"><span class="dot"></span> Updated: November 30, 2026 21:58 UTC</span>
+    <span class="badge"><span class="dot"></span> Updated: December 02, 2026 06:32 UTC</span>
     <span class="badge">Data: Yahoo Finance</span>
     <span class="badge">6 contracts tracked per benchmark</span>
   </div>
@@ -271,52 +271,52 @@ const WTI_DATA   = {
     {
       "label": "Dec 2026",
       "ticker": "CLZ26.NYM",
-      "price": 83.98,
+      "price": 0.0,
       "chg": 0.0,
       "pct_chg": 0.0,
       "hi_52": 0.0,
       "lo_52": 0.0,
-      "pct_rng": 50.0
+      "pct_rng": 0.0
     },
     {
       "label": "Dec 2027",
       "ticker": "CLZ27.NYM",
-      "price": 72.08,
-      "chg": 0.02,
-      "pct_chg": 0.03,
+      "price": 74.05,
+      "chg": 1.91,
+      "pct_chg": 2.65,
       "hi_52": 82.51,
       "lo_52": 56.96,
-      "pct_rng": 59.2
+      "pct_rng": 66.9
     },
     {
       "label": "Dec 2028",
       "ticker": "CLZ28.NYM",
-      "price": 67.8,
-      "chg": 0.12,
-      "pct_chg": 0.18,
+      "price": 68.85,
+      "chg": 1.06,
+      "pct_chg": 1.56,
       "hi_52": 75.49,
       "lo_52": 58.26,
-      "pct_rng": 55.4
+      "pct_rng": 61.5
     },
     {
       "label": "Dec 2029",
       "ticker": "CLZ29.NYM",
-      "price": 65.42,
-      "chg": 0.2,
-      "pct_chg": 0.31,
+      "price": 65.93,
+      "chg": 0.54,
+      "pct_chg": 0.83,
       "hi_52": 70.97,
       "lo_52": 60.0,
-      "pct_rng": 49.4
+      "pct_rng": 54.1
     },
     {
       "label": "Dec 2030",
       "ticker": "CLZ30.NYM",
-      "price": 63.13,
-      "chg": 0.29,
-      "pct_chg": 0.46,
+      "price": 63.23,
+      "chg": 0.16,
+      "pct_chg": 0.25,
       "hi_52": 67.23,
       "lo_52": 60.79,
-      "pct_rng": 36.3
+      "pct_rng": 37.9
     }
   ],
   "labels": [
@@ -337,11 +337,11 @@ const WTI_DATA   = {
   ],
   "prices": [
     0.0,
-    83.98,
-    72.08,
-    67.8,
-    65.42,
-    63.13
+    0.0,
+    74.05,
+    68.85,
+    65.93,
+    63.23
   ],
   "bar_colors": [
     "#4a9eda",
@@ -360,15 +360,15 @@ const WTI_DATA   = {
     "Z30\u2212Z29"
   ],
   "spread_values": [
-    83.98,
-    -11.9,
-    -4.28,
-    -2.38,
-    -2.29
+    0.0,
+    74.05,
+    -5.2,
+    -2.92,
+    -2.7
   ],
   "spread_colors": [
     "#28a745",
-    "#e94560",
+    "#28a745",
     "#e94560",
     "#e94560",
     "#e94560"
@@ -874,10 +874,14 @@ const WTI_DATA   = {
     "2026-11-23",
     "2026-11-24",
     "2026-11-25",
-    "2026-11-27"
+    "2026-11-27",
+    "2026-11-30",
+    "2026-12-01"
   ],
   "hist_series": {
     "Jul 2026": [
+      null,
+      null,
       null,
       null,
       null,
@@ -1877,11 +1881,13 @@ const WTI_DATA   = {
       null,
       null,
       null,
-      83.98,
-      83.98,
-      83.98,
-      83.98,
-      83.98
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
     ],
     "Dec 2027": [
       63.45,
@@ -2384,7 +2390,9 @@ const WTI_DATA   = {
       70.47,
       71.71,
       72.06,
-      72.08
+      72.08,
+      72.14,
+      74.05
     ],
     "Dec 2028": [
       62.82,
@@ -2887,7 +2895,9 @@ const WTI_DATA   = {
       66.93,
       67.59,
       67.68,
-      67.8
+      67.8,
+      67.79,
+      68.85
     ],
     "Dec 2029": [
       62.39,
@@ -3390,7 +3400,9 @@ const WTI_DATA   = {
       64.94,
       65.34,
       65.22,
-      65.42
+      65.42,
+      65.39,
+      65.93
     ],
     "Dec 2030": [
       62.03,
@@ -3893,7 +3905,9 @@ const WTI_DATA   = {
       62.99,
       63.17,
       62.84,
-      63.13
+      63.13,
+      63.07,
+      63.23
     ]
   },
   "range_labels": [
@@ -3922,18 +3936,18 @@ const WTI_DATA   = {
   ],
   "range_cur": [
     0.0,
-    83.98,
-    72.08,
-    67.8,
-    65.42,
-    63.13
+    0.0,
+    74.05,
+    68.85,
+    65.93,
+    63.23
   ],
   "range_colors": [
     "#e94560",
-    "#28a745",
-    "#28a745",
-    "#28a745",
     "#e94560",
+    "#28a745",
+    "#28a745",
+    "#28a745",
     "#e94560"
   ]
 };
@@ -3962,32 +3976,32 @@ const BRENT_DATA = {
     {
       "label": "Dec 2027",
       "ticker": "BZZ27.NYM",
-      "price": 77.02,
-      "chg": -0.11,
-      "pct_chg": -0.14,
+      "price": 79.42,
+      "chg": 2.25,
+      "pct_chg": 2.92,
       "hi_52": 88.55,
       "lo_52": 59.89,
-      "pct_rng": 59.8
+      "pct_rng": 68.1
     },
     {
       "label": "Dec 2028",
       "ticker": "BZZ28.NYM",
-      "price": 72.08,
-      "chg": -0.04,
-      "pct_chg": -0.06,
+      "price": 73.24,
+      "chg": 1.07,
+      "pct_chg": 1.48,
       "hi_52": 79.44,
       "lo_52": 61.73,
-      "pct_rng": 58.4
+      "pct_rng": 65.0
     },
     {
       "label": "Dec 2029",
       "ticker": "BZZ29.NYM",
-      "price": 70.2,
-      "chg": -0.03,
-      "pct_chg": -0.04,
+      "price": 70.66,
+      "chg": 0.45,
+      "pct_chg": 0.64,
       "hi_52": 75.23,
       "lo_52": 64.16,
-      "pct_rng": 54.6
+      "pct_rng": 58.7
     }
   ],
   "labels": [
@@ -4007,9 +4021,9 @@ const BRENT_DATA = {
   "prices": [
     0.0,
     0.0,
-    77.02,
-    72.08,
-    70.2
+    79.42,
+    73.24,
+    70.66
   ],
   "bar_colors": [
     "#4a9eda",
@@ -4027,9 +4041,9 @@ const BRENT_DATA = {
   ],
   "spread_values": [
     0.0,
-    77.02,
-    -4.94,
-    -1.88
+    79.42,
+    -6.18,
+    -2.58
   ],
   "spread_colors": [
     "#28a745",
@@ -4537,7 +4551,9 @@ const BRENT_DATA = {
     "2026-11-23",
     "2026-11-24",
     "2026-11-25",
-    "2026-11-27"
+    "2026-11-27",
+    "2026-11-30",
+    "2026-12-01"
   ],
   "hist_series": {
     "Jul 2026": [
@@ -5040,9 +5056,13 @@ const BRENT_DATA = {
       null,
       null,
       null,
+      null,
+      null,
       null
     ],
     "Dec 2026": [
+      null,
+      null,
       null,
       null,
       null,
@@ -6044,7 +6064,9 @@ const BRENT_DATA = {
       75.13,
       76.52,
       77.13,
-      77.02
+      77.02,
+      77.17,
+      79.42
     ],
     "Dec 2028": [
       67.85,
@@ -6546,7 +6568,9 @@ const BRENT_DATA = {
       71.31,
       71.95,
       72.12,
-      72.08
+      72.08,
+      72.17,
+      73.24
     ],
     "Dec 2029": [
       67.74,
@@ -7048,7 +7072,9 @@ const BRENT_DATA = {
       69.95,
       70.28,
       70.23,
-      70.2
+      70.2,
+      70.21,
+      70.66
     ]
   },
   "range_labels": [
@@ -7075,9 +7101,9 @@ const BRENT_DATA = {
   "range_cur": [
     0.0,
     0.0,
-    77.02,
-    72.08,
-    70.2
+    79.42,
+    73.24,
+    70.66
   ],
   "range_colors": [
     "#e94560",
