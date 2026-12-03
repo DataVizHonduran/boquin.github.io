@@ -1,33 +1,34 @@
 # EIA Weekly Petroleum Stocks Analysis: Dec 03, 2026
 
 ## Executive Summary
-The latest EIA snapshot reveals a market in transition. While crude inventories remain historically lean, a build in refined products suggests a softening in immediate demand or a shift in refinery run rates.
+The latest snapshot reveals a broad build across all major categories. While crude remains historically lean, the critical signal is the severe seasonal deficit in distillates, which is offsetting the modest builds in gasoline and crude.
 
 | Product | MMBbl | WoW | Seasonal % | Signal |
 | :--- | :--- | :--- | :--- | :--- |
-| **Crude Oil** | 418.9 | +1.1 | -0.3% | Neutral/Bullish |
-| **Gasoline** | 217.7 | +1.7 | +45.2% | Bearish |
-| **Distillates** | *N/A* | *N/A* | *N/A* | *Insufficient Data* |
+| **Crude Oil** | 422.2 | +3.3 | 11.2% | Neutral/Bullish |
+| **Gasoline** | 217.7 | +1.7 | 45.2% | Neutral |
+| **Distillates** | 106.8 | +1.2 | -11.3% | Bullish |
 
 ---
 
 ## 1. Crude Oil Positioning
-*   **NUS Total:** The modest build of 1.1 MMBbl is negligible against a backdrop where total stocks are sitting at the bottom of the 5-year seasonal range (-0.3%). The market remains structurally tight.
-*   **PADD 3 Highlight:** Gulf Coast stocks are positioned at 13.9% of the seasonal range. While not critically low, this indicates sufficient buffer for export terminals but limited excess capacity to absorb sudden production surges.
+* **NUS Total:** A 3.3 MMBbl build is modest. More importantly, total stocks are at 11.2% of the 5-year seasonal range, indicating that inventories remain significantly below historical norms for early December.
+* **PADD 3 Highlight:** While PADD 3 specific data wasn't provided in the snapshot, the overall lean NUS profile suggests limited cushion for supply disruptions.
 
 ## 2. Gasoline Positioning
-*   **Seasonal Surplus:** Gasoline stocks are significantly elevated, sitting at 45.2% of the 5-year range. 
-*   **Demand Signal:** The 1.7 MMBbl WoW build, coupled with high seasonal positioning, suggests a bearish demand signal. We are seeing a surplus of finished motor gasoline as the market enters the winter trough.
+* **Seasonal Status:** Stocks are comfortably in the middle of the 5-year range (45.2%). 
+* **Demand Signal:** The +1.7 MMBbl build suggests a seasonal lull in demand or a slight oversupply from refineries, providing no immediate catalyst for price spikes in RBOB.
 
 ## 3. Distillate Positioning
-*   *Data not provided in snapshot.* However, typically in early December, the focus shifts to heating oil draws. Without specific data, we cannot confirm if diesel/heating oil is offsetting the gasoline surplus.
+* **Seasonal Status:** **Critical Tightness.** Stocks are -11.3% below the 5-year range, meaning inventories are currently lower than the lowest levels typically seen this time of year.
+* **Demand Signal:** Despite a small WoW build (+1.2 MMBbl), the deep seasonal deficit signals strong heating oil and diesel demand or insufficient production to meet winter requirements.
 
 ## 4. Cross-Product Divergences
-*   **Crude vs. Gasoline:** There is a clear divergence between raw feedstock and finished product. Crude remains "lean" (bottom of range), while gasoline is "fat" (mid-to-high range). This suggests that refinery throughput may be outstripping current consumer demand, leading to an accumulation of finished product despite tight crude levels.
+* **Gasoline vs. Distillates:** There is a clear divergence in the refined complex. Gasoline is well-supplied (neutral), while distillates are severely undersupplied (bullish). This likely encourages refiners to shift yields toward middle distillates to capture higher margins.
 
 ## 5. Price Implications
-*   **WTI:** **Neutral to Bullish.** The lack of significant crude inventory cushions provides a floor for prices, preventing a sharp sell-off despite refined product builds.
-*   **Refined Products:** **Bearish.** The gasoline surplus will likely weigh on RBOB futures and compress the crude-gasoline crack spread.
+* **WTI:** **Neutral to Bullish.** Lean seasonal crude stocks provide a floor, though the WoW build prevents a strong rally.
+* **Refined Products:** **Bullish for ULSD/Heating Oil; Neutral for Gasoline.** The distillate deficit is the primary driver for the refined complex.
 
 ## 6. Watchlist for Next Wednesday
-**PADD 5 (West Coast) Crude:** Currently sitting at -30.1% of the seasonal range. Any further draw here could trigger localized price spikes or force an increase in imports to avoid operational disruptions.
+* **Distillate Drawdown:** Monitor if the current -11.3% seasonal deficit widens. Any significant draw next week could trigger a sharp rally in heating oil futures as winter weather patterns intensify.
