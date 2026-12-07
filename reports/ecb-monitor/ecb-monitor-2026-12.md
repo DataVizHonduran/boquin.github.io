@@ -1,36 +1,46 @@
 # 🇪🇺 ECB & Eurozone Central Bank Monitor — December 2026 (Month to Date)
 
-**Coverage Period:** Month to date: December 2026 (4 articles) | **Institutions:** ECB, DBB, BDF, BDI, BDE, DNB, CBI
+**Coverage Period:** Month to date: December 2026 (6 articles) | **Institutions:** ECB, DBB, BDF, BDI, BDE, DNB, CBI
 
 ---
 
 ## 🔦 Today's Most Interesting Insights
 
-To: Investment Team
+To: Investment Committee
 From: Senior Eurozone Economist
-Date: December 6, 2026
+Date: December 7, 2026
 Subject: Briefing on Recent Central Bank Research
 
-Based on the latest publications from the ECB and national central banks (NCBs), here are the most analytically significant takeaways for our current macro and policy outlook.
+After reviewing the latest output from the ECB and national central banks, I have selected the following publications as the most analytically significant for our current positioning.
 
-1. **[ECB] Europe’s quiet tech champions**
-This research examines the hidden drivers of productivity and digitalization within the Eurozone's SME sector. It is critical for our long-term growth forecasts, as it suggests that "invisible" tech integration may be offsetting some of the structural headwinds facing the bloc's industrial base.
+1. **[ECB] When the unthinkable happens: perceptions of monetary policy in tail events**
+This research examines how public expectations and policy efficacy shift during severe supply shocks. It is critical for our tail-risk modeling, as it suggests that traditional forward guidance may lose potency when agents recalibrate their expectations during "black swan" supply disruptions.
 
-2. **[DBB] The relevance of observable risk factors for the term structure of Bund yields**
-Halberstadt analyzes how specific risk premiums are currently pricing into the German Bund curve. This is essential for our fixed-income strategy, as it provides a framework for identifying whether current yield movements are driven by fundamental macro shifts or transient liquidity/risk-factor volatility.
+2. **[DBB] Dancing in the dark: Sentiment shocks and economic activity**
+The Bundesbank highlights the disproportionate role of sentiment shocks in driving short-term GDP volatility. This implies that headline data may be lagging "animal spirits," suggesting we should overweight high-frequency sentiment indicators to anticipate pivots in economic activity.
 
-3. **[ECB] Itchy feet, tighter budget? How households are adapting their summer holiday plans**
-This paper provides high-frequency insight into consumer behavior and the "substitution effect" during periods of persistent inflation. It matters for our near-term GDP projections, as it signals whether real wage growth is translating into actual consumption or if households are pivoting toward lower-cost alternatives.
+3. **[ECB] Europe’s quiet tech champions**
+This paper analyzes the productivity and scalability of mid-sized European technology firms. It provides a bullish structural argument for long-term Eurozone growth, suggesting that an overlooked layer of "hidden champions" could drive a productivity rebound despite the lack of "Big Tech" giants.
 
-4. **[DBB] Simultaneous inference bands for the PIT histogram**
-While technical, this work on Probability Integral Transform (PIT) histograms improves the accuracy of density forecasts. For our team, this means a more robust way to quantify the "tail risks" in ECB inflation projections, allowing us to better hedge against unexpected policy pivots.
+4. **[DBB] The relevance of observable risk factors for the term structure of Bund yields**
+Halberstadt identifies the specific risk factors currently driving the German yield curve. For our fixed-income desk, this is essential for refining our duration strategies and understanding whether current Bund volatility is driven by fundamental risk premiums or mere liquidity fluctuations.
 
-**Synthesis:** The current research focus reflects a dual priority: identifying latent productivity drivers to support long-term growth while refining the econometric tools used to manage volatility in the sovereign bond market. We should remain overweight on "quiet tech" sectors while utilizing the DBB’s risk-factor framework to navigate Bund yield volatility.
+5. **[ECB] Itchy feet, tighter budget? How households are adapting their summer holiday plans**
+This study provides a real-time proxy for consumer resilience and the transmission of monetary policy into discretionary spending. It signals whether the "cost-of-living" squeeze is finally biting into household consumption patterns, serving as a leading indicator for Q3/Q4 retail and services growth.
+
+**Synthesis:** The research indicates a shift toward understanding non-linear risks—specifically sentiment volatility and tail-event perceptions—while identifying structural productivity pockets in the "quiet tech" sector. Overall, the data suggests a fragile recovery where consumer behavior and sentiment are more influential drivers of the macro outlook than traditional fundamental anchors.
 
 ---
 
 ## European Central Bank
-**Content Type:** Working Papers, Research Bulletin & Blog | **New:** 0 of 2
+**Content Type:** Working Papers, Research Bulletin & Blog | **New:** 0 of 3
+
+### (cached) [When the unthinkable happens : perceptions of monetary policy in tail events](https://www.ecb.europa.eu//pub/pdf/scpwps/ecb.wp3315~dc55853ebf.en.pdf)
+**Published:** 2026-12-07 | **Authors:** 
+
+The paper examines how public perceptions of monetary policy reaction functions shift during rare, severe supply shocks. It finds that agents typically underestimate the central bank's inflation response when facing infrequent negative supply shocks.
+
+**Tags:** monetary policy · inflation · eurozone · geopolitics · productivity
 
 ### (cached) [Europe’s quiet tech champions](https://www.ecb.europa.eu//press/blog/date/2026/html/ecb.blog20261204~7d92320b0c.en.html)
 **Published:** 2026-12-04 | **Authors:** 
@@ -47,7 +57,14 @@ The analysis examines how households adjust leisure spending and travel behavior
 **Tags:** consumer spending · inflation · eurozone · GDP growth
 
 ## Deutsche Bundesbank
-**Content Type:** Discussion Papers | **New:** 0 of 2
+**Content Type:** Discussion Papers | **New:** 0 of 3
+
+### (cached) [Dancing in the dark: Sentiment shocks and economic activity | Maximilian Boeck, Zeno Enders, Michael Kleemann, Gernot J. Müller](https://www.bundesbank.de/en/publications/research/discussion-papers/dancing-in-the-dark-sentiment-shocks-and-economic-activity-1016096)
+**Published:** 2026-12-07 | **Authors:** 
+
+This study analyzes the impact of sentiment shocks on overall economic activity. It explores how psychological factors and market sentiment drive fluctuations in output and spending.
+
+**Tags:** GDP growth · consumer spending · recession · financial stability · eurozone
 
 ### (cached) [The relevance of observable risk factors for the term structure of Bund yields | Arne Halberstadt](https://www.bundesbank.de/en/publications/research/discussion-papers/the-relevance-of-observable-risk-factors-for-the-term-structure-of-bund-yields-1016074)
 **Published:** 2026-12-04 | **Authors:** 
@@ -67,5 +84,5 @@ The paper develops a statistical framework for simultaneous inference bands appl
 
 ## Cache Update Summary
 - Items added: 0
-- Already cached: 4
-- Total cache size: 4 items
+- Already cached: 6
+- Total cache size: 6 items
