@@ -1,39 +1,47 @@
 # 🇪🇺 ECB & Eurozone Central Bank Monitor — December 2026 (Month to Date)
 
-**Coverage Period:** Month to date: December 2026 (6 articles) | **Institutions:** ECB, DBB, BDF, BDI, BDE, DNB, CBI
+**Coverage Period:** Month to date: December 2026 (7 articles) | **Institutions:** ECB, DBB, BDF, BDI, BDE, DNB, CBI
 
 ---
 
 ## 🔦 Today's Most Interesting Insights
 
-To: Investment Committee
-From: Senior Eurozone Economist
-Date: December 7, 2026
-Subject: Briefing on Recent Central Bank Research
+**To: Investment Committee**
+**From: Senior Eurozone Economist**
+**Date: December 8, 2026**
+**Subject: Analysis of Recent Central Bank Research**
 
-After reviewing the latest output from the ECB and national central banks, I have selected the following publications as the most analytically significant for our current positioning.
+I have reviewed the latest publications from the ECB and national central banks. While some papers are purely econometric or descriptive, the following selections provide critical insights into the current macro-regime and policy transmission.
 
 1. **[ECB] When the unthinkable happens: perceptions of monetary policy in tail events**
-This research examines how public expectations and policy efficacy shift during severe supply shocks. It is critical for our tail-risk modeling, as it suggests that traditional forward guidance may lose potency when agents recalibrate their expectations during "black swan" supply disruptions.
+This research examines how public expectations shift during severe supply shocks, highlighting the risk of "de-anchoring" when agents realize the distribution of shocks is fatter-tailed than previously assumed. For us, this underscores the fragility of inflation expectations during geopolitical crises and suggests the ECB may react more aggressively to supply shocks than standard models predict to maintain credibility.
 
 2. **[DBB] Dancing in the dark: Sentiment shocks and economic activity**
-The Bundesbank highlights the disproportionate role of sentiment shocks in driving short-term GDP volatility. This implies that headline data may be lagging "animal spirits," suggesting we should overweight high-frequency sentiment indicators to anticipate pivots in economic activity.
+The Bundesbank analyzes the non-linear impact of sentiment shocks on real GDP, suggesting that psychological shifts can drive economic activity independently of fundamental data. This implies that "vibes" and consumer confidence indices are currently leading indicators of growth, potentially explaining discrepancies between lagging hard data and real-time economic momentum.
 
-3. **[ECB] Europe’s quiet tech champions**
-This paper analyzes the productivity and scalability of mid-sized European technology firms. It provides a bullish structural argument for long-term Eurozone growth, suggesting that an overlooked layer of "hidden champions" could drive a productivity rebound despite the lack of "Big Tech" giants.
+3. **[DBB] The relevance of observable risk factors for the term structure of Bund yields**
+This paper identifies the specific risk premiums currently driving the German yield curve, moving beyond simple inflation expectations. Understanding these observable risk factors is vital for our duration positioning, as it helps distinguish between "policy-driven" moves and "risk-premium" volatility in the Eurozone's benchmark asset.
 
-4. **[DBB] The relevance of observable risk factors for the term structure of Bund yields**
-Halberstadt identifies the specific risk factors currently driving the German yield curve. For our fixed-income desk, this is essential for refining our duration strategies and understanding whether current Bund volatility is driven by fundamental risk premiums or mere liquidity fluctuations.
+4. **[ECB] Europe’s quiet tech champions**
+The ECB highlights a hidden layer of highly productive, mid-sized tech firms that are critical to the bloc's long-term productivity growth. From an investment perspective, this suggests that the Eurozone's growth potential may be higher than the "stagnation" narrative implies, provided these firms can scale and access capital.
 
 5. **[ECB] Itchy feet, tighter budget? How households are adapting their summer holiday plans**
-This study provides a real-time proxy for consumer resilience and the transmission of monetary policy into discretionary spending. It signals whether the "cost-of-living" squeeze is finally biting into household consumption patterns, serving as a leading indicator for Q3/Q4 retail and services growth.
+By analyzing real-time behavioral shifts in discretionary spending, the ECB provides a proxy for the "cost-of-living" squeeze's persistence. This is a key high-frequency indicator for us to gauge the transmission of previous rate hikes into actual consumption patterns and the resilience of the services sector.
 
-**Synthesis:** The research indicates a shift toward understanding non-linear risks—specifically sentiment volatility and tail-event perceptions—while identifying structural productivity pockets in the "quiet tech" sector. Overall, the data suggests a fragile recovery where consumer behavior and sentiment are more influential drivers of the macro outlook than traditional fundamental anchors.
+**Synthesis:**
+The current research focus reveals an ECB preoccupied with the fragility of expectations during "tail events" and a Bundesbank emphasizing the role of sentiment and risk premiums over fundamentals. Collectively, this suggests a policy environment where psychological anchors and risk perceptions are now as influential as traditional macroeconomic data in driving market volatility.
 
 ---
 
 ## European Central Bank
-**Content Type:** Working Papers, Research Bulletin & Blog | **New:** 0 of 3
+**Content Type:** Working Papers, Research Bulletin & Blog | **New:** 0 of 4
+
+### (cached) [The ECB in national parliaments: mapping discourse and its drivers](https://www.ecb.europa.eu//pub/pdf/scpwps/ecb.wp3316~964dc1dc2a.en.pdf)
+**Published:** 2026-12-08 | **Authors:** 
+
+This paper analyzes the frequency and context of ECB mentions within national parliament plenaries across the euro area. It examines how political and economic drivers shape the discourse surrounding the central bank at the national level.
+
+**Tags:** monetary policy · eurozone · fiscal policy · geopolitics · banking
 
 ### (cached) [When the unthinkable happens : perceptions of monetary policy in tail events](https://www.ecb.europa.eu//pub/pdf/scpwps/ecb.wp3315~dc55853ebf.en.pdf)
 **Published:** 2026-12-07 | **Authors:** 
@@ -84,5 +92,5 @@ The paper develops a statistical framework for simultaneous inference bands appl
 
 ## Cache Update Summary
 - Items added: 0
-- Already cached: 6
-- Total cache size: 6 items
+- Already cached: 7
+- Total cache size: 7 items
