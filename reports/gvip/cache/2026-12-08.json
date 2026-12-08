@@ -1,0 +1,203 @@
+{
+  "date": "2026-12-08",
+  "holdings_as_of": "2026-12-08",
+  "holdings": [
+    {
+      "rank": 1,
+      "ticker": "INTC",
+      "name": "Intel Corporation",
+      "weight": 2.26,
+      "shares": 188008
+    },
+    {
+      "rank": 2,
+      "ticker": "APG",
+      "name": "APi Group Corporation",
+      "weight": 2.24,
+      "shares": 243948
+    },
+    {
+      "rank": 3,
+      "ticker": "RVMD",
+      "name": "Revolution Medicines, Inc.",
+      "weight": 2.22,
+      "shares": 62497
+    },
+    {
+      "rank": 4,
+      "ticker": "TLN",
+      "name": "Talen Energy Corporation",
+      "weight": 2.2,
+      "shares": 28991
+    },
+    {
+      "rank": 5,
+      "ticker": "SGI",
+      "name": "Somnigroup International Inc.",
+      "weight": 2.16,
+      "shares": 174249
+    },
+    {
+      "rank": 6,
+      "ticker": "APH",
+      "name": "Amphenol Corporation",
+      "weight": 2.16,
+      "shares": 138258
+    },
+    {
+      "rank": 7,
+      "ticker": "FTAI",
+      "name": "FTAI Aviation Ltd.",
+      "weight": 2.16,
+      "shares": 61418
+    },
+    {
+      "rank": 8,
+      "ticker": "WULF",
+      "name": "TeraWulf Inc.",
+      "weight": 2.16,
+      "shares": 877846
+    },
+    {
+      "rank": 9,
+      "ticker": "COMP",
+      "name": "Compass, Inc.",
+      "weight": 2.13,
+      "shares": 1025447
+    },
+    {
+      "rank": 10,
+      "ticker": "MU",
+      "name": "Micron Technology, Inc.",
+      "weight": 2.1,
+      "shares": 14505
+    },
+    {
+      "rank": 11,
+      "ticker": "ASND",
+      "name": "Ascendis Pharma A/S",
+      "weight": 2.05,
+      "shares": 38379
+    },
+    {
+      "rank": 12,
+      "ticker": "AVGO",
+      "name": "Broadcom Inc.",
+      "weight": 2.05,
+      "shares": 31281
+    },
+    {
+      "rank": 13,
+      "ticker": "SPOT",
+      "name": "Spotify Technology S.A.",
+      "weight": 2.04,
+      "shares": 17048
+    },
+    {
+      "rank": 14,
+      "ticker": "GOOGL",
+      "name": "Alphabet Inc.",
+      "weight": 2.04,
+      "shares": 36758
+    },
+    {
+      "rank": 15,
+      "ticker": "VST",
+      "name": "Vistra Corp.",
+      "weight": 2.04,
+      "shares": 80123
+    },
+    {
+      "rank": 16,
+      "ticker": "NSC",
+      "name": "Norfolk Southern Corporation",
+      "weight": 2.04,
+      "shares": 31673
+    },
+    {
+      "rank": 17,
+      "ticker": "AER",
+      "name": "AerCap Holdings N.V.",
+      "weight": 2.04,
+      "shares": 60202
+    },
+    {
+      "rank": 18,
+      "ticker": "MELI",
+      "name": "MercadoLibre, Inc.",
+      "weight": 2.03,
+      "shares": 7133
+    },
+    {
+      "rank": 19,
+      "ticker": "TOST",
+      "name": "Toast, Inc.",
+      "weight": 2.02,
+      "shares": 297966
+    },
+    {
+      "rank": 20,
+      "ticker": "TDG",
+      "name": "TransDigm Group Incorporated",
+      "weight": 2.01,
+      "shares": 8667
+    },
+    {
+      "rank": 21,
+      "ticker": "SNOW",
+      "name": "Snowflake Inc.",
+      "weight": 2.01,
+      "shares": 37174
+    },
+    {
+      "rank": 22,
+      "ticker": "SPCX",
+      "name": "Space Exploration Technologies Corp.",
+      "weight": 2.0,
+      "shares": 75923
+    },
+    {
+      "rank": 23,
+      "ticker": "V",
+      "name": "Visa Inc.",
+      "weight": 2.0,
+      "shares": 24455
+    },
+    {
+      "rank": 24,
+      "ticker": "MA",
+      "name": "Mastercard Incorporated",
+      "weight": 2.0,
+      "shares": 15760
+    },
+    {
+      "rank": 25,
+      "ticker": "TSM",
+      "name": "Taiwan Semiconductor Manufacturing Company Limited",
+      "weight": 2.0,
+      "shares": 27926
+    }
+  ],
+  "performance": {
+    "price": 152.0,
+    "aum": 520665728,
+    "ret_1m": 0.18,
+    "ret_3m": -11.88,
+    "ret_ytd": -2.69,
+    "ret_1y": null,
+    "week52_low": 138.73,
+    "week52_high": 192.13,
+    "avg_volume": 9742,
+    "as_of": "2026-12-07"
+  },
+  "sectors": {
+    "realestate": 2.09,
+    "consumer_cyclical": 8.31,
+    "technology": 29.46,
+    "communication_services": 12.03,
+    "financial_services": 15.92,
+    "utilities": 4.06,
+    "industrials": 14.23,
+    "healthcare": 13.9
+  }
+}
