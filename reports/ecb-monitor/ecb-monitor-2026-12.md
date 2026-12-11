@@ -7,19 +7,28 @@
 ## 🔦 Today's Most Interesting Insights
 
 **MEMO: Eurozone Research Briefing**
-**To:** Investment Team
+**To:** Investment Committee
 **From:** Senior Economist
-**Date:** December 9, 2026
+**Date:** December 11, 2026
 
-I have reviewed the latest research cycle from the ECB and national central banks. While several papers are purely econometric or academic, the following selections provide critical signals regarding monetary transmission, productivity, and political risk.
+I have reviewed the latest research from the ECB and national central banks. While several papers are purely econometric or sociological, the following selections provide the most critical signals for our macro-positioning and policy forecasting.
 
-1. **[ECB] Financing gaps, investment, and monetary policy transmission:** The development of a new financing-gap index combining SAFE survey data with market info allows for a more precise reading of credit constraints. This is vital for our models as it signals whether current policy rates are causing "over-tightening" by creating investment gaps that could stifle long-term GDP growth.
-2. **[ECB] AI at work: perceived productivity gains and expectations:** This study leverages the Consumer Expectations Survey to quantify the "ground-level" impact of AI on productivity. If perceived gains are translating into actual output, it suggests a potential shift in the non-accelerating inflation rate of unemployment (NAIRU), allowing the ECB to maintain higher growth without triggering a wage-price spiral.
-3. **[DBB] Central bank losses and inflation: 350 years of evidence:** This historical analysis examines the relationship between central bank balance sheet losses and inflationary pressure. Given the current volatility in bond holdings and the potential for realized losses at national central banks, this provides a framework for assessing whether fiscal interventions to recapitalize central banks could become a source of monetary instability.
-4. **[ECB] When the unthinkable happens: perceptions of monetary policy in tail events:** This research analyzes how the public perceives policy during severe supply shocks. It highlights the risk of "expectation unanchoring" during tail events, suggesting that the ECB may need to communicate more aggressively during crises to prevent temporary shocks from becoming embedded in long-term inflation expectations.
-5. **[ECB] The ECB in national parliaments: mapping discourse and its drivers:** By quantifying the political discourse surrounding the ECB, this paper identifies the growing friction between supranational monetary policy and national political agendas. For us, this is a lead indicator for "political risk" premiums in sovereign spreads, particularly in fiscally strained member states.
+1. **[ECB] Financing gaps, investment, and monetary policy transmission**
+The development of a new financing-gap index combining SAFE survey data with market pricing allows for a more precise reading of credit tightening. This is vital for our models as it identifies exactly where monetary policy is "biting" in the real economy, helping us predict the inflection point for a recovery in CAPEX.
 
-**Synthesis:** The current research focus suggests the ECB is deeply concerned with the "last mile" of transmission—specifically how AI productivity and political friction influence inflation expectations. We should prioritize monitoring the new financing-gap index as a primary signal for the timing of the next policy pivot.
+2. **[ECB] AI at work: perceived productivity gains and expectations**
+By quantifying worker-perceived productivity gains, the ECB is attempting to gauge the potential for a positive supply-side shock. If AI meaningfully boosts productivity, it provides the ECB with "room" to maintain higher rates without stifling growth, potentially shifting the neutral rate ($r^*$) upward.
+
+3. **[DBB] Central bank losses and inflation: 350 years of evidence**
+This historical analysis addresses the critical risk of central bank balance sheet erosion following the rapid rate hikes of the mid-2020s. It explores whether central bank losses can lead to fiscal dominance or inflationary pressure, a key risk factor for long-term inflation expectations and sovereign credit spreads.
+
+4. **[ECB] When the unthinkable happens: perceptions of monetary policy in tail events**
+This research examines how the public processes severe supply shocks and the subsequent policy response. Understanding this "learning" process is essential for predicting the volatility of inflation expectations during the next exogenous shock, which directly impacts the ECB's credibility and reaction function.
+
+5. **[DBB] The relevance of observable risk factors for the term structure of Bund yields**
+This paper provides a framework for decomposing the drivers of German Bund yields. For our fixed-income desk, this is critical for distinguishing between "term premium" shifts and fundamental "inflation/growth" shifts, allowing for more accurate hedging of the Eurozone curve.
+
+**Synthesis:** The current research focus suggests the ECB is pivoting from emergency crisis management toward understanding the structural drivers of the "new normal," specifically AI-driven productivity and the long-term mechanics of transmission. We should expect a policy framework that is increasingly sensitive to supply-side shifts and the fiscal implications of central bank balance sheet health.
 
 ---
 
