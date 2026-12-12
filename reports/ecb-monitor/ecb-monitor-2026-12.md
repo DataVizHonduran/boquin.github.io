@@ -1,34 +1,33 @@
 # 🇪🇺 ECB & Eurozone Central Bank Monitor — December 2026 (Month to Date)
 
-**Coverage Period:** Month to date: December 2026 (11 articles) | **Institutions:** ECB, DBB, BDF, BDI, BDE, DNB, CBI
+**Coverage Period:** Month to date: December 2026 (12 articles) | **Institutions:** ECB, DBB, BDF, BDI, BDE, DNB, CBI
 
 ---
 
 ## 🔦 Today's Most Interesting Insights
 
-**MEMO: Eurozone Research Briefing**
-**To:** Investment Committee
-**From:** Senior Economist
-**Date:** December 11, 2026
+**MEMO**
+**TO:** Investment Committee / Trading Desk
+**FROM:** Senior Eurozone Economist
+**DATE:** December 12, 2026
+**SUBJECT:** Analysis of Recent ECB and National Central Bank Research
 
-I have reviewed the latest research from the ECB and national central banks. While several papers are purely econometric or sociological, the following selections provide the most critical signals for our macro-positioning and policy forecasting.
+I have reviewed the latest research cycle from the Eurosystem. While much of the output is academic/methodological, several papers provide critical signals regarding the transmission of monetary policy and the structural evolution of the Eurozone economy.
 
-1. **[ECB] Financing gaps, investment, and monetary policy transmission**
-The development of a new financing-gap index combining SAFE survey data with market pricing allows for a more precise reading of credit tightening. This is vital for our models as it identifies exactly where monetary policy is "biting" in the real economy, helping us predict the inflection point for a recovery in CAPEX.
+**Key Analytical Takeaways:**
 
-2. **[ECB] AI at work: perceived productivity gains and expectations**
-By quantifying worker-perceived productivity gains, the ECB is attempting to gauge the potential for a positive supply-side shock. If AI meaningfully boosts productivity, it provides the ECB with "room" to maintain higher rates without stifling growth, potentially shifting the neutral rate ($r^*$) upward.
+1. **[ECB] Financing gaps, investment, and monetary policy transmission:** The development of a new financing-gap index combining SAFE survey data with market metrics allows for a more granular view of credit constraints. This is vital for our outlook as it identifies exactly where monetary tightening is biting hardest and whether "financing gaps" are hindering the green/digital transition.
 
-3. **[DBB] Central bank losses and inflation: 350 years of evidence**
-This historical analysis addresses the critical risk of central bank balance sheet erosion following the rapid rate hikes of the mid-2020s. It explores whether central bank losses can lead to fiscal dominance or inflationary pressure, a key risk factor for long-term inflation expectations and sovereign credit spreads.
+2. **[ECB] AI at work: perceived productivity gains and expectations:** This study quantifies the "ground-level" productivity impact of AI via consumer expectations. If perceived productivity gains are materializing, we may see a structural shift in the non-accelerating inflation rate of unemployment (NAIRU), potentially allowing the ECB to maintain higher rates without triggering a recession.
 
-4. **[ECB] When the unthinkable happens: perceptions of monetary policy in tail events**
-This research examines how the public processes severe supply shocks and the subsequent policy response. Understanding this "learning" process is essential for predicting the volatility of inflation expectations during the next exogenous shock, which directly impacts the ECB's credibility and reaction function.
+3. **[DBB] Central bank losses and inflation: 350 years of evidence:** Given the current balance sheet pressures facing the Eurosystem due to interest rate hikes, this historical analysis is timely. It examines the long-term inflationary implications of central bank losses, which is critical for assessing whether the ECB’s capital position could eventually leak into fiscal dominance or inflationary pressure.
 
-5. **[DBB] The relevance of observable risk factors for the term structure of Bund yields**
-This paper provides a framework for decomposing the drivers of German Bund yields. For our fixed-income desk, this is critical for distinguishing between "term premium" shifts and fundamental "inflation/growth" shifts, allowing for more accurate hedging of the Eurozone curve.
+4. **[ECB] When the unthinkable happens: perceptions of monetary policy in tail events:** This research analyzes how the public perceives policy during severe supply shocks. Understanding this "learning process" is key to predicting inflation expectations volatility; if the public loses faith in the ECB's ability to anchor expectations during tail events, the "inflationary psychology" becomes much harder to break.
 
-**Synthesis:** The current research focus suggests the ECB is pivoting from emergency crisis management toward understanding the structural drivers of the "new normal," specifically AI-driven productivity and the long-term mechanics of transmission. We should expect a policy framework that is increasingly sensitive to supply-side shifts and the fiscal implications of central bank balance sheet health.
+5. **[DBB] Different banks, different climate risk adjustments:** This highlights a lack of standardization in how German banks weight transition risks. For our portfolio, this suggests significant hidden volatility in bank capital ratios and potential for sudden "cliff effects" if regulators mandate a more uniform, stringent risk-weighting approach.
+
+**Synthesis:**
+The current research focus suggests the ECB is pivoting from pure inflation-fighting to analyzing the "second-order" effects of AI productivity and the fragility of monetary transmission. We should expect a policy framework that increasingly accounts for structural productivity shifts while remaining wary of the political and fiscal fallout from central bank balance sheet losses.
 
 ---
 
@@ -85,7 +84,14 @@ The analysis examines how households adjust leisure spending and travel behavior
 **Tags:** consumer spending · inflation · eurozone · GDP growth
 
 ## Deutsche Bundesbank
-**Content Type:** Discussion Papers | **New:** 0 of 4
+**Content Type:** Discussion Papers | **New:** 0 of 5
+
+### (cached) [Different banks, different climate risk adjustments: Transition risk in the effective risk weights of German lending | Anne Schoenauer, Laura-Chloé Kuntz](https://www.bundesbank.de/en/publications/research/discussion-papers/different-banks-different-climate-risk-adjustments-transition-risk-in-the-effective-risk-weights-of-german-lending-1016100)
+**Published:** 2026-12-11 | **Authors:** 
+
+The paper examines how German banks incorporate climate transition risks into their internal risk-weighting models for lending. It finds significant heterogeneity in risk adjustments across institutions, suggesting that climate risk is not yet uniformly priced into credit risk assessments.
+
+**Tags:** banking · credit · climate & transition · green finance · financial stability
 
 ### (cached) [Central bank losses and inflation: 350 years of evidence | Anna Grodecka-Messi, Martin Kliem, Gernot J. Müller](https://www.bundesbank.de/en/publications/research/discussion-papers/central-bank-losses-and-inflation-350-years-of-evidence-1016098)
 **Published:** 2026-12-09 | **Authors:** 
@@ -119,5 +125,5 @@ The paper develops a statistical framework for simultaneous inference bands appl
 
 ## Cache Update Summary
 - Items added: 0
-- Already cached: 11
-- Total cache size: 11 items
+- Already cached: 12
+- Total cache size: 12 items
