@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>K-12 Grades Rating Ladder</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&display=swap">
+<style>
+/* Layout: single column — headline stats, the floating decile ladder, then the cutpoint table */
+:root{
+  --bg:#fcfcfb;--fg:#0b0b0b;--fg2:#52514e;--muted:#8a8984;--grid:#e6e5e0;--panel:#f3f2ee;
+  --tip-bg:#0b0b0b;--tip-fg:#f0efec;--med:#000;
+  --d1:#d7191c;--d2:#f57c2b;--d3:#fdd835;--d4:#7cc552;--d5:#1fa9a0;--d6:#2b83ba;--d7:#4b4fc4;--d8:#8e44ad;
+  --display:"Space Grotesk",system-ui,sans-serif;--body:Inter,system-ui,-apple-system,sans-serif;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --bg:#1a1a19;--fg:#f0efec;--fg2:#c3c2b7;--muted:#8f8e86;--grid:#33332f;--panel:#232322;
+  --tip-bg:#f0efec;--tip-fg:#0b0b0b;--med:#000;
+  --d1:#d7191c;--d2:#f57c2b;--d3:#fdd835;--d4:#7cc552;--d5:#1fa9a0;--d6:#2b83ba;--d7:#4b4fc4;--d8:#8e44ad;
+  color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#1a1a19;--fg:#f0efec;--fg2:#c3c2b7;--muted:#8f8e86;--grid:#33332f;--panel:#232322;
+  --tip-bg:#f0efec;--tip-fg:#0b0b0b;--med:#000;
+  --d1:#d7191c;--d2:#f57c2b;--d3:#fdd835;--d4:#7cc552;--d5:#1fa9a0;--d6:#2b83ba;--d7:#4b4fc4;--d8:#8e44ad;
+  color-scheme:dark}
+body{background:var(--bg);color:var(--fg);font-family:var(--body);}
+.wrap{max-width:1040px;margin:0 auto;padding-block:32px 48px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));display:grid;gap:28px}
+.eyebrow{font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--fg2);font-weight:600}
+h1{font-family:var(--display);font-size:clamp(26px,4vw,38px);margin:6px 0 10px;text-wrap:balance;line-height:1.1}
+.lede{color:var(--fg2);max-width:65ch;line-height:1.55;margin:0}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px}
+.stat{background:var(--panel);border-radius:8px;padding:14px 16px}
+.stat b{display:block;font-family:var(--display);font-size:26px;font-variant-numeric:tabular-nums}
+.stat span{font-size:13px;color:var(--fg2)}
+.chart-card{display:grid;gap:12px}
+.legend{display:flex;flex-wrap:wrap;gap:6px 14px;align-items:center;font-size:12px;color:var(--fg2)}
+.ramp{display:flex;gap:2px}.ramp i{width:18px;height:12px;border-radius:2px;display:block}
+.medkey{display:inline-flex;align-items:center;gap:6px}.medkey i{box-shadow:0 0 0 1.5px #fff;width:18px;height:3px;background:var(--med);display:block}
+.chart{position:relative;width:100%;overflow-x:auto}
+svg{display:block;width:100%;min-width:620px;height:auto;font-family:var(--body)}
+svg text{fill:var(--fg2);font-size:12px;font-variant-numeric:tabular-nums}
+.gl{stroke:var(--grid);stroke-width:1}
+.seg{cursor:default;transition:opacity .12s}
+.seg:focus{outline:none;stroke:var(--fg);stroke-width:2}
+svg.hovering .seg:not(.on){opacity:.35}
+.tip{position:absolute;pointer-events:none;background:var(--tip-bg);color:var(--tip-fg);font-size:12px;line-height:1.45;padding:8px 10px;border-radius:6px;white-space:nowrap;font-variant-numeric:tabular-nums;transform:translate(-50%,-110%)}
+.note{font-size:12.5px;color:var(--muted);line-height:1.5;max-width:75ch;margin:0}
+h2{font-family:var(--display);font-size:20px;margin:0 0 10px}
+.tbl{overflow-x:auto}
+table{border-collapse:collapse;font-size:12.5px;font-variant-numeric:tabular-nums;width:100%;min-width:760px}
+th,td{padding:6px 8px;text-align:right;border-bottom:1px solid var(--grid)}
+th:first-child,td:first-child{text-align:left}
+th{color:var(--fg2);font-weight:600;font-size:11.5px;letter-spacing:.03em}
+td.med{font-weight:600}
+@media (prefers-reduced-motion:reduce){.seg{transition:none}}
+</style>
+</head>
+<body style="margin:0">
+
+<div class="wrap">
+  <header>
+    <div class="eyebrow">2026 National K-12 Grade Championships · Orlando · Dec 11–13</div>
+    <h1>How the rating ladder climbs from Kindergarten to 12th grade</h1>
+    <p class="lede">Each bar is one grade section, drawn from its 10th to its 90th percentile USCF rating, so the top 10% and bottom 10% are left off. Each of the eight blocks is one decile and holds a tenth of the rated field: a short block means players packed tightly together, a tall one means a wide spread.</p>
+  </header>
+
+  <div class="stats" id="stats"></div>
+
+  <section class="chart-card" aria-label="Decile chart">
+    <div class="legend">
+      <span>10th pct</span>
+      <span class="ramp" id="ramp"></span>
+      <span>90th pct</span>
+      <span class="medkey"><i></i>Median</span>
+    </div>
+    <div class="chart" id="chart"><div class="tip" id="tip" hidden></div></div>
+    <p class="note">Source: KingRegistration entry list for event 26K12Grades, pulled Dec 14, 2026. Ratings are the official supplement ratings shown at registration (they lag live ratings by a few weeks). Unrated entrants are left out of the deciles and counted in the table.</p>
+  </section>
+
+  <section>
+    <h2>Decile cutpoints by grade</h2>
+    <div class="tbl"><table id="tbl"></table></div>
+  </section>
+</div>
+
+<script>
+const DATA=[{"g":"Kindergarten","n":68,"u":13,"q":[103,117,133,220,266,324,432,579,679,754,1133]},{"g":"1st Grade","n":154,"u":21,"q":[102,185,264,393,481,560,636,708,798,929,1484]},{"g":"2nd Grade","n":225,"u":16,"q":[107,280,460,597,722,816,913,1055,1201,1364,1918]},{"g":"3rd Grade","n":257,"u":8,"q":[105,361,525,644,775,896,1017,1144,1328,1499,2099]},{"g":"4th Grade","n":266,"u":9,"q":[102,406,620,796,932,1029,1198,1358,1502,1694,2032]},{"g":"5th Grade","n":254,"u":14,"q":[116,554,750,921,1040,1173,1350,1472,1636,1822,2226]},{"g":"6th Grade","n":246,"u":11,"q":[101,516,671,864,1051,1222,1357,1571,1674,1850,2237]},{"g":"7th Grade","n":238,"u":7,"q":[105,556,819,976,1143,1345,1485,1599,1779,1901,2303]},{"g":"8th Grade","n":194,"u":4,"q":[213,592,800,997,1233,1422,1567,1667,1773,1977,2430]},{"g":"9th Grade","n":121,"u":7,"q":[120,786,976,1212,1407,1542,1694,1779,1888,2028,2547]},{"g":"10th Grade","n":99,"u":5,"q":[250,973,1210,1307,1417,1588,1796,1897,1986,2110,2440]},{"g":"11th Grade","n":85,"u":8,"q":[109,749,956,1215,1433,1561,1636,1871,1935,2081,2387]},{"g":"12th Grade","n":78,"u":4,"q":[218,731,987,1248,1509,1760,1882,1973,2078,2189,2591]}];
+const SH=g=>g==="Kindergarten"?"K":g.replace(/(st|nd|rd|th) Grade/,"");
+const ord=n=>n+(["th","st","nd","rd"][(n%100-20)%10]||["th","st","nd","rd"][n%100]||"th");
+
+// stats
+const rated=DATA.reduce((s,d)=>s+d.n,0),unr=DATA.reduce((s,d)=>s+d.u,0);
+const K=DATA[0],T=DATA[12];
+const big=DATA.slice(1).reduce((b,d,i)=>{const j=d.q[5]-DATA[i].q[5];return j>b.j?{j,g:d.g,f:DATA[i].g}:b},{j:-1});
+document.getElementById("stats").innerHTML=[
+ [rated.toLocaleString(),"rated players ("+unr+" unrated)"],
+ [K.q[5]+" → "+T.q[5],"median rating, K → 12th"],
+ ["+"+big.j,"largest median jump ("+SH(big.f)+" → "+SH(big.g)+")"],
+ [T.q[9].toLocaleString()+"+","rating to be top 10% in 12th"],
+].map(([b,s])=>'<div class="stat"><b>'+b+'</b><span>'+s+'</span></div>').join("");
+
+document.getElementById("ramp").innerHTML=Array.from({length:8},(_,i)=>'<i style="background:var(--d'+(i+1)+')"></i>').join("");
+
+// chart
+const W=1000,H=520,m={t:16,r:16,b:40,l:52},iw=W-m.l-m.r,ih=H-m.t-m.b,YMAX=2400;
+const y=v=>m.t+ih-(v/YMAX)*ih,bw=iw/DATA.length,barW=Math.min(46,bw*0.62);
+let s='<svg viewBox="0 0 '+W+' '+H+'" role="img" aria-label="Floating P10–P90 decile bars of USCF rating by grade">';
+for(let v=0;v<=YMAX;v+=300){s+='<line class="gl" x1="'+m.l+'" x2="'+(W-m.r)+'" y1="'+y(v)+'" y2="'+y(v)+'"/><text x="'+(m.l-8)+'" y="'+(y(v)+4)+'" text-anchor="end">'+v+'</text>';}
+DATA.forEach((d,i)=>{
+  const cx=m.l+bw*i+bw/2,x=cx-barW/2;
+  for(let k=1;k<9;k++){
+    const lo=d.q[k],hi=d.q[k+1],top=y(hi),bot=y(lo),gap=k<8?1:0,gapB=k>1?1:0;
+    const h=Math.max(1,bot-top-gap-gapB);
+    const r=(k===1||k===8)?3:1.5;
+    s+='<rect class="seg" tabindex="0" data-i="'+i+'" data-k="'+k+'" x="'+x+'" y="'+(top+gap)+'" width="'+barW+'" height="'+h+'" rx="'+Math.min(r,h/2)+'" fill="var(--d'+k+')" aria-label="'+d.g+', '+ord(k*10)+' to '+ord(k*10+10)+' percentile: '+lo+' to '+hi+'"/>';
+  }
+  s+='<line x1="'+(x-5)+'" x2="'+(x+barW+5)+'" y1="'+y(d.q[5])+'" y2="'+y(d.q[5])+'" stroke="#fff" stroke-width="6" stroke-linecap="round" pointer-events="none"/>';
+  s+='<line x1="'+(x-5)+'" x2="'+(x+barW+5)+'" y1="'+y(d.q[5])+'" y2="'+y(d.q[5])+'" stroke="var(--med)" stroke-width="3" stroke-linecap="round" pointer-events="none"/>';
+  s+='<text x="'+cx+'" y="'+(H-m.b+18)+'" text-anchor="middle" style="fill:var(--fg);font-weight:500">'+SH(d.g)+'</text>';
+  s+='<text x="'+cx+'" y="'+(H-m.b+33)+'" text-anchor="middle" style="font-size:10.5px;fill:var(--muted)">n='+d.n+'</text>';
+});
+s+='<text x="12" y="'+(m.t+ih/2)+'" transform="rotate(-90 12 '+(m.t+ih/2)+')" text-anchor="middle">USCF rating</text></svg>';
+const chart=document.getElementById("chart"),tip=document.getElementById("tip");
+chart.insertAdjacentHTML("beforeend",s);
+const svg=chart.querySelector("svg");
+function show(el){
+  const d=DATA[+el.dataset.i],k=+el.dataset.k;
+  svg.classList.add("hovering");svg.querySelectorAll(".seg.on").forEach(e=>e.classList.remove("on"));el.classList.add("on");
+  tip.innerHTML='<b>'+d.g+'</b> · '+ord(k*10)+'–'+ord(k*10+10)+' pct<br>Rating '+d.q[k]+' – '+d.q[k+1]+'<br>Median '+d.q[5]+' · '+d.n+' rated';
+  const cr=chart.getBoundingClientRect(),r=el.getBoundingClientRect();
+  let lx=r.left-cr.left+chart.scrollLeft+r.width/2;
+  tip.hidden=false;
+  const tw=tip.offsetWidth;lx=Math.max(tw/2+4,Math.min(lx,chart.scrollWidth-tw/2-4));
+  tip.style.left=lx+"px";tip.style.top=(r.top-cr.top+Math.min(r.height/2,12))+"px";
+}
+function hide(){svg.classList.remove("hovering");svg.querySelectorAll(".seg.on").forEach(e=>e.classList.remove("on"));tip.hidden=true}
+svg.querySelectorAll(".seg").forEach(el=>{el.addEventListener("mouseenter",()=>show(el));el.addEventListener("focus",()=>show(el));el.addEventListener("click",()=>show(el));el.addEventListener("blur",hide)});
+svg.addEventListener("mouseleave",hide);
+
+// table
+let t='<thead><tr><th>Grade</th><th>Rated</th><th>Unrated</th><th>Min</th>'+[10,20,30,40,50,60,70,80,90].map(p=>'<th>P'+p+'</th>').join("")+'<th>Max</th></tr></thead><tbody>';
+DATA.forEach(d=>{t+='<tr><td>'+d.g+'</td><td>'+d.n+'</td><td>'+d.u+'</td>'+d.q.map((v,j)=>'<td'+(j===5?' class="med"':'')+'>'+v+'</td>').join("")+'</tr>'});
+document.getElementById("tbl").innerHTML=t+'</tbody>';
+</script>
+</body>
+</html>
