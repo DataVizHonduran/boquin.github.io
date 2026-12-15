@@ -8,24 +8,29 @@
 
 **MEMORANDUM**
 
-**TO:** Investment Committee / Eurozone Trading Desk
+**TO:** Investment Committee / Eurozone Strategy Team
 **FROM:** Senior Economist
-**DATE:** December 13, 2026
+**DATE:** December 15, 2026
 **SUBJECT:** Analysis of Recent ECB and National Central Bank Research
 
-After reviewing the latest research cycle from the Eurosystem, I have filtered out the econometric methodology and niche sociological papers to focus on the drivers of monetary transmission, growth potential, and fiscal-monetary interaction. Here are the most analytically significant publications:
+After reviewing the latest research cycle from the ECB and the Deutsche Bundesbank (DBB), I have selected the following publications as the most critical for our current macro and policy positioning.
 
-1. **[ECB] Financing gaps, investment, and monetary policy transmission:** This paper introduces a new index combining SAFE survey data with market pricing to quantify financing gaps. For us, this is a critical lead indicator for Capex; if financing gaps widen despite stable policy rates, it suggests a breakdown in the transmission mechanism that could force the ECB to consider more targeted liquidity tools.
+1. **[ECB] Financing gaps, investment, and monetary policy transmission**
+This paper introduces a new index combining SAFE survey data with market metrics to quantify financing gaps. For us, this is a critical tool for gauging the "transmission lag"—it helps identify whether high policy rates are actually stifling investment or if firms are successfully bridging gaps through alternative funding.
 
-2. **[ECB] AI at work: perceived productivity gains and expectations:** By quantifying worker perceptions of AI-driven productivity, the ECB is attempting to gauge the "supply-side" response to the AI shock. If productivity gains are realized and widespread, it raises the non-accelerating inflation rate of unemployment (NAIRU), allowing the ECB to maintain higher growth rates without triggering a wage-price spiral.
+2. **[ECB] AI at work: perceived productivity gains and expectations**
+The ECB is now quantifying the "AI productivity miracle" via consumer expectations. If workers perceive significant productivity gains, we may see a structural shift in the non-accelerating inflation rate of unemployment (NAIRU), potentially allowing the ECB to maintain higher growth targets without triggering a wage-price spiral.
 
-3. **[DBB] Central bank losses and inflation: 350 years of evidence:** This historical analysis examines the long-term inflationary impact of central bank balance sheet losses. As the ECB continues to deal with the fallout of negative carry on its asset holdings, this research highlights the risk of "fiscal dominance" where central bank losses could inadvertently fuel inflation if not properly absorbed by national treasuries.
+3. **[DBB] Different banks, different climate risk adjustments**
+The DBB highlights significant heterogeneity in how German banks price transition risks into their lending. This suggests that "green" credit tightening is not uniform across the Eurozone, creating potential pockets of systemic risk in carbon-intensive sectors that may be under-capitalized.
 
-4. **[DBB] The relevance of observable risk factors for the term structure of Bund yields:** This study refines how we should model the German yield curve by identifying the most potent risk factors. In a volatile rate environment, this provides a more precise framework for pricing Bund futures and anticipating the "term premium" shifts that drive Eurozone borrowing costs.
+4. **[ECB] When the unthinkable happens: perceptions of monetary policy in tail events**
+This research analyzes how the public perceives the ECB during severe supply shocks. It suggests that the ECB's credibility is highly sensitive to "tail event" communication; if the bank is perceived as too passive during a supply crisis, it risks unanchoring inflation expectations more rapidly than during standard downturns.
 
-5. **[ECB] When the unthinkable happens: perceptions of monetary policy in tail events:** This research analyzes how the public perceives policy during severe supply shocks. It suggests that during "tail events," traditional forward guidance loses efficacy, meaning the ECB may need to pivot toward more aggressive, reactive communication strategies to manage inflation expectations during the next crisis.
+5. **[DBB] Central bank losses and inflation: 350 years of evidence**
+This historical analysis examines the long-term inflationary impact of central bank balance sheet losses. As the ECB deals with the fallout of its APP/PEPP portfolios, this research provides a framework for whether these losses will eventually force fiscal monetization or lead to a prolonged period of tighter monetary policy to restore credibility.
 
-**Synthesis:** The research indicates a shift toward monitoring "non-traditional" transmission frictions—specifically AI productivity and financing gaps—while simultaneously bracing for the fiscal implications of central bank losses. We should expect the ECB to be increasingly concerned with supply-side structural shifts as the primary driver of the medium-term inflation outlook.
+**Synthesis:** The research indicates a shift toward quantifying "invisible" drivers of the economy—specifically AI productivity and climate-risk pricing—while grappling with the institutional fallout of the post-QE era. We should expect the ECB to focus increasingly on the granularity of credit transmission and the structural impact of technology on the Eurozone's potential growth rate.
 
 ---
 
