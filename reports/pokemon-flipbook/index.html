@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PLW Pokémon Flipbook</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Patrick+Hand&display=swap" rel="stylesheet">
+<style>
+  :root { --ink:#2a2320; --paper:#fbf6ea; --desk:#e9e1cf; --accent:#d9534f; }
+  * { box-sizing: border-box; }
+  body { margin:0; font-family:'Patrick Hand','Comic Sans MS',cursive; background:var(--desk); color:var(--ink); }
+  main { max-width:620px; margin:0 auto; padding:28px 16px 40px; text-align:center; }
+  h1 { margin:0; font-size:2.6rem; }
+  .sub { opacity:.75; font-size:1.15rem; margin:4px 0 18px; }
+  .card { background:var(--paper); border-radius:6px; box-shadow:0 2px 0 #cfc5ad, 0 6px 16px rgba(0,0,0,.08); }
+  form { display:flex; gap:10px; justify-content:center; padding:14px; margin-bottom:16px; }
+  input[type=number] { font:inherit; font-size:1.4rem; width:150px; padding:6px 10px; border:1.5px solid #bbb; border-radius:4px; }
+  button { font:inherit; font-size:1.2rem; padding:7px 18px; border:none; border-radius:4px; background:var(--ink); color:var(--paper); cursor:pointer; }
+  #book { padding:12px; display:none; }
+  #book canvas { width:100%; aspect-ratio:1; display:block; border-radius:3px; }
+  .row { display:flex; align-items:center; gap:10px; margin-top:8px; }
+  .row input { flex:1; accent-color:var(--ink); }
+  #info { margin-top:8px; font-size:1.1rem; }
+  footer { text-align:center; opacity:.6; padding:0 0 24px; font-size:.9rem; }
+</style>
+</head>
+<body>
+<main>
+  <h1>PLW Pokémon Flipbook</h1>
+  <div class="sub">Pokémon: <b id="mon">…</b>. Enter your PLW: 1 PLW = 1 page. Every 150 pages draws a Pokémon, extra pages evolve it, and leftovers celebrate.</div>
+  <form class="card" id="f">
+    <input name="plw" type="number" min="1" max="310" placeholder="PLW" required autofocus>
+    <button type="submit">Draw it!</button>
+    <button type="button" id="rand" title="Random Pokémon">🎲 Random</button>
+  </form>
+  <div class="card" id="book">
+    <canvas></canvas>
+    <div class="row"><button id="play">▶</button><input id="scrub" type="range" min="0" step="1"></div>
+    <div id="info"></div>
+  </div>
+</main>
+<footer>Pokémon artwork © Nintendo / Game Freak / The Pokémon Company via PokeAPI. Fan project, not affiliated.</footer>
+
+<script src="flipbook.js"></script>
+<script>
+let line, sps;
+function setLine(seed) {
+  line = FB.evoLine(seed);
+  sps = Promise.all(line.map((id) => FB.loadPokemon(id, id)));
+  document.getElementById("mon").textContent = "…";
+  sps.then((s) => (document.getElementById("mon").textContent = s.map((x) => x.name).join(" → ")));
+}
+const randomSeed = () => (Math.random() * 2 ** 32) >>> 0;
+setLine(randomSeed());
+
+document.getElementById("rand").onclick = () => {
+  const cur = line[0];
+  do setLine(randomSeed()); while (line[0] === cur);
+  const f = document.getElementById("f");
+  if (f.plw.value) f.requestSubmit();
+};
+
+document.getElementById("f").onsubmit = async (ev) => {
+  ev.preventDefault();
+  const plw = Math.min(310, parseInt(new FormData(ev.target).get("plw"), 10));
+  if (!(plw >= 1)) return;
+  const all = await sps;
+  const forms = all.slice(0, Math.max(1, Math.min(all.length, Math.floor(plw / FB.SEG))));
+  const extra = plw - forms.length * FB.SEG;
+  document.getElementById("info").textContent =
+    plw < FB.SEG ? `${plw} pages: ${FB.SEG - plw} more PLW to finish ${forms[0].name}.`
+    : `${plw} pages: ${forms.map((f) => f.name).join(" → ")}` + (extra > 0 ? ` + ${extra} pages of celebration!` : "!");
+  const book = document.getElementById("book");
+  book.style.display = "block";
+  const play = document.getElementById("play"), scrub = document.getElementById("scrub");
+  if (window.player) window.player.pause();
+  window.player = new FB.Player(book.querySelector("canvas"), forms, plw, { btn: play, range: scrub });
+  window.player.play();
+};
+</script>
+</body>
+</html>
