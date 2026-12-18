@@ -1,40 +1,49 @@
 # 🇪🇺 ECB & Eurozone Central Bank Monitor — December 2026 (Month to Date)
 
-**Coverage Period:** Month to date: December 2026 (12 articles) | **Institutions:** ECB, DBB, BDF, BDI, BDE, DNB, CBI
+**Coverage Period:** Month to date: December 2026 (13 articles) | **Institutions:** ECB, DBB, BDF, BDI, BDE, DNB, CBI
 
 ---
 
 ## 🔦 Today's Most Interesting Insights
 
-**MEMORANDUM**
-**TO:** Investment Committee / Eurozone Strategy Team
-**FROM:** Senior Economist
-**DATE:** December 17, 2026
-**SUBJECT:** Analysis of Recent Central Bank Research Publications
+**To: Investment Team**
+**From: Senior Eurozone Economist**
+**Date: December 18, 2026**
+**Subject: Strategic Briefing: Recent ECB and NCB Research**
 
-I have screened the latest research outputs from the ECB and national central banks (notably the Bundesbank). While several papers are purely econometric or historical, the following selections provide critical signals for our macro-forecasting and policy-expectation models.
+I have filtered the recent output from the Eurosystem. While much of the window is academic or focused on methodology, there are several critical pieces that signal where the ECB is focusing its intellectual capital regarding fiscal sustainability, AI productivity, and monetary transmission.
 
-1. **[ECB] Financing gaps, investment, and monetary policy transmission**
-The development of a new financing-gap index combining SAFE survey data with market metrics allows for a more granular reading of credit frictions. For us, this is a lead indicator for the "transmission lag"; if financing gaps widen despite nominal rate cuts, it suggests a structural credit crunch that would dampen the impact of ECB easing.
+**Key Analytical Takeaways:**
+
+1. **[ECB] Can growth stabilize debt? A fiscal theory perspective**
+This paper tackles the critical $r > g$ regime (where real rates exceed growth), exploring how R&D-driven endogenous growth can offset unfunded fiscal expansions. For us, this is a signal that the ECB is deeply concerned about the long-term sustainability of sovereign debt in a higher-for-longer rate environment and is looking for "growth" escapes to avoid forced fiscal dominance.
 
 2. **[ECB] AI at work: perceived productivity gains and expectations**
-This research leverages the Consumer Expectations Survey to quantify the perceived productivity boost from AI integration. If workers perceive significant productivity gains, we may see a shift in the non-accelerating inflation rate of unemployment (NAIRU), potentially allowing the ECB to target growth without triggering a wage-price spiral.
+By leveraging the Consumer Expectations Survey, the ECB is quantifying the "ground-level" productivity impact of AI. This is vital for our inflation forecasts; if AI delivers a genuine productivity surge, it allows for higher nominal growth without triggering a wage-price spiral, potentially lowering the neutral rate ($r^*$).
 
-3. **[DBB] Different banks, different climate risk adjustments**
-The Bundesbank highlights significant heterogeneity in how German banks apply risk weights to transition risks. This suggests that "greening" the balance sheet is not uniform; we should expect divergent lending behaviors across the Eurozone, where some banks may aggressively pull back from carbon-intensive sectors faster than others, creating pockets of credit volatility.
+3. **[ECB] Financing gaps, investment, and monetary policy transmission**
+The introduction of a new financing-gap index combining SAFE survey data with market metrics suggests the ECB is worried about "transmission lags" or "blockages" in the credit channel. If firms face financing gaps despite policy pivots, the ECB may be forced to consider more targeted liquidity measures rather than relying solely on headline rate cuts.
 
-4. **[ECB] When the unthinkable happens: perceptions of monetary policy in tail events**
-This study analyzes how public perception of the ECB shifts during severe supply shocks. It underscores the "credibility risk" the ECB faces during tail events; if the public perceives the central bank as lagging in its response to supply shocks, inflation expectations can become unanchored more rapidly than standard models predict.
+4. **[DBB] Central bank losses and inflation: 350 years of evidence**
+The Deutsche Bundesbank is revisiting the historical link between central bank balance sheet losses and inflation. This is highly relevant given the current losses stemming from the APP/PEPP portfolios; it suggests a growing internal debate in Frankfurt about whether these losses undermine the ECB's credibility or necessitate a specific fiscal reimbursement mechanism.
 
-5. **[ECB] Production networks and the wealth distribution**
-By introducing the Consumer Leontief Multiplier (CLM), the ECB explores how input-output linkages drive liquid wealth inequality. This is critical for our consumption models, as it suggests that shocks to specific industrial sectors propagate through the wealth distribution in non-linear ways, affecting aggregate household spending.
+5. **[ECB] When the unthinkable happens: perceptions of monetary policy in tail events**
+This research examines how the public perceives policy during severe supply shocks. As we face increasing geopolitical volatility, this indicates the ECB is studying "expectation management" during crises to prevent tail-risk events from becoming embedded as long-term inflation expectations.
 
-**Synthesis:** The research indicates a shift toward monitoring "non-linear" risks—specifically AI-driven productivity, climate-induced credit divergence, and the fragility of policy transmission during tail events. We should pivot our outlook to account for these structural frictions, as they may decouple traditional interest rate movements from actual real-economy outcomes.
+**Synthesis:**
+The Eurosystem is shifting its focus toward the structural intersection of fiscal sustainability and productivity-led growth to navigate the $r > g$ trap. Simultaneously, there is an increased preoccupation with the "plumbing" of monetary transmission and the institutional credibility of the ECB amidst balance sheet losses.
 
 ---
 
 ## European Central Bank
-**Content Type:** Working Papers, Research Bulletin & Blog | **New:** 0 of 7
+**Content Type:** Working Papers, Research Bulletin & Blog | **New:** 0 of 8
+
+### (cached) [Can growth stabilize debt? A fiscal theory perspective](https://www.ecb.europa.eu//pub/pdf/scpwps/ecb.wp3319~e4e06be8d3.en.pdf)
+**Published:** 2026-12-18 | **Authors:** 
+
+The paper examines the interaction between monetary and fiscal policy when interest rates exceed growth rates. It argues that unfunded fiscal expansions can stimulate innovation and GDP growth, thereby creating capacity to stabilize sovereign debt.
+
+**Tags:** monetary policy · fiscal policy · sovereign debt · GDP growth · inflation · interest rates
 
 ### (cached) [Financing gaps, investment, and monetary policy transmission: evidence from a new euro-area index](https://www.ecb.europa.eu//pub/pdf/scpwps/ecb.wp3318~c6ea1cc5c9.en.pdf)
 **Published:** 2026-12-09 | **Authors:** 
@@ -127,5 +136,5 @@ The paper develops a statistical framework for simultaneous inference bands appl
 
 ## Cache Update Summary
 - Items added: 0
-- Already cached: 12
-- Total cache size: 12 items
+- Already cached: 13
+- Total cache size: 13 items
