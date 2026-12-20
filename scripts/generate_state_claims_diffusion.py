@@ -119,6 +119,62 @@ fig.update_layout(
 )
 chart_html = fig.to_html(full_html=False, include_plotlyjs="cdn", div_id="claims-chart")
 
+# ── Chart 2: diffusion (advanced) vs 12m change in unemployment ──────────────
+from plotly.subplots import make_subplots
+
+unrate = fred("UNRATE", "1985-01-01").resample("MS").mean()
+du12 = (unrate - unrate.shift(12)).dropna()
+diff_m = diff.resample("MS").mean().dropna()
+ex_covid = (diff_m.index < "2020-01-01") | (diff_m.index > "2021-12-01")
+X_END = "2027-12-31"
+
+fig2 = make_subplots(specs=[[{"secondary_y": True}]])
+for v in fig.layout.shapes:  # reuse recession shading
+    if v.type == "rect":
+        fig2.add_vrect(x0=v.x0, x1=v.x1, fillcolor="gray", opacity=0.18,
+                       line_width=0, layer="below")
+SHIFTS = [0, 3, 6, 12]
+corrs = {}
+for s in SHIFTS:
+    fwd = (unrate.shift(-s) - unrate.shift(-s + 12)).reindex(diff_m.index)
+    corrs[s] = diff_m[ex_covid].corr(fwd[ex_covid])
+    x = diff_m.copy()
+    x.index = x.index + pd.DateOffset(months=s)
+    fig2.add_trace(go.Scatter(
+        x=x.index, y=x, visible=(s == 3),
+        name=f"Claims diffusion (advanced {s}m)" if s else "Claims diffusion",
+        line=dict(color="#0057A8", width=1.8),
+        hovertemplate="%{y:.1f}%<extra>Diffusion</extra>"), secondary_y=False)
+fig2.add_trace(go.Scatter(
+    x=du12.index, y=du12, name="Unemployment rate, 12m change",
+    line=dict(color="#C8102E", width=1.8),
+    hovertemplate="%{y:+.1f} pp<extra>ΔUNRATE 12m</extra>"), secondary_y=True)
+fig2.add_hline(y=50, line_dash="dash", line_color="#888", line_width=1)
+
+
+def t2(s):
+    return (f"Claims Diffusion (advanced {s}m) vs 12m Change in Unemployment"
+            f" — corr {corrs[s]:.2f} (ex-2020/21)")
+
+
+buttons = [dict(label=f"Lead {s}m" if s else "No lead", method="update",
+                args=[{"visible": [j == i for j in range(len(SHIFTS))] + [True]},
+                      {"title.text": t2(s)}]) for i, s in enumerate(SHIFTS)]
+fig2.update_layout(
+    template="plotly_white", height=580, hovermode="x unified", title=t2(3),
+    updatemenus=[dict(buttons=buttons, active=1, x=0, y=1.13, xanchor="left",
+                      direction="right", type="buttons")],
+    legend=dict(orientation="h", y=-0.12), margin=dict(l=60, r=60, t=110, b=40),
+    xaxis=dict(range=[diff_m.index[0], X_END]),
+    font=dict(family="Arial, sans-serif", size=12),
+)
+fig2.update_yaxes(title_text="% of states with rising claims", range=[0, 100],
+                  ticksuffix="%", secondary_y=False)
+fig2.update_yaxes(title_text="Δ unemployment rate, 12m (pp) — 2020 spike clipped",
+                  range=[-3, 5], zeroline=True, zerolinecolor="#C8102E",
+                  secondary_y=True)
+chart2_html = fig2.to_html(full_html=False, include_plotlyjs=False, div_id="unrate-chart")
+
 # ── HTML wrapper ─────────────────────────────────────────────────────────────
 html = f"""<!DOCTYPE html>
 <html lang="en">
@@ -173,6 +229,14 @@ html = f"""<!DOCTYPE html>
     is the share of reporting states that are rising; weeks with fewer than
     {MIN_STATES} reporting states are excluded. Shaded areas are NBER recessions.
     Source: U.S. Employment and Training Administration via FRED ({{ST}}ICLAIMS).
+  </div>
+  <div class="chart-wrap">{chart2_html}</div>
+  <div class="note">
+    Breadth leads unemployment: the index correlates best with the 12-month change
+    in the unemployment rate about 3 months later, and still meaningfully 12 months
+    later. Use the buttons to shift the index forward. Correlations exclude
+    2020–21. The right axis is capped at +5pp, which clips the 2020 spike.
+    Source: BLS UNRATE via FRED.
   </div>
   <div class="footer">Updated {date.today():%Y-%m-%d} · boquin.xyz</div>
 </body>
