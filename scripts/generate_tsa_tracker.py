@@ -264,20 +264,22 @@ def build_yoy_chart(df: pd.DataFrame) -> go.Figure:
 
 def scrape_fr24() -> pd.DataFrame:
     print("Fetching FlightRadar24 statistics...")
-    html = requests.get(
-        FR24_URL,
-        headers={"User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36"},
-        timeout=30,
-    ).text
-    m = re.search(r"var charts = ({.*?});</script>", html, re.DOTALL)
-    raw = json.loads(m.group(1))
+    # FR24 sits behind Cloudflare; data is in the Inertia data-page attribute.
+    with sync_playwright() as p:
+        browser = p.chromium.launch(headless=True)
+        page = browser.new_page(user_agent=(
+            "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 "
+            "(KHTML, like Gecko) Chrome/131.0 Safari/537.36"))
+        page.goto(FR24_URL, wait_until="domcontentloaded", timeout=60000)
+        page.wait_for_selector("div[data-page]", state="attached", timeout=60000)
+        data = json.loads(page.get_attribute("div[data-page]", "data-page"))
+        browser.close()
+    charts = data["props"]["charts"]
     rows = []
-    for chart_key in ("general", "commercial"):
-        for s in raw[chart_key]["series"]:
-            if "7-day" in s["name"]:
-                continue
-            year = int(s["name"].split()[0])
-            for ts, val in s["data"]:
+    for chart_key, src_key in (("general", "total"), ("commercial", "commercial")):
+        for s in charts[src_key]:
+            year = s["year"]
+            for ts, val in s["flights"]:
                 dt = datetime.fromtimestamp(ts / 1000, tz=timezone.utc)
                 rows.append({
                     "date": dt.strftime("%Y-%m-%d"),
@@ -364,16 +366,22 @@ def main():
     fig_tsa = build_chart(df)
     fig_yoy = build_yoy_chart(df)
 
-    fr24_df = scrape_fr24()
-    print("Building FR24 charts...")
-    fig_general = build_fr24_chart(fr24_df, "general", "Total Daily Flights (Flightradar24)")
-    fig_commercial = build_fr24_chart(fr24_df, "commercial", "Commercial Daily Flights (Flightradar24)")
-
     cfg = {"displayModeBar": True, "responsive": True}
     div_tsa = fig_tsa.to_html(include_plotlyjs=False, full_html=False, config=cfg)
     div_yoy = fig_yoy.to_html(include_plotlyjs=False, full_html=False, config=cfg)
-    div_general = fig_general.to_html(include_plotlyjs=False, full_html=False, config=cfg)
-    div_commercial = fig_commercial.to_html(include_plotlyjs=False, full_html=False, config=cfg)
+
+    # FR24 failure must not block the TSA update
+    try:
+        fr24_df = scrape_fr24()
+        print("Building FR24 charts...")
+        fig_general = build_fr24_chart(fr24_df, "general", "Total Daily Flights (Flightradar24)")
+        fig_commercial = build_fr24_chart(fr24_df, "commercial", "Commercial Daily Flights (Flightradar24)")
+        div_general = fig_general.to_html(include_plotlyjs=False, full_html=False, config=cfg)
+        div_commercial = fig_commercial.to_html(include_plotlyjs=False, full_html=False, config=cfg)
+    except Exception as e:
+        print(f"WARNING: FR24 scrape failed: {e!r}")
+        div_general = '<p class="fr24-footnote">Flightradar24 data temporarily unavailable.</p>'
+        div_commercial = ""
 
     html = f"""<!DOCTYPE html>
 <html lang="en">
