@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+</head>
+<body>
+<title>Class of 2008 Rating Paths</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600&family=Inter:wght@400;500;600&display=swap">
+<style>
+/* Layout: single column, headline facts row, full-width spaghetti chart, collapsible table */
+:root{
+  --bg:#f9f9f7; --surface:#fcfcfb; --fg:#0b0b0b; --fg2:#52514e; --muted:#898781;
+  --grid:#e1e0d9; --axis:#c3c2b7; --ghost:rgba(82,81,78,.16); --median:#0b0b0b; --band:rgba(42,120,214,.14);
+  --s1:#2a78d6; --s2:#eb6834; --s3:#1baf7a; --s4:#eda100; --s5:#e87ba4; --s7:#6250d6;
+  --display:"Space Grotesk",system-ui,sans-serif; --body:"Inter",system-ui,sans-serif;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --bg:#0d0d0d; --surface:#1a1a19; --fg:#f0efec; --fg2:#c3c2b7; --muted:#898781;
+  --grid:#2c2c2a; --axis:#383835; --ghost:rgba(195,194,183,.16); --median:#f0efec;
+  --s1:#3987e5; --s2:#d95926; --s3:#199e70; --s4:#c98500; --s5:#d55181; --s7:#9085e9; --band:rgba(57,135,229,.20); color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#0d0d0d; --surface:#1a1a19; --fg:#f0efec; --fg2:#c3c2b7; --muted:#898781;
+  --grid:#2c2c2a; --axis:#383835; --ghost:rgba(195,194,183,.16); --median:#f0efec;
+  --s1:#3987e5; --s2:#d95926; --s3:#199e70; --s4:#c98500; --s5:#d55181; --s7:#9085e9; --band:rgba(57,135,229,.20); color-scheme:dark}
+body{background:var(--bg);color:var(--fg);font-family:var(--body)}
+.wrap{max-width:1180px;margin:0 auto;padding-block:28px 40px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));display:flex;flex-direction:column;gap:20px}
+h1{font-family:var(--display);font-weight:600;font-size:clamp(1.6rem,3.2vw,2.3rem);margin:0;text-wrap:balance;letter-spacing:-.01em}
+.sub{color:var(--fg2);margin:6px 0 0;max-width:70ch;line-height:1.5}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px}
+.fact{background:var(--surface);border:1px solid var(--grid);border-radius:8px;padding:12px 14px}
+.fact b{display:block;font-family:var(--display);font-size:1.5rem;font-variant-numeric:tabular-nums}
+.fact span{color:var(--fg2);font-size:.82rem}
+.controls{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.controls label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--fg2)}
+select{font:inherit;padding:6px 8px;border-radius:6px;border:1px solid var(--axis);background:var(--surface);color:var(--fg);max-width:100%}
+.controls label.tog{text-transform:none;letter-spacing:0;font-size:.9rem;color:var(--fg);display:flex;gap:6px;align-items:center;cursor:pointer;margin-left:8px}
+.tog input{width:16px;height:16px;accent-color:var(--s1)}
+select:focus-visible{outline:2px solid var(--s1);outline-offset:2px}
+.card{background:var(--surface);border:1px solid var(--grid);border-radius:10px;padding:8px}
+#chart{width:100%;height:min(72vh,640px);min-height:380px}
+.note{color:var(--muted);font-size:.8rem;line-height:1.5;max-width:90ch}
+details summary{cursor:pointer;font-weight:600}
+.tbl{overflow-x:auto;margin-top:10px}
+table{border-collapse:collapse;width:100%;font-size:.85rem;font-variant-numeric:tabular-nums}
+th,td{text-align:left;padding:5px 8px;border-bottom:1px solid var(--grid);white-space:nowrap}
+th{color:var(--fg2);font-weight:500}
+td.n{text-align:right}
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>How the top 100 eighteen-year-olds got there</h1>
+    <p class="sub">FIDE standard rating vs. age for the 100 highest-rated players born in 2008 (December 2026 list); 94 have rating history plotted. Each grey line is one player; use the controls to highlight the top five or any single player; the black line is the group median.</p>
+  </header>
+  <section class="facts" id="facts"></section>
+  <div class="controls">
+    <label for="pick">Highlight a player</label>
+    <select id="pick"><option value="">None</option></select>
+    <label class="tog" for="top5"><input type="checkbox" id="top5"> Highlight top 5</label>
+    <label class="tog" for="quart"><input type="checkbox" id="quart"> Show quartiles (25th–75th percentile)</label>
+  </div>
+  <div class="card"><div id="chart" role="img" aria-label="Spaghetti chart of FIDE rating by age for 100 players born in 2008"></div></div>
+  <p class="note">Source: FIDE ratings database (ratings.fide.com), monthly standard ratings. FIDE publishes birth year only, so age assumes a 1 July 2008 birthday (true age within ±6 months). Median and quartiles are computed in 6-month age bins with at least 20 rated players. Lines start at each player's first published FIDE rating. Six players' histories could not be retrieved (FIDE rate limit) and are omitted: Sanz Gorospe, Aashman Gupta, Renjith, Abdinova, Fava, Tang (ranks 95–100).</p>
+  <details>
+    <summary>Table view</summary>
+    <div class="tbl"><table id="tbl"><thead><tr><th>#</th><th>Player</th><th>Title</th><th>Fed</th><th>Dec 2026</th><th>First rating</th><th>At age</th><th>Age at 2400</th></tr></thead><tbody></tbody></table></div>
+  </details>
+</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/plotly.js/2.35.2/plotly.min.js"></script>
+<script>
+const css=n=>getComputedStyle(document.documentElement).getPropertyValue(n).trim();
+const TOP=['--s1','--s2','--s3','--s4','--s5'];
+let P=[], median={a:[],e:[],q1:[],q3:[]};
+
+function firstAge(p,thr){const i=p.e.findIndex(x=>x>=thr);return i<0?null:p.a[i]}
+function computeMedian(){
+  const bins={};
+  P.forEach(p=>{const seen={};p.a.forEach((a,i)=>{const b=Math.floor(a*2)/2;(seen[b]=seen[b]||[]).push(p.e[i])});
+    for(const b in seen){const v=seen[b];(bins[b]=bins[b]||[]).push(v[v.length-1])}});
+  Object.keys(bins).map(Number).sort((x,y)=>x-y).forEach(b=>{const v=bins[b].sort((x,y)=>x-y);
+    if(v.length>=20){median.a.push(b+.25);median.e.push(v[Math.floor(v.length/2)]);
+      median.q1.push(v[Math.floor(v.length*.25)]);median.q3.push(v[Math.floor(v.length*.75)])}});
+}
+function render(){
+  const pick=document.getElementById('pick').value, ink=css('--fg'), fg2=css('--fg2');
+  const traces=[];
+  const top=document.getElementById('top5').checked;
+  P.forEach((p,i)=>{ if((top&&i<5)||String(p.r)===pick) return;
+    traces.push({x:p.a,y:p.e,mode:'lines',line:{color:css('--ghost'),width:1},name:p.n,showlegend:i===5,legendgroup:'o',
+      legendrank:900,hovertemplate:`<b>${p.n}</b> (${p.f}) · #${p.r}<br>Age %{x:.1f} · %{y}<extra></extra>`});});
+  if(traces.length) traces[0].name='Other players', traces[0].showlegend=true;
+  if(document.getElementById('quart').checked){
+    traces.push({x:median.a,y:median.q1,mode:'lines',line:{color:css('--s1'),width:1.5,dash:'dash'},showlegend:false,legendgroup:'q',
+      hovertemplate:'25th pct · age %{x:.1f}: %{y}<extra></extra>'});
+    traces.push({x:median.a,y:median.q3,mode:'lines',line:{color:css('--s1'),width:1.5,dash:'dash'},fill:'tonexty',fillcolor:css('--band'),
+      name:'Quartiles (25th–75th)',legendgroup:'q',legendrank:850,hovertemplate:'75th pct · age %{x:.1f}: %{y}<extra></extra>'});
+  }
+  traces.push({x:median.a,y:median.e,mode:'lines',line:{color:css('--median'),width:2.5},name:'Median',legendrank:800,
+    hovertemplate:'Median · age %{x:.1f}: %{y}<extra></extra>'});
+  if(top) P.slice(0,5).forEach((p,i)=>traces.push({x:p.a,y:p.e,mode:'lines',line:{color:css(TOP[i]),width:2},legendrank:i+1,
+    name:`${p.n} ${p.c}`,hovertemplate:`<b>${p.n}</b> (${p.f}) · #${p.r}<br>Age %{x:.1f} · %{y}<extra></extra>`}));
+  const sel=P.find(p=>String(p.r)===pick&&!(top&&p.r<=5));
+  if(sel) traces.push({x:sel.a,y:sel.e,mode:'lines',line:{color:css('--s7'),width:2.5},legendrank:6,
+    name:`${sel.n} ${sel.c}`,hovertemplate:`<b>${sel.n}</b> (${sel.f}) · #${sel.r}<br>Age %{x:.1f} · %{y}<extra></extra>`});
+  const ax={gridcolor:css('--grid'),linecolor:css('--axis'),zeroline:false,tickfont:{color:fg2},title:{font:{color:fg2}}};
+  Plotly.react('chart',traces,{
+    paper_bgcolor:css('--surface'),plot_bgcolor:css('--surface'),font:{family:'Inter, system-ui, sans-serif',color:ink,size:12},
+    margin:{l:56,r:16,t:16,b:48},hovermode:'closest',
+    hoverlabel:{bgcolor:css('--surface'),bordercolor:css('--axis'),font:{color:ink}},
+    xaxis:{...ax,title:{...ax.title,text:'Age (years)'},dtick:1},
+    yaxis:{...ax,title:{...ax.title,text:'FIDE standard rating'}},
+    legend:{orientation:'h',y:-0.16,font:{color:fg2},bgcolor:'rgba(0,0,0,0)'}
+  },{displayModeBar:false,responsive:true});
+}
+fetch('players.json').then(r=>r.json()).then(d=>{
+  P=d.filter(p=>p.a.length); computeMedian();
+  const s=document.getElementById('pick');
+  P.forEach(p=>s.add(new Option(`#${p.r} ${p.n} (${p.f}) ${p.c}`,p.r)));
+  s.onchange=render; document.getElementById('quart').onchange=render; document.getElementById('top5').onchange=render;
+  const gm=P.filter(p=>/\bGM\b/.test(p.t)).length, over25=P.filter(p=>p.c>=2500).length;
+  const m14=median.e[median.a.findIndex(a=>a>=14)], m18=median.e[median.e.length-1];
+  document.getElementById('facts').innerHTML=[
+    [P[0].c,`#1 today: ${P[0].n}`],[2322,'Cut-off for the top 100'],
+    [over25,'Rated 2500+'],[gm,'Grandmaster titles'],[m14,'Median rating at 14'],[m18,'Median rating now']
+  ].map(([v,l])=>`<div class="fact"><b>${v}</b><span>${l}</span></div>`).join('');
+  document.querySelector('#tbl tbody').innerHTML=P.map(p=>{const a24=firstAge(p,2400);
+    return `<tr><td class="n">${p.r}</td><td>${p.n}</td><td>${p.t}</td><td>${p.f}</td><td class="n">${p.c}</td><td class="n">${p.e[0]}</td><td class="n">${p.a[0].toFixed(1)}</td><td class="n">${a24==null?'–':a24.toFixed(1)}</td></tr>`}).join('');
+  render();
+  matchMedia('(prefers-color-scheme: dark)').addEventListener('change',render);
+  new MutationObserver(render).observe(document.documentElement,{attributes:true,attributeFilter:['data-theme']});
+});
+</script>
+
+</body>
+</html>

@@ -394,6 +394,7 @@ def main():
     fig = create_dashboard()
     fig.write_html(
         OUTPUT_PATH,
+        include_plotlyjs='cdn',
         config={'displayModeBar': True, 'displaylogo': False},
     )
     print(f"\n✅ Dashboard saved → {OUTPUT_PATH}")

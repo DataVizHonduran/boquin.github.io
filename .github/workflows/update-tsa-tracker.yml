@@ -41,5 +41,5 @@ jobs:
             echo "No changes to commit"
           else
             git commit -m "Auto-update: TSA Tracker $(date +'%Y-%m-%d')"
-            git push
+            git pull --rebase && git push
           fi

@@ -1,0 +1,42 @@
+name: Update State Jobless Claims Diffusion
+
+on:
+  schedule:
+    - cron: '0 15 * * 5'  # Fridays 15:00 UTC (state claims released Thu 8:30 ET)
+  workflow_dispatch:
+
+concurrency:
+  group: push-to-main
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+          cache: 'pip'
+
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt
+
+      - name: Generate dashboard
+        env:
+          FRED_API_KEY: ${{ secrets.FRED_API_KEY }}
+        run: python scripts/generate_state_claims_diffusion.py
+
+      - name: Commit and push
+        run: |
+          git config --local user.email "action@github.com"
+          git config --local user.name "GitHub Action"
+          git add reports/state-claims-diffusion/ data/state_iclaims.csv
+          git diff --staged --quiet || (git commit -m "Update State Claims Diffusion - $(date +'%Y-%m-%d')" && git pull --rebase --autostash && git push)

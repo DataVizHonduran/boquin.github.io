@@ -1,0 +1,203 @@
+{
+  "date": "2026-12-12",
+  "holdings_as_of": "2026-12-12",
+  "holdings": [
+    {
+      "rank": 1,
+      "ticker": "COMP",
+      "name": "Compass, Inc.",
+      "weight": 2.24,
+      "shares": 1010141
+    },
+    {
+      "rank": 2,
+      "ticker": "FTAI",
+      "name": "FTAI Aviation Ltd.",
+      "weight": 2.24,
+      "shares": 60502
+    },
+    {
+      "rank": 3,
+      "ticker": "RVMD",
+      "name": "Revolution Medicines, Inc.",
+      "weight": 2.23,
+      "shares": 61565
+    },
+    {
+      "rank": 4,
+      "ticker": "SGI",
+      "name": "Somnigroup International Inc.",
+      "weight": 2.16,
+      "shares": 171649
+    },
+    {
+      "rank": 5,
+      "ticker": "CVNA",
+      "name": "Carvana Co.",
+      "weight": 2.16,
+      "shares": 145225
+    },
+    {
+      "rank": 6,
+      "ticker": "TDG",
+      "name": "TransDigm Group Incorporated",
+      "weight": 2.14,
+      "shares": 8537
+    },
+    {
+      "rank": 7,
+      "ticker": "SPOT",
+      "name": "Spotify Technology S.A.",
+      "weight": 2.13,
+      "shares": 16794
+    },
+    {
+      "rank": 8,
+      "ticker": "APG",
+      "name": "APi Group Corporation",
+      "weight": 2.12,
+      "shares": 240306
+    },
+    {
+      "rank": 9,
+      "ticker": "VST",
+      "name": "Vistra Corp.",
+      "weight": 2.12,
+      "shares": 78927
+    },
+    {
+      "rank": 10,
+      "ticker": "APP",
+      "name": "AppLovin Corporation",
+      "weight": 2.12,
+      "shares": 24743
+    },
+    {
+      "rank": 11,
+      "ticker": "TLN",
+      "name": "Talen Energy Corporation",
+      "weight": 2.12,
+      "shares": 28559
+    },
+    {
+      "rank": 12,
+      "ticker": "U",
+      "name": "Unity Software Inc.",
+      "weight": 2.1,
+      "shares": 198018
+    },
+    {
+      "rank": 13,
+      "ticker": "SNOW",
+      "name": "Snowflake Inc.",
+      "weight": 2.1,
+      "shares": 36620
+    },
+    {
+      "rank": 14,
+      "ticker": "META",
+      "name": "Meta Platforms, Inc.",
+      "weight": 2.09,
+      "shares": 16401
+    },
+    {
+      "rank": 15,
+      "ticker": "INTC",
+      "name": "Intel Corporation",
+      "weight": 2.09,
+      "shares": 185202
+    },
+    {
+      "rank": 16,
+      "ticker": "V",
+      "name": "Visa Inc.",
+      "weight": 2.07,
+      "shares": 24090
+    },
+    {
+      "rank": 17,
+      "ticker": "MU",
+      "name": "Micron Technology, Inc.",
+      "weight": 2.07,
+      "shares": 14289
+    },
+    {
+      "rank": 18,
+      "ticker": "NU",
+      "name": "Nu Holdings Ltd.",
+      "weight": 2.07,
+      "shares": 810185
+    },
+    {
+      "rank": 19,
+      "ticker": "APH",
+      "name": "Amphenol Corporation",
+      "weight": 2.06,
+      "shares": 136194
+    },
+    {
+      "rank": 20,
+      "ticker": "AER",
+      "name": "AerCap Holdings N.V.",
+      "weight": 2.06,
+      "shares": 59304
+    },
+    {
+      "rank": 21,
+      "ticker": "FWONK",
+      "name": "Formula One Group",
+      "weight": 2.06,
+      "shares": 93417
+    },
+    {
+      "rank": 22,
+      "ticker": "MA",
+      "name": "Mastercard Incorporated",
+      "weight": 2.06,
+      "shares": 15524
+    },
+    {
+      "rank": 23,
+      "ticker": "ASND",
+      "name": "Ascendis Pharma A/S",
+      "weight": 2.03,
+      "shares": 37807
+    },
+    {
+      "rank": 24,
+      "ticker": "SPGI",
+      "name": "S&P Global Inc.",
+      "weight": 2.03,
+      "shares": 21785
+    },
+    {
+      "rank": 25,
+      "ticker": "SPCX",
+      "name": "Space Exploration Technologies Corp.",
+      "weight": 2.02,
+      "shares": 74789
+    }
+  ],
+  "performance": {
+    "price": 151.11,
+    "aum": 520665728,
+    "ret_1m": -7.61,
+    "ret_3m": -9.06,
+    "ret_ytd": -3.27,
+    "ret_1y": null,
+    "week52_low": 138.73,
+    "week52_high": 192.13,
+    "avg_volume": 9977,
+    "as_of": "2026-12-11"
+  },
+  "sectors": {
+    "realestate": 2.09,
+    "consumer_cyclical": 8.31,
+    "technology": 29.46,
+    "communication_services": 12.03,
+    "financial_services": 15.92,
+    "utilities": 4.06,
+    "industrials": 14.23,
+    "healthcare": 13.9
+  }
+}

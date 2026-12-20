@@ -1,467 +1,5 @@
 [
   {
-    "ts": 1791359848,
-    "counts": {
-      "Brazil": 86,
-      "Mexico": 71,
-      "South Korea": 114,
-      "China": 665,
-      "UAE": 76,
-      "Qatar": 18,
-      "Saudi Arabia": 0,
-      "Turkey": 94,
-      "Kuwait / Bahrain": 22
-    }
-  },
-  {
-    "ts": 1791385237,
-    "counts": {
-      "Brazil": 172,
-      "Mexico": 1105,
-      "South Korea": 16,
-      "China": 488,
-      "UAE": 71,
-      "Qatar": 16,
-      "Saudi Arabia": 0,
-      "Turkey": 68,
-      "Kuwait / Bahrain": 24
-    }
-  },
-  {
-    "ts": 1791404989,
-    "counts": {
-      "Brazil": 200,
-      "Mexico": 1111,
-      "South Korea": 34,
-      "China": 355,
-      "UAE": 73,
-      "Qatar": 13,
-      "Saudi Arabia": 0,
-      "Turkey": 79,
-      "Kuwait / Bahrain": 20
-    }
-  },
-  {
-    "ts": 1791419770,
-    "counts": {
-      "Brazil": 163,
-      "Mexico": 756,
-      "South Korea": 106,
-      "China": 613,
-      "UAE": 67,
-      "Qatar": 9,
-      "Saudi Arabia": 0,
-      "Turkey": 29,
-      "Kuwait / Bahrain": 34
-    }
-  },
-  {
-    "ts": 1791442273,
-    "counts": {
-      "Brazil": 62,
-      "Mexico": 111,
-      "South Korea": 104,
-      "China": 732,
-      "UAE": 69,
-      "Qatar": 17,
-      "Saudi Arabia": 0,
-      "Turkey": 80,
-      "Kuwait / Bahrain": 42
-    }
-  },
-  {
-    "ts": 1791468843,
-    "counts": {
-      "Brazil": 197,
-      "Mexico": 988,
-      "South Korea": 35,
-      "China": 550,
-      "UAE": 69,
-      "Qatar": 23,
-      "Saudi Arabia": 0,
-      "Turkey": 110,
-      "Kuwait / Bahrain": 31
-    }
-  },
-  {
-    "ts": 1791490983,
-    "counts": {
-      "Brazil": 180,
-      "Mexico": 1096,
-      "South Korea": 41,
-      "China": 381,
-      "UAE": 84,
-      "Qatar": 20,
-      "Saudi Arabia": 0,
-      "Turkey": 90,
-      "Kuwait / Bahrain": 21
-    }
-  },
-  {
-    "ts": 1791507072,
-    "counts": {
-      "Brazil": 149,
-      "Mexico": 782,
-      "South Korea": 103,
-      "China": 622,
-      "UAE": 82,
-      "Qatar": 12,
-      "Saudi Arabia": 0,
-      "Turkey": 41,
-      "Kuwait / Bahrain": 30
-    }
-  },
-  {
-    "ts": 1791529201,
-    "counts": {
-      "Brazil": 61,
-      "Mexico": 134,
-      "South Korea": 108,
-      "China": 728,
-      "UAE": 79,
-      "Qatar": 16,
-      "Saudi Arabia": 0,
-      "Turkey": 73,
-      "Kuwait / Bahrain": 36
-    }
-  },
-  {
-    "ts": 1791555117,
-    "counts": {
-      "Brazil": 208,
-      "Mexico": 906,
-      "South Korea": 38,
-      "China": 501,
-      "UAE": 64,
-      "Qatar": 19,
-      "Saudi Arabia": 0,
-      "Turkey": 111,
-      "Kuwait / Bahrain": 28
-    }
-  },
-  {
-    "ts": 1791575742,
-    "counts": {
-      "Brazil": 242,
-      "Mexico": 1013,
-      "South Korea": 38,
-      "China": 388,
-      "UAE": 85,
-      "Qatar": 10,
-      "Saudi Arabia": 0,
-      "Turkey": 90,
-      "Kuwait / Bahrain": 19
-    }
-  },
-  {
-    "ts": 1791589421,
-    "counts": {
-      "Brazil": 155,
-      "Mexico": 737,
-      "South Korea": 82,
-      "China": 497,
-      "UAE": 67,
-      "Qatar": 9,
-      "Saudi Arabia": 0,
-      "Turkey": 34,
-      "Kuwait / Bahrain": 19
-    }
-  },
-  {
-    "ts": 1791602826,
-    "counts": {
-      "Brazil": 94,
-      "Mexico": 450,
-      "South Korea": 94,
-      "China": 691,
-      "UAE": 55,
-      "Qatar": 15,
-      "Saudi Arabia": 0,
-      "Turkey": 64,
-      "Kuwait / Bahrain": 17
-    }
-  },
-  {
-    "ts": 1791627406,
-    "counts": {
-      "Brazil": 123,
-      "Mexico": 110,
-      "South Korea": 114,
-      "China": 658,
-      "UAE": 57,
-      "Qatar": 12,
-      "Saudi Arabia": 0,
-      "Turkey": 87,
-      "Kuwait / Bahrain": 20
-    }
-  },
-  {
-    "ts": 1791648127,
-    "counts": {
-      "Brazil": 170,
-      "Mexico": 965,
-      "South Korea": 22,
-      "China": 381,
-      "UAE": 63,
-      "Qatar": 13,
-      "Saudi Arabia": 0,
-      "Turkey": 97,
-      "Kuwait / Bahrain": 32
-    }
-  },
-  {
-    "ts": 1791663834,
-    "counts": {
-      "Brazil": 132,
-      "Mexico": 804,
-      "South Korea": 33,
-      "China": 355,
-      "UAE": 88,
-      "Qatar": 22,
-      "Saudi Arabia": 0,
-      "Turkey": 99,
-      "Kuwait / Bahrain": 23
-    }
-  },
-  {
-    "ts": 1791676796,
-    "counts": {
-      "Brazil": 109,
-      "Mexico": 595,
-      "South Korea": 91,
-      "China": 500,
-      "UAE": 72,
-      "Qatar": 9,
-      "Saudi Arabia": 0,
-      "Turkey": 31,
-      "Kuwait / Bahrain": 26
-    }
-  },
-  {
-    "ts": 1791693427,
-    "counts": {
-      "Brazil": 44,
-      "Mexico": 211,
-      "South Korea": 104,
-      "China": 737,
-      "UAE": 61,
-      "Qatar": 1,
-      "Saudi Arabia": 0,
-      "Turkey": 60,
-      "Kuwait / Bahrain": 6
-    }
-  },
-  {
-    "ts": 1791716836,
-    "counts": {
-      "Brazil": 121,
-      "Mexico": 184,
-      "South Korea": 104,
-      "China": 686,
-      "UAE": 73,
-      "Qatar": 14,
-      "Saudi Arabia": 0,
-      "Turkey": 105,
-      "Kuwait / Bahrain": 22
-    }
-  },
-  {
-    "ts": 1791738219,
-    "counts": {
-      "Brazil": 139,
-      "Mexico": 904,
-      "South Korea": 8,
-      "China": 294,
-      "UAE": 58,
-      "Qatar": 11,
-      "Saudi Arabia": 0,
-      "Turkey": 79,
-      "Kuwait / Bahrain": 16
-    }
-  },
-  {
-    "ts": 1791753355,
-    "counts": {
-      "Brazil": 133,
-      "Mexico": 895,
-      "South Korea": 54,
-      "China": 323,
-      "UAE": 57,
-      "Qatar": 16,
-      "Saudi Arabia": 0,
-      "Turkey": 58,
-      "Kuwait / Bahrain": 8
-    }
-  },
-  {
-    "ts": 1791766283,
-    "counts": {
-      "Brazil": 128,
-      "Mexico": 603,
-      "South Korea": 92,
-      "China": 522,
-      "UAE": 66,
-      "Qatar": 10,
-      "Saudi Arabia": 0,
-      "Turkey": 32,
-      "Kuwait / Bahrain": 19
-    }
-  },
-  {
-    "ts": 1791787672,
-    "counts": {
-      "Brazil": 60,
-      "Mexico": 111,
-      "South Korea": 106,
-      "China": 722,
-      "UAE": 86,
-      "Qatar": 23,
-      "Saudi Arabia": 0,
-      "Turkey": 72,
-      "Kuwait / Bahrain": 31
-    }
-  },
-  {
-    "ts": 1791822046,
-    "counts": {
-      "Brazil": 156,
-      "Mexico": 969,
-      "South Korea": 18,
-      "China": 365,
-      "UAE": 58,
-      "Qatar": 10,
-      "Saudi Arabia": 0,
-      "Turkey": 73,
-      "Kuwait / Bahrain": 29
-    }
-  },
-  {
-    "ts": 1791847397,
-    "counts": {
-      "Brazil": 152,
-      "Mexico": 792,
-      "South Korea": 102,
-      "China": 436,
-      "UAE": 62,
-      "Qatar": 9,
-      "Saudi Arabia": 0,
-      "Turkey": 39,
-      "Kuwait / Bahrain": 23
-    }
-  },
-  {
-    "ts": 1791866312,
-    "counts": {
-      "Brazil": 39,
-      "Mexico": 318,
-      "South Korea": 100,
-      "China": 782,
-      "UAE": 76,
-      "Qatar": 11,
-      "Saudi Arabia": 0,
-      "Turkey": 67,
-      "Kuwait / Bahrain": 17
-    }
-  },
-  {
-    "ts": 1791894094,
-    "counts": {
-      "Brazil": 184,
-      "Mexico": 483,
-      "South Korea": 76,
-      "China": 625,
-      "UAE": 55,
-      "Qatar": 16,
-      "Saudi Arabia": 0,
-      "Turkey": 53,
-      "Kuwait / Bahrain": 24
-    }
-  },
-  {
-    "ts": 1791920435,
-    "counts": {
-      "Brazil": 171,
-      "Mexico": 1049,
-      "South Korea": 30,
-      "China": 376,
-      "UAE": 78,
-      "Qatar": 16,
-      "Saudi Arabia": 0,
-      "Turkey": 48,
-      "Kuwait / Bahrain": 21
-    }
-  },
-  {
-    "ts": 1791934325,
-    "counts": {
-      "Brazil": 138,
-      "Mexico": 740,
-      "South Korea": 83,
-      "China": 462,
-      "UAE": 65,
-      "Qatar": 11,
-      "Saudi Arabia": 0,
-      "Turkey": 24,
-      "Kuwait / Bahrain": 22
-    }
-  },
-  {
-    "ts": 1791946042,
-    "counts": {
-      "Brazil": 93,
-      "Mexico": 542,
-      "South Korea": 106,
-      "China": 724,
-      "UAE": 57,
-      "Qatar": 12,
-      "Saudi Arabia": 0,
-      "Turkey": 30,
-      "Kuwait / Bahrain": 20
-    }
-  },
-  {
-    "ts": 1791965605,
-    "counts": {
-      "Brazil": 94,
-      "Mexico": 88,
-      "South Korea": 105,
-      "China": 694,
-      "UAE": 78,
-      "Qatar": 9,
-      "Saudi Arabia": 0,
-      "Turkey": 46,
-      "Kuwait / Bahrain": 13
-    }
-  },
-  {
-    "ts": 1791987178,
-    "counts": {
-      "Brazil": 178,
-      "Mexico": 1007,
-      "South Korea": 35,
-      "China": 509,
-      "UAE": 58,
-      "Qatar": 12,
-      "Saudi Arabia": 0,
-      "Turkey": 72,
-      "Kuwait / Bahrain": 15
-    }
-  },
-  {
-    "ts": 1792004720,
-    "counts": {
-      "Brazil": 205,
-      "Mexico": 1129,
-      "South Korea": 23,
-      "China": 350,
-      "UAE": 74,
-      "Qatar": 9,
-      "Saudi Arabia": 0,
-      "Turkey": 47,
-      "Kuwait / Bahrain": 22
-    }
-  },
-  {
     "ts": 1792018325,
     "counts": {
       "Brazil": 192,
@@ -3357,6 +2895,468 @@
       "Saudi Arabia": 0,
       "Turkey": 30,
       "Kuwait / Bahrain": 26
+    }
+  },
+  {
+    "ts": 1796640390,
+    "counts": {
+      "Brazil": 166,
+      "Mexico": 104,
+      "South Korea": 96,
+      "China": 693,
+      "UAE": 62,
+      "Qatar": 10,
+      "Saudi Arabia": 0,
+      "Turkey": 81,
+      "Kuwait / Bahrain": 15
+    }
+  },
+  {
+    "ts": 1796688772,
+    "counts": {
+      "Brazil": 158,
+      "Mexico": 900,
+      "South Korea": 74,
+      "China": 552,
+      "UAE": 61,
+      "Qatar": 8,
+      "Saudi Arabia": 0,
+      "Turkey": 23,
+      "Kuwait / Bahrain": 30
+    }
+  },
+  {
+    "ts": 1796729432,
+    "counts": {
+      "Brazil": 191,
+      "Mexico": 154,
+      "South Korea": 89,
+      "China": 703,
+      "UAE": 68,
+      "Qatar": 8,
+      "Saudi Arabia": 0,
+      "Turkey": 73,
+      "Kuwait / Bahrain": 32
+    }
+  },
+  {
+    "ts": 1796770205,
+    "counts": {
+      "Brazil": 199,
+      "Mexico": 1131,
+      "South Korea": 70,
+      "China": 347,
+      "UAE": 35,
+      "Qatar": 10,
+      "Saudi Arabia": 0,
+      "Turkey": 17,
+      "Kuwait / Bahrain": 28
+    }
+  },
+  {
+    "ts": 1796800928,
+    "counts": {
+      "Brazil": 89,
+      "Mexico": 98,
+      "South Korea": 99,
+      "China": 752,
+      "UAE": 67,
+      "Qatar": 16,
+      "Saudi Arabia": 0,
+      "Turkey": 49,
+      "Kuwait / Bahrain": 28
+    }
+  },
+  {
+    "ts": 1796857178,
+    "counts": {
+      "Brazil": 185,
+      "Mexico": 1116,
+      "South Korea": 76,
+      "China": 354,
+      "UAE": 68,
+      "Qatar": 14,
+      "Saudi Arabia": 0,
+      "Turkey": 34,
+      "Kuwait / Bahrain": 19
+    }
+  },
+  {
+    "ts": 1796900415,
+    "counts": {
+      "Brazil": 184,
+      "Mexico": 115,
+      "South Korea": 83,
+      "China": 701,
+      "UAE": 75,
+      "Qatar": 7,
+      "Saudi Arabia": 0,
+      "Turkey": 73,
+      "Kuwait / Bahrain": 18
+    }
+  },
+  {
+    "ts": 1796962409,
+    "counts": {
+      "Brazil": 85,
+      "Mexico": 454,
+      "South Korea": 104,
+      "China": 805,
+      "UAE": 74,
+      "Qatar": 5,
+      "Saudi Arabia": 0,
+      "Turkey": 33,
+      "Kuwait / Bahrain": 19
+    }
+  },
+  {
+    "ts": 1797024968,
+    "counts": {
+      "Brazil": 241,
+      "Mexico": 1149,
+      "South Korea": 56,
+      "China": 325,
+      "UAE": 44,
+      "Qatar": 5,
+      "Saudi Arabia": 0,
+      "Turkey": 32,
+      "Kuwait / Bahrain": 16
+    }
+  },
+  {
+    "ts": 1797075491,
+    "counts": {
+      "Brazil": 183,
+      "Mexico": 136,
+      "South Korea": 92,
+      "China": 743,
+      "UAE": 87,
+      "Qatar": 13,
+      "Saudi Arabia": 0,
+      "Turkey": 82,
+      "Kuwait / Bahrain": 32
+    }
+  },
+  {
+    "ts": 1797132907,
+    "counts": {
+      "Brazil": 101,
+      "Mexico": 338,
+      "South Korea": 97,
+      "China": 773,
+      "UAE": 66,
+      "Qatar": 15,
+      "Saudi Arabia": 0,
+      "Turkey": 67,
+      "Kuwait / Bahrain": 20
+    }
+  },
+  {
+    "ts": 1797187269,
+    "counts": {
+      "Brazil": 222,
+      "Mexico": 906,
+      "South Korea": 19,
+      "China": 350,
+      "UAE": 82,
+      "Qatar": 14,
+      "Saudi Arabia": 0,
+      "Turkey": 57,
+      "Kuwait / Bahrain": 16
+    }
+  },
+  {
+    "ts": 1797236654,
+    "counts": {
+      "Brazil": 111,
+      "Mexico": 105,
+      "South Korea": 105,
+      "China": 767,
+      "UAE": 105,
+      "Qatar": 18,
+      "Saudi Arabia": 0,
+      "Turkey": 84,
+      "Kuwait / Bahrain": 13
+    }
+  },
+  {
+    "ts": 1797314133,
+    "counts": {
+      "Brazil": 70,
+      "Mexico": 225,
+      "South Korea": 108,
+      "China": 795,
+      "UAE": 89,
+      "Qatar": 27,
+      "Saudi Arabia": 0,
+      "Turkey": 59,
+      "Kuwait / Bahrain": 28
+    }
+  },
+  {
+    "ts": 1797385554,
+    "counts": {
+      "Brazil": 152,
+      "Mexico": 662,
+      "South Korea": 100,
+      "China": 726,
+      "UAE": 75,
+      "Qatar": 9,
+      "Saudi Arabia": 0,
+      "Turkey": 30,
+      "Kuwait / Bahrain": 30
+    }
+  },
+  {
+    "ts": 1797426030,
+    "counts": {
+      "Brazil": 240,
+      "Mexico": 421,
+      "South Korea": 93,
+      "China": 687,
+      "UAE": 47,
+      "Qatar": 17,
+      "Saudi Arabia": 0,
+      "Turkey": 72,
+      "Kuwait / Bahrain": 40
+    }
+  },
+  {
+    "ts": 1797456869,
+    "counts": {
+      "Brazil": 198,
+      "Mexico": 1130,
+      "South Korea": 59,
+      "China": 340,
+      "UAE": 31,
+      "Qatar": 10,
+      "Saudi Arabia": 0,
+      "Turkey": 28,
+      "Kuwait / Bahrain": 16
+    }
+  },
+  {
+    "ts": 1797472775,
+    "counts": {
+      "Brazil": 149,
+      "Mexico": 679,
+      "South Korea": 103,
+      "China": 700,
+      "UAE": 81,
+      "Qatar": 14,
+      "Saudi Arabia": 0,
+      "Turkey": 38,
+      "Kuwait / Bahrain": 22
+    }
+  },
+  {
+    "ts": 1797494859,
+    "counts": {
+      "Brazil": 97,
+      "Mexico": 117,
+      "South Korea": 105,
+      "China": 794,
+      "UAE": 93,
+      "Qatar": 7,
+      "Saudi Arabia": 0,
+      "Turkey": 74,
+      "Kuwait / Bahrain": 16
+    }
+  },
+  {
+    "ts": 1797521460,
+    "counts": {
+      "Brazil": 203,
+      "Mexico": 1122,
+      "South Korea": 32,
+      "China": 479,
+      "UAE": 62,
+      "Qatar": 10,
+      "Saudi Arabia": 0,
+      "Turkey": 94,
+      "Kuwait / Bahrain": 40
+    }
+  },
+  {
+    "ts": 1797538249,
+    "counts": {
+      "Brazil": 194,
+      "Mexico": 1251,
+      "South Korea": 40,
+      "China": 410,
+      "UAE": 72,
+      "Qatar": 24,
+      "Saudi Arabia": 0,
+      "Turkey": 61,
+      "Kuwait / Bahrain": 27
+    }
+  },
+  {
+    "ts": 1797552160,
+    "counts": {
+      "Brazil": 160,
+      "Mexico": 983,
+      "South Korea": 97,
+      "China": 573,
+      "UAE": 71,
+      "Qatar": 10,
+      "Saudi Arabia": 0,
+      "Turkey": 24,
+      "Kuwait / Bahrain": 28
+    }
+  },
+  {
+    "ts": 1797573797,
+    "counts": {
+      "Brazil": 76,
+      "Mexico": 263,
+      "South Korea": 111,
+      "China": 836,
+      "UAE": 92,
+      "Qatar": 19,
+      "Saudi Arabia": 0,
+      "Turkey": 71,
+      "Kuwait / Bahrain": 42
+    }
+  },
+  {
+    "ts": 1797600669,
+    "counts": {
+      "Brazil": 223,
+      "Mexico": 635,
+      "South Korea": 64,
+      "China": 662,
+      "UAE": 76,
+      "Qatar": 14,
+      "Saudi Arabia": 0,
+      "Turkey": 86,
+      "Kuwait / Bahrain": 36
+    }
+  },
+  {
+    "ts": 1797618728,
+    "counts": {
+      "Brazil": 256,
+      "Mexico": 1340,
+      "South Korea": 15,
+      "China": 339,
+      "UAE": 81,
+      "Qatar": 12,
+      "Saudi Arabia": 0,
+      "Turkey": 58,
+      "Kuwait / Bahrain": 21
+    }
+  },
+  {
+    "ts": 1797644902,
+    "counts": {
+      "Brazil": 149,
+      "Mexico": 697,
+      "South Korea": 104,
+      "China": 724,
+      "UAE": 83,
+      "Qatar": 11,
+      "Saudi Arabia": 0,
+      "Turkey": 38,
+      "Kuwait / Bahrain": 25
+    }
+  },
+  {
+    "ts": 1797664499,
+    "counts": {
+      "Brazil": 79,
+      "Mexico": 160,
+      "South Korea": 107,
+      "China": 816,
+      "UAE": 73,
+      "Qatar": 12,
+      "Saudi Arabia": 0,
+      "Turkey": 56,
+      "Kuwait / Bahrain": 31
+    }
+  },
+  {
+    "ts": 1797687846,
+    "counts": {
+      "Brazil": 242,
+      "Mexico": 587,
+      "South Korea": 63,
+      "China": 648,
+      "UAE": 51,
+      "Qatar": 15,
+      "Saudi Arabia": 0,
+      "Turkey": 75,
+      "Kuwait / Bahrain": 27
+    }
+  },
+  {
+    "ts": 1797703170,
+    "counts": {
+      "Brazil": 217,
+      "Mexico": 1182,
+      "South Korea": 15,
+      "China": 325,
+      "UAE": 41,
+      "Qatar": 7,
+      "Saudi Arabia": 0,
+      "Turkey": 50,
+      "Kuwait / Bahrain": 23
+    }
+  },
+  {
+    "ts": 1797713787,
+    "counts": {
+      "Brazil": 185,
+      "Mexico": 1085,
+      "South Korea": 51,
+      "China": 374,
+      "UAE": 39,
+      "Qatar": 22,
+      "Saudi Arabia": 0,
+      "Turkey": 63,
+      "Kuwait / Bahrain": 17
+    }
+  },
+  {
+    "ts": 1797723630,
+    "counts": {
+      "Brazil": 150,
+      "Mexico": 875,
+      "South Korea": 94,
+      "China": 486,
+      "UAE": 90,
+      "Qatar": 18,
+      "Saudi Arabia": 0,
+      "Turkey": 31,
+      "Kuwait / Bahrain": 35
+    }
+  },
+  {
+    "ts": 1797735275,
+    "counts": {
+      "Brazil": 117,
+      "Mexico": 654,
+      "South Korea": 96,
+      "China": 777,
+      "UAE": 68,
+      "Qatar": 14,
+      "Saudi Arabia": 0,
+      "Turkey": 51,
+      "Kuwait / Bahrain": 12
+    }
+  },
+  {
+    "ts": 1797756848,
+    "counts": {
+      "Brazil": 129,
+      "Mexico": 131,
+      "South Korea": 92,
+      "China": 773,
+      "UAE": 74,
+      "Qatar": 3,
+      "Saudi Arabia": 0,
+      "Turkey": 76,
+      "Kuwait / Bahrain": 17
     }
   }
 ]
