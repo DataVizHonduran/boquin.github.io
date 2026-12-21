@@ -1,19 +1,5 @@
 [
   {
-    "ts": 1792066734,
-    "counts": {
-      "Brazil": 212,
-      "Mexico": 517,
-      "South Korea": 89,
-      "China": 660,
-      "UAE": 58,
-      "Qatar": 18,
-      "Saudi Arabia": 0,
-      "Turkey": 56,
-      "Kuwait / Bahrain": 25
-    }
-  },
-  {
     "ts": 1792085446,
     "counts": {
       "Brazil": 204,
@@ -3357,6 +3343,20 @@
       "Saudi Arabia": 0,
       "Turkey": 28,
       "Kuwait / Bahrain": 27
+    }
+  },
+  {
+    "ts": 1797817727,
+    "counts": {
+      "Brazil": 125,
+      "Mexico": 609,
+      "South Korea": 95,
+      "China": 725,
+      "UAE": 90,
+      "Qatar": 10,
+      "Saudi Arabia": 0,
+      "Turkey": 34,
+      "Kuwait / Bahrain": 25
     }
   }
 ]
