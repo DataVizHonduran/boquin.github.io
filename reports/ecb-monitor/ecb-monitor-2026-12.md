@@ -1,39 +1,62 @@
 # 🇪🇺 ECB & Eurozone Central Bank Monitor — December 2026 (Month to Date)
 
-**Coverage Period:** Month to date: December 2026 (13 articles) | **Institutions:** ECB, DBB, BDF, BDI, BDE, DNB, CBI
+**Coverage Period:** Month to date: December 2026 (16 articles) | **Institutions:** ECB, DBB, BDF, BDI, BDE, DNB, CBI
 
 ---
 
 ## 🔦 Today's Most Interesting Insights
 
-**MEMO: Eurozone Research Briefing**
-**To:** Investment Committee
-**From:** Senior Economist (Eurozone)
-**Date:** December 20, 2026
+**MEMORANDUM**
+**TO:** Investment Committee / Trading Desk
+**FROM:** Senior Eurozone Economist
+**DATE:** December 21, 2026
+**SUBJECT:** Strategic Briefing: Recent ECB and NCB Research
 
-After reviewing the latest research cycle from the ECB and national central banks, I have isolated the following publications as the most critical for our current macro and policy positioning.
+After reviewing the latest research cycle from the ECB and national central banks (NCBs), I have filtered out the purely econometric/methodological papers to focus on the structural drivers of the Eurozone economy. Here are the most analytically significant publications for our current investment thesis.
 
-1. **[ECB] Can growth stabilize debt? A fiscal theory perspective**
-   This paper explores the precarious dynamics of $r > g$ (real rates exceeding growth) and the role of R&D-driven endogenous growth in debt sustainability. It suggests that unless structural growth is boosted, unfunded fiscal expansions may trigger tighter monetary responses or sustainability crises, highlighting a critical tension for sovereign bond pricing.
+1. **Can growth stabilize debt? A fiscal theory perspective [ECB]**
+This paper addresses the critical $r > g$ (real rate exceeding growth) regime, arguing that unfunded fiscal expansions can actually stimulate debt-driven growth in specific New Keynesian frameworks. For us, this suggests a higher tolerance for sovereign debt in the medium term if R&D-led growth offsets borrowing costs, potentially delaying the "fiscal cliff" narrative for periphery sovereigns.
 
-2. **[ECB] AI at work: perceived productivity gains and expectations**
-   By quantifying perceived productivity gains via the Consumer Expectations Survey, the ECB is tracking the "transmission" of AI into the real economy. If these perceptions materialize as actual productivity growth, it could shift the non-accelerating inflation rate of unemployment (NAIRU) and allow for a more dovish policy stance without risking an inflationary spiral.
+2. **Financing gaps, investment, and monetary policy transmission [ECB]**
+By introducing a new financing-gap index combining SAFE survey data with market info, the ECB is refining its understanding of where credit transmission is breaking down. This is a lead indicator for the "transmission lag"; if financing gaps widen despite rate cuts, we should expect a more sluggish recovery in CAPEX across the bloc.
 
-3. **[ECB] Financing gaps, investment, and monetary policy transmission**
-   The introduction of a new financing-gap index combining SAFE survey data with market metrics provides a more granular view of credit frictions. For us, this is a lead indicator for CAPEX trends; a widening gap suggests that monetary policy is tightening too aggressively for the real economy, potentially signaling an upcoming pivot.
+3. **AI at work: perceived productivity gains and expectations [ECB]**
+Using the Consumer Expectations Survey, the ECB is quantifying the "AI productivity bump" at the worker level. If these perceived gains translate into actual output growth, it provides the ECB with a structural justification for keeping rates higher for longer (higher potential GDP), as productivity gains mitigate the inflationary pressure of wage growth.
 
-4. **[DBB] Central bank losses and inflation: 350 years of evidence**
-   The Bundesbank is analyzing the long-term inflationary implications of central bank balance sheet losses. This is highly relevant as the ECB navigates the fallout of its APP/PEPP portfolios; it suggests that the "independence" of the central bank is under pressure if fiscal authorities are forced to step in to recapitalize the bank.
+4. **Macro-prudential policy under asymmetric risks [ECB]**
+The shift toward a Bayesian structural quantile VAR approach indicates the ECB is moving away from "average" risk assessments toward "tail-risk" management. This suggests that future macro-prudential tightening (e.g., higher capital buffers) may be triggered by asymmetric downside risks even if the headline macro data looks stable.
 
-5. **[ECB] When the unthinkable happens: perceptions of monetary policy in tail events**
-   This research examines how the public perceives policy during severe supply shocks. It indicates that "tail events" can permanently shift inflation expectations and public trust, meaning the ECB may be forced to over-react to future shocks to maintain credibility, increasing the risk of policy overshoot.
+5. **Different banks, different climate risk adjustments [DBB]**
+The Bundesbank highlights significant heterogeneity in how German banks price transition risk into lending. This divergence suggests that "green" premiums are not yet standardized, creating potential volatility in bank valuations and a fragmented credit landscape for industrial firms transitioning to net-zero.
 
-**Synthesis:** The research indicates a shift toward analyzing structural "shocks"—specifically AI productivity, fiscal sustainability under high rates, and the psychological impact of tail events. We should expect the ECB to prioritize growth-enhancing structural reforms (R&D/AI) as the primary mechanism to avoid a prolonged period of restrictive policy.
+**Synthesis:**
+The research indicates a strategic shift toward quantifying "non-linear" risks—specifically regarding AI productivity, tail-risk financial stability, and the $r > g$ debt dynamic. For the portfolio, this implies that traditional linear forecasts are insufficient; we must price in a higher potential growth rate (AI-driven) but maintain a hedge against asymmetric financial shocks.
 
 ---
 
 ## European Central Bank
-**Content Type:** Working Papers, Research Bulletin & Blog | **New:** 0 of 8
+**Content Type:** Working Papers, Research Bulletin & Blog | **New:** 0 of 11
+
+### (cached) [Estimating nonlinear heterogeneous agent models with neural networks](https://www.ecb.europa.eu//pub/pdf/scpwps/ecb.wp3321~7942429a8d.en.pdf)
+**Published:** 2026-12-21 | **Authors:** 
+
+The paper proposes a machine learning framework using neural networks to solve and estimate nonlinear Heterogeneous Agent New Keynesian (HANK) models. It focuses on integrating agent heterogeneity and aggregate risk to improve quantitative macroeconomic estimation.
+
+**Tags:** monetary policy · inflation · productivity · eurozone · GDP growth
+
+### (cached) [Macro-prudential policy under asymmetric risks: a Bayesian structural quantile VAR approach](https://www.ecb.europa.eu//pub/pdf/scpwps/ecb.wp3320~bcc7dae690.en.pdf)
+**Published:** 2026-12-21 | **Authors:** 
+
+This study utilizes a Bayesian structural quantile VAR approach to analyze the trade-off between mitigating downside financial risks and preserving economic growth. It provides a framework for macro-prudential policy to address asymmetric risks stemming from financial imbalances.
+
+**Tags:** financial stability · banking · credit · GDP growth · recession
+
+### (cached) [The three pillars of a good life in old age: making the numbers add up](https://www.ecb.europa.eu//press/blog/date/2026/html/ecb.blog20261221~46e6fdb79b.en.html)
+**Published:** 2026-12-21 | **Authors:** 
+
+The article examines the financial and structural requirements for maintaining quality of life during aging. It analyzes the intersection of individual savings, pension systems, and long-term economic sustainability.
+
+**Tags:** demographics · fiscal policy · consumer spending · labor markets · employment
 
 ### (cached) [Can growth stabilize debt? A fiscal theory perspective](https://www.ecb.europa.eu//pub/pdf/scpwps/ecb.wp3319~e4e06be8d3.en.pdf)
 **Published:** 2026-12-18 | **Authors:** 
@@ -133,5 +156,5 @@ The paper develops a statistical framework for simultaneous inference bands appl
 
 ## Cache Update Summary
 - Items added: 0
-- Already cached: 13
-- Total cache size: 13 items
+- Already cached: 16
+- Total cache size: 16 items
