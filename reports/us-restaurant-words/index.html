@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Most overrepresented bar and restaurant words by state: FAQ</title>
+<style>
+body{margin:0;background:#f7f4ee;color:#2b2b2b;font:16px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif}
+main{max-width:900px;margin:0 auto;padding:32px 20px 60px}
+h1{font-size:28px;line-height:1.2;margin:0 0 6px} h2{font-size:21px;margin:36px 0 12px}
+.sub{color:#666;margin:0 0 20px} img{width:100%;height:auto;border-radius:6px;box-shadow:0 1px 4px rgba(0,0,0,.12)}
+details{background:#fff;border-radius:6px;margin:8px 0;padding:12px 16px;box-shadow:0 1px 2px rgba(0,0,0,.06)}
+summary{font-weight:600;cursor:pointer} details p{margin:10px 0 2px}
+table{border-collapse:collapse;width:100%;background:#fff;font-size:14px}
+th,td{padding:6px 10px;border-bottom:1px solid #eee;text-align:left} thead th{background:#2b2b2b;color:#fff}
+.m{color:#888} a{color:#1971c2} .back{font-size:14px}
+</style></head><body><main>
+<p class=back><a href="../../index.html">← boquin.xyz</a></p>
+<h1>Most overrepresented bar and restaurant words in each state</h1>
+<p class=sub>1.33 million US bars and restaurants from Overture Maps · FAQ and full results</p>
+<img src="map.png" alt="Tile map of the US showing the most overrepresented word in bar and restaurant names in each state">
+<h2>FAQ</h2>
+<details><summary>1. What does the number on each tile mean?</summary><p>How many times more common that word is in the state's bar and restaurant names than in the US overall. MAINE's LOBSTER at 32x means a Maine restaurant name is 32 times as likely to contain LOBSTER as the average American one.</p></details>
+<details><summary>2. Why isn't it just the most common word in each state?</summary><p>Because the most common words are the same everywhere. Nationally the top words are RESTAURANT, THE, BAR, PIZZA, GRILL, CAFE and KITCHEN, so every state's map would say roughly the same thing. This map shows what's <i>distinctive</i> about each state, not what's popular.</p></details>
+<details><summary>3. How was the winner picked?</summary><p>For every word in every state I compared its share of the state's names with its share in the rest of the US, then measured how many standard deviations that gap sits from what random chance would produce (weighted log-odds with a light smoothing prior, Monroe et al. 2008). The word with the most certain over-use wins. Every winner is at least 5 standard deviations out; 42 of 51 are past 10.</p></details>
+<details><summary>4. Pennsylvania is just PIZZA at 2x? That's boring.</summary><p>It's boring but rock solid: about 4,900 Pennsylvania places have PIZZA in the name. Doubling the national rate across that many places can't be luck, so it out-scores rarer, flashier words. Runners-up are PHILLY (5x) and HOAGIES (10x), in the table below.</p></details>
+<details><summary>5. Why is New York DELI and not pizza?</summary><p>New York's pizza share is exactly the national average (0.99x): pizza is everywhere. What's distinctive is DELI, and a lot of those are bodega-delis, which is why GROCERY is New York's #2 word. Its pizza places lean toward the word PIZZERIA (2x, #3).</p></details>
+<details><summary>6. Where's Texas barbecue?</summary><p>Texas BBQ names run only 1.4x the national rate (BARBECUE 1.9x), because barbecue is big across the whole South; Mississippi, Alabama and Arkansas actually use BBQ more per restaurant. What really sets Texas apart is TAQUERIA, followed by DONUTS and TACO.</p></details>
+<details><summary>7. Why do ALASKAN, ALOHA, PALMETTO, SMOKY and COWBOY count when place names were removed?</summary><p>The filter removed words that are Census place names <i>in that state</i> (so no BEACH in Florida or VEGAS in Nevada). These words are state nicknames and adjectives rather than town names, so they stay. They're coloured gold as "place reference" so you can mentally discount them.</p></details>
+<details><summary>8. Why is ALASKAN 412x?</summary><p>Almost no one outside Alaska uses it: 37 of the 49 places in the US with ALASKAN in the name are in Alaska. A tiny national base makes the ratio explode, but 37 places is still plenty to be certain.</p></details>
+<details><summary>9. Why CASINO in Montana, South Dakota and Nevada?</summary><p>Montana and South Dakota allow video gambling machines in bars, and many bars put it in the name ("Oasis Bar and Casino"). Illinois is a similar story: its #2 word is GAMING, after video gaming in bars was legalised there.</p></details>
+<details><summary>10. What is CONEY in Michigan?</summary><p>Coney Island restaurants: Detroit-style diners built around the Coney dog (chili hot dog). There are hundreds of independents, and the word is 26x the national rate.</p></details>
+<details><summary>11. What is APIZZA?</summary><p>New Haven-style pizza (pronounced "ah-BEETS"). Connecticut uses the word 57x the national rate.</p></details>
+<details><summary>12. CHOP SUEY, ROAST BEEF, CARRYOUT, SHAVE ICE: you split them on spaces, so how do you know?</summary><p>I checked every one: 45 of 45 Missouri SUEY names are "Chop Suey" (St. Louis's chop suey houses), 152 of 155 Massachusetts ROAST names are "Roast Beef" (North Shore roast beef shops), 190 of 194 Maryland CARRY names are "Carry Out" (Baltimore's word for takeout), and 41 of 42 Utah SHAVE names are "Shave Ice".</p></details>
+<details><summary>13. Shave ice in Utah?</summary><p>Utah has one of the largest Pacific Islander communities in the mainland US, and Hawaiian-style shave ice stands are a staple there. One brand, Hokulia, is about a quarter of those places, under the chain cutoff.</p></details>
+<details><summary>14. Why LEGION in Minnesota?</summary><p>American Legion posts operate as bars and restaurants in a lot of small Minnesota towns. MUNICIPAL (city-owned bars and liquor stores) is Minnesota's #3 word, a related small-town Midwest quirk.</p></details>
+<details><summary>15. Are chains excluded?</summary><p>Yes, two ways: anything Overture tags with a brand is dropped, and any word where a single business name makes up over 30% of its uses in a state is dropped. Some regional chains with varied names still get through; Oklahoma's DONUTS is about 29% Daylight Donuts, which started in Tulsa.</p></details>
+<details><summary>16. Where does the data come from?</summary><p>Overture Maps Foundation Places (release 2026-12-16), an open dataset of business listings built from several providers. I kept places categorised as restaurant, casual eatery, bar, lounge, brewery, winery or distillery, dropped permanently closed and low-confidence (&lt;0.7) listings, and ended up with 1,328,079 locations.</p></details>
+<details><summary>17. How accurate is Overture?</summary><p>Good, not perfect. Coverage is better in cities than rural areas, some listings are duplicated or stale, and categories are sometimes off. Those errors are mostly spread evenly across states, so they blur the ratios a little but rarely change a winner.</p></details>
+<details><summary>18. Why are DC, Delaware and Rhode Island weaker?</summary><p>Fewer places means fewer words clear the 20-place minimum and the certainty scores are lower (DC 6, Delaware 5 standard deviations versus 94 for New York's DELI). Their winners are real but less emphatic.</p></details>
+<details><summary>19. Why a tile map and not a real map?</summary><p>On a real map Rhode Island, Delaware and DC would be too small to label, and big empty western states would dominate. Equal tiles give every state the same space; this is the standard NPR tile layout.</p></details>
+<details><summary>20. What about the colours?</summary><p>My own grouping of what each word refers to: Latin food, seafood, bar-related, signature dish, or place reference. They're a reading aid, not part of the analysis.</p></details>
+<h2>Top 3 words in every state</h2>
+<p class=sub>Ranked by certainty (standard deviations above chance); number = times the national rate. Some states have fewer than three qualifying words.</p>
+<table><thead><tr><th>State</th><th>#1</th><th>#2</th><th>#3</th></tr></thead><tbody>
+<tr><th>AK</th><td><b>ALASKAN</b> <span class=m>412x</span></td><td><b>BREWING</b> <span class=m>4x</span></td><td><b>THAI</b> <span class=m>3x</span></td></tr>
+<tr><th>AL</th><td><b>SOUTHERN</b> <span class=m>5x</span></td><td><b>BAMA</b> <span class=m>72x</span></td><td><b>BBQ</b> <span class=m>2x</span></td></tr>
+<tr><th>AR</th><td><b>CATFISH</b> <span class=m>15x</span></td><td><b>HIBACHI</b> <span class=m>5x</span></td><td><b>SHARKS</b> <span class=m>20x</span></td></tr>
+<tr><th>AZ</th><td><b>RASPADOS</b> <span class=m>17x</span></td><td><b>MEXICAN</b> <span class=m>2x</span></td><td><b>MARISCOS</b> <span class=m>5x</span></td></tr>
+<tr><th>CA</th><td><b>TACOS</b> <span class=m>2x</span></td><td><b>MARISCOS</b> <span class=m>4x</span></td><td><b>VINEYARDS</b> <span class=m>3x</span></td></tr>
+<tr><th>CO</th><td><b>BREWING</b> <span class=m>2x</span></td><td><b>PEAK</b> <span class=m>12x</span></td><td><b>BREWERY</b> <span class=m>3x</span></td></tr>
+<tr><th>CT</th><td><b>APIZZA</b> <span class=m>57x</span></td><td><b>DELI</b> <span class=m>2x</span></td><td><b>PIZZA</b> <span class=m>2x</span></td></tr>
+<tr><th>DC</th><td><b>ROOFTOP</b> <span class=m>16x</span></td><td><b>LOUNGE</b> <span class=m>3x</span></td><td></td></tr>
+<tr><th>DE</th><td><b>CRAB</b> <span class=m>6x</span></td><td></td><td></td></tr>
+<tr><th>FL</th><td><b>CUBAN</b> <span class=m>7x</span></td><td><b>LATIN</b> <span class=m>4x</span></td><td><b>TIKI</b> <span class=m>4x</span></td></tr>
+<tr><th>GA</th><td><b>WINGS</b> <span class=m>4x</span></td><td><b>SOUTHERN</b> <span class=m>3x</span></td><td><b>WING</b> <span class=m>3x</span></td></tr>
+<tr><th>HI</th><td><b>ALOHA</b> <span class=m>51x</span></td><td><b>SHAVE (ICE)</b> <span class=m>50x</span></td><td><b>KONA</b> <span class=m>60x</span></td></tr>
+<tr><th>IA</th><td><b>TAP</b> <span class=m>7x</span></td><td><b>PUB</b> <span class=m>3x</span></td><td><b>GRUB</b> <span class=m>6x</span></td></tr>
+<tr><th>ID</th><td><b>SALOON</b> <span class=m>3x</span></td><td><b>TAPHOUSE</b> <span class=m>8x</span></td><td><b>TACOS</b> <span class=m>2x</span></td></tr>
+<tr><th>IL</th><td><b>TAP</b> <span class=m>4x</span></td><td><b>GAMING</b> <span class=m>18x</span></td><td><b>PANCAKE</b> <span class=m>6x</span></td></tr>
+<tr><th>IN</th><td><b>PIZZA</b> <span class=m>2x</span></td><td><b>PANCAKE</b> <span class=m>6x</span></td><td><b>HOOSIER</b> <span class=m>57x</span></td></tr>
+<tr><th>KS</th><td><b>MEXICAN</b> <span class=m>2x</span></td><td><b>SNO</b> <span class=m>5x</span></td><td><b>PALETERIA</b> <span class=m>5x</span></td></tr>
+<tr><th>KY</th><td><b>BOURBON</b> <span class=m>14x</span></td><td><b>BLUEGRASS</b> <span class=m>79x</span></td><td><b>DISTILLERY</b> <span class=m>5x</span></td></tr>
+<tr><th>LA</th><td><b>SEAFOOD</b> <span class=m>6x</span></td><td><b>CAJUN</b> <span class=m>13x</span></td><td><b>CRAWFISH</b> <span class=m>22x</span></td></tr>
+<tr><th>MA</th><td><b>ROAST (BEEF)</b> <span class=m>21x</span></td><td><b>BEEF</b> <span class=m>6x</span></td><td><b>CAPE</b> <span class=m>13x</span></td></tr>
+<tr><th>MD</th><td><b>CARRY(OUT)</b> <span class=m>25x</span></td><td><b>CARRYOUT</b> <span class=m>30x</span></td><td><b>OUT</b> <span class=m>7x</span></td></tr>
+<tr><th>ME</th><td><b>LOBSTER</b> <span class=m>32x</span></td><td><b>VARIETY</b> <span class=m>57x</span></td><td><b>POUND</b> <span class=m>42x</span></td></tr>
+<tr><th>MI</th><td><b>CONEY</b> <span class=m>26x</span></td><td><b>GRINDERS</b> <span class=m>11x</span></td><td><b>INN</b> <span class=m>2x</span></td></tr>
+<tr><th>MN</th><td><b>LEGION</b> <span class=m>14x</span></td><td><b>LIQUOR</b> <span class=m>6x</span></td><td><b>MUNICIPAL</b> <span class=m>44x</span></td></tr>
+<tr><th>MO</th><td><b>(CHOP) SUEY</b> <span class=m>15x</span></td><td><b>WESTPORT</b> <span class=m>22x</span></td><td><b>CHOP</b> <span class=m>4x</span></td></tr>
+<tr><th>MS</th><td><b>CATFISH</b> <span class=m>19x</span></td><td><b>SEAFOOD</b> <span class=m>3x</span></td><td><b>SOUTHERN</b> <span class=m>5x</span></td></tr>
+<tr><th>MT</th><td><b>CASINO</b> <span class=m>94x</span></td><td><b>SALOON</b> <span class=m>8x</span></td><td><b>CLUB</b> <span class=m>4x</span></td></tr>
+<tr><th>NC</th><td><b>SLUSH</b> <span class=m>14x</span></td><td><b>SEAFOOD</b> <span class=m>2x</span></td><td><b>TIENDA</b> <span class=m>5x</span></td></tr>
+<tr><th>ND</th><td><b>SALOON</b> <span class=m>7x</span></td><td><b>LOUNGE</b> <span class=m>3x</span></td><td><b>STEAKHOUSE</b> <span class=m>4x</span></td></tr>
+<tr><th>NE</th><td><b>LOUNGE</b> <span class=m>2x</span></td><td><b>SPORTS</b> <span class=m>3x</span></td><td><b>STEAKHOUSE</b> <span class=m>3x</span></td></tr>
+<tr><th>NH</th><td><b>ROAST (BEEF)</b> <span class=m>19x</span></td><td><b>SMALL</b> <span class=m>9x</span></td><td><b>TAVERN</b> <span class=m>3x</span></td></tr>
+<tr><th>NJ</th><td><b>DELI</b> <span class=m>2x</span></td><td><b>BAGEL</b> <span class=m>5x</span></td><td><b>PIZZERIA</b> <span class=m>2x</span></td></tr>
+<tr><th>NM</th><td><b>BURRITOS</b> <span class=m>9x</span></td><td><b>PALETERIA</b> <span class=m>10x</span></td><td><b>MEXICAN</b> <span class=m>2x</span></td></tr>
+<tr><th>NV</th><td><b>CASINO</b> <span class=m>14x</span></td><td><b>TAHOE</b> <span class=m>26x</span></td><td><b>SIN</b> <span class=m>19x</span></td></tr>
+<tr><th>NY</th><td><b>DELI</b> <span class=m>3x</span></td><td><b>GROCERY</b> <span class=m>7x</span></td><td><b>PIZZERIA</b> <span class=m>2x</span></td></tr>
+<tr><th>OH</th><td><b>TAVERN</b> <span class=m>2x</span></td><td><b>PIZZA</b> <span class=m>2x</span></td><td><b>THRU</b> <span class=m>8x</span></td></tr>
+<tr><th>OK</th><td><b>DONUTS</b> <span class=m>4x</span></td><td><b>MEXICAN</b> <span class=m>2x</span></td><td><b>SHAVED</b> <span class=m>8x</span></td></tr>
+<tr><th>OR</th><td><b>VINEYARD</b> <span class=m>7x</span></td><td><b>CART</b> <span class=m>16x</span></td><td><b>VINEYARDS</b> <span class=m>5x</span></td></tr>
+<tr><th>PA</th><td><b>PIZZA</b> <span class=m>2x</span></td><td><b>PHILLY</b> <span class=m>5x</span></td><td><b>HOAGIES</b> <span class=m>10x</span></td></tr>
+<tr><th>RI</th><td><b>GRILLE</b> <span class=m>4x</span></td><td><b>PIZZA</b> <span class=m>2x</span></td><td><b>PUB</b> <span class=m>2x</span></td></tr>
+<tr><th>SC</th><td><b>PALMETTO</b> <span class=m>49x</span></td><td><b>SEAFOOD</b> <span class=m>2x</span></td><td><b>LOWCOUNTRY</b> <span class=m>49x</span></td></tr>
+<tr><th>SD</th><td><b>CASINO</b> <span class=m>37x</span></td><td><b>SALOON</b> <span class=m>7x</span></td><td><b>STEAKHOUSE</b> <span class=m>5x</span></td></tr>
+<tr><th>TN</th><td><b>SMOKY</b> <span class=m>20x</span></td><td><b>SOUTHERN</b> <span class=m>3x</span></td><td><b>BBQ</b> <span class=m>2x</span></td></tr>
+<tr><th>TX</th><td><b>TAQUERIA</b> <span class=m>3x</span></td><td><b>DONUTS</b> <span class=m>3x</span></td><td><b>TACO</b> <span class=m>2x</span></td></tr>
+<tr><th>UT</th><td><b>SHAVE (ICE)</b> <span class=m>14x</span></td><td><b>THAI</b> <span class=m>2x</span></td><td><b>CRUMBL</b> <span class=m>5x</span></td></tr>
+<tr><th>VA</th><td><b>KABOB</b> <span class=m>7x</span></td><td><b>VINEYARDS</b> <span class=m>3x</span></td><td><b>DOMINION</b> <span class=m>29x</span></td></tr>
+<tr><th>VT</th><td><b>MAPLE</b> <span class=m>27x</span></td><td><b>SNACK</b> <span class=m>10x</span></td><td><b>PUB</b> <span class=m>3x</span></td></tr>
+<tr><th>WA</th><td><b>TERIYAKI</b> <span class=m>16x</span></td><td><b>CELLARS</b> <span class=m>11x</span></td><td><b>PHO</b> <span class=m>3x</span></td></tr>
+<tr><th>WI</th><td><b>PUB</b> <span class=m>4x</span></td><td><b>SUPPER</b> <span class=m>19x</span></td><td><b>SALOON</b> <span class=m>5x</span></td></tr>
+<tr><th>WV</th><td><b>PIZZA</b> <span class=m>2x</span></td><td><b>DINER</b> <span class=m>3x</span></td><td><b>DAIRY</b> <span class=m>4x</span></td></tr>
+<tr><th>WY</th><td><b>COWBOY</b> <span class=m>38x</span></td><td><b>SALOON</b> <span class=m>9x</span></td><td><b>LIQUOR</b> <span class=m>13x</span></td></tr>
+</tbody></table>
+<h2>Method in brief</h2>
+<p>Data: Overture Maps Foundation Places, release 2026-12-16 (licensed CDLA-Permissive-2.0). Names split into words of 3+ letters, counted once per place. Removed: brand-tagged chains, words dominated (&gt;30%) by one business name, Census place names in the same state, state names and city abbreviations, generic words (RESTAURANT, BAR, THE, LLC…). Minimum 20 places per word per state. Scoring: weighted log-odds with an informative Dirichlet prior (Monroe, Colaresi &amp; Quinn 2008), prior = 1% of national counts. Built with Python, DuckDB, pandas and matplotlib.</p>
+</main></body></html>
