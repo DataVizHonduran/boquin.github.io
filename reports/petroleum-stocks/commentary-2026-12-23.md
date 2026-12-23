@@ -1,30 +1,34 @@
 # EIA Weekly Petroleum Stocks Analysis: Dec 23, 2026
 
 ## Executive Summary
+The latest EIA data reveals a broad build across all major product categories. While crude remains historically lean, the distillate complex is flashing a critical warning sign as stocks hit the bottom of the 5-year seasonal range.
+
 | Product | MMBbl | WoW | Seasonal % | Signal |
 | :--- | :--- | :--- | :--- | :--- |
-| Crude Oil | 422.5 | -2.1 | 5.2% | Bullish |
-| Distillates | 113.3 | +0.6 | -0.5% | Bullish |
+| **Crude Oil** | 423.3 | +0.8 | 7.9% | Bullish/Neutral |
+| **Gasoline** | 227.2 | +0.9 | 33.0% | Neutral |
+| **Distillates** | 115.0 | +1.7 | -0.1% | Strongly Bullish |
 
 ---
 
 ## 1. Crude Oil Positioning
-* **NUS Total:** Total stocks are critically low, sitting at the 5.2% mark of the 5-year seasonal range. The 2.1 MMBbl draw indicates tightening physicals heading into year-end.
-* **PADD 3 (Gulf Coast):** While the national average is low, PADD 3 remains relatively elevated at 33.2% of its range. This suggests a regional imbalance where crude is concentrated at the coast rather than in inland hubs.
+*   **NUS Total:** A modest build of 0.8 MMBbl keeps total stocks at 423.3 MMBbl. Despite the build, the 7.9% seasonal position indicates crude is trading in a deep deficit relative to 5-year norms.
+*   **PADD 3 Highlight:** Gulf Coast stocks (243.2 MMBbl) are significantly higher than the national average (36.6% of range), suggesting a regional glut or a bottleneck in export flows/refinery throughput.
 
 ## 2. Gasoline Positioning
-* *Data not provided in snapshot; however, based on seasonal trends for late December, markets typically expect a surplus as demand troughs during the winter transition.*
+*   **Seasonal Status:** Stocks are comfortably positioned at 33% of the 5-year range.
+*   **Demand Signal:** The 0.9 MMBbl build is expected for the December winter lull. PADD 3 is heavily oversupplied (116.8% of range), while PADD 5 remains tight, suggesting regional imbalances rather than a national demand collapse.
 
 ## 3. Distillate Positioning
-* **Seasonal Tightness:** Distillate stocks are effectively at the bottom of the 5-year range (-0.5%). 
-* **Demand Signal:** Despite a marginal WoW build of 0.6 MMBbl, the extreme seasonal deficit suggests high heating oil consumption or diesel demand outstripping production. PADD 1 (East Coast) is particularly tight at -2.6%, signaling acute regional pressure.
+*   **Seasonal Status:** Critical tightness. At -0.1% of the 5-year range, distillates are effectively at the floor of historical norms.
+*   **Demand Signal:** Despite a 1.7 MMBbl build, the extreme seasonal deficit suggests that heating oil and diesel demand is aggressively eating into reserves. PADD 1 (East Coast) is particularly lean (-3.6%), highlighting vulnerability to cold snaps.
 
 ## 4. Cross-Product Divergences
-* **Crude vs. Distillates:** Both crude and distillates are trading at the extreme low end of their seasonal ranges. This creates a "double-tight" scenario where low feedstock availability coincides with low product inventories, limiting the ability of refiners to respond to demand spikes.
+*   **The "Middle Distillate Gap":** There is a stark divergence between Gasoline (surplus/neutral) and Distillates (critically tight). Refiners may face pressure to shift yields toward diesel/heating oil to capture higher margins as distillate inventories hit historical lows.
 
 ## 5. Price Implications
-* **WTI:** **Net Bullish.** The combination of a WoW draw and a 5.2% seasonal position provides a strong floor for crude prices.
-* **Refined Products:** **Bullish (Distillates).** The sub-zero seasonal percentile for distillates suggests a high probability of a price premium for heating oil and diesel.
+*   **WTI:** **Neutral to Bullish.** The low seasonal crude positioning provides a strong floor, though the PADD 3 build limits immediate upside.
+*   **Refined Products:** **Bullish for Diesel/Heating Oil; Neutral for Gasoline.** The distillate deficit is the primary price driver here; any significant weather event will likely trigger a price spike in ULSD.
 
 ## 6. Watchlist for Next Wednesday
-* **PADD 3 Crude Drawdown:** Watch for a shift in Gulf Coast stocks. If PADD 3 begins to align with the national low (dropping from 33.2%), it will signal a massive surge in refinery throughput or an increase in exports, further tightening the WTI market.
+**PADD 1 Distillate Drawdowns:** Monitor the East Coast distillate levels. If PADD 1 dips further into negative seasonal territory, expect a sharp rally in heating oil futures.
