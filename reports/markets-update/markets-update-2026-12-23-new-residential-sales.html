@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="reference-month" content="2026-11">
+    <meta name="release-date" content="2026-12-23">
+    <title>New Residential Sales — 2026-12-23</title>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js@4/dist/chart.umd.min.js"></script>
+    <style>
+        :root {
+            --fed-blue: #003366;
+            --fed-gold: #b8860b;
+            --light-bg: #f8f9fa;
+            --border-color: #dee2e6;
+        }
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto,
+                         'Helvetica Neue', Arial, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+            background: #fff;
+        }
+        header {
+            background: linear-gradient(135deg, var(--fed-blue) 0%, #004080 100%);
+            color: white;
+            padding: 30px;
+            border-radius: 8px;
+            margin-bottom: 30px;
+        }
+        header h1 { font-size: 2rem; margin-bottom: 8px; }
+        header .subtitle { opacity: 0.9; font-size: 1.1rem; }
+        header .meta { opacity: 0.75; font-size: 0.9rem; margin-top: 6px; }
+        .summary-cards {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 20px;
+            margin-bottom: 30px;
+        }
+        .card {
+            background: var(--light-bg);
+            padding: 20px;
+            border-radius: 8px;
+            border-left: 4px solid var(--fed-blue);
+        }
+        .card h3 { color: var(--fed-blue); font-size: 1.8rem; margin-bottom: 4px; }
+        .card p { color: #666; font-size: 0.85rem; }
+        .card .card-period { color: #999; font-size: 0.8rem; }
+        .note-body { max-width: 860px; }
+        .note-body h2 {
+            color: var(--fed-blue);
+            border-bottom: 2px solid var(--fed-blue);
+            padding-bottom: 8px;
+            margin: 30px 0 15px;
+            font-size: 1.3rem;
+        }
+        .note-body h3 {
+            color: var(--fed-blue);
+            margin: 25px 0 10px;
+            font-size: 1.1rem;
+        }
+        .note-body h3.section-heading {
+            background: var(--light-bg);
+            border-left: 4px solid var(--fed-gold);
+            padding: 8px 14px;
+            border-radius: 0 4px 4px 0;
+            margin: 28px 0 12px;
+        }
+        .note-body p { margin-bottom: 12px; color: #444; }
+        .note-body ul { margin: 10px 0 16px 24px; }
+        .note-body li { margin-bottom: 6px; color: #444; }
+        .note-body strong { color: #222; }
+        .data-block {
+            background: #f4f6f9;
+            border: 1px solid var(--border-color);
+            border-radius: 6px;
+            padding: 20px;
+            margin-top: 40px;
+            font-family: 'SF Mono', 'Fira Code', monospace;
+            font-size: 0.8rem;
+            color: #555;
+            white-space: pre;
+            overflow-x: auto;
+        }
+        .data-block summary {
+            font-family: inherit;
+            font-size: 0.9rem;
+            cursor: pointer;
+            color: var(--fed-blue);
+            margin-bottom: 12px;
+            font-weight: 600;
+        }
+        footer {
+            margin-top: 50px;
+            padding-top: 20px;
+            border-top: 1px solid var(--border-color);
+            font-size: 0.85rem;
+            color: #888;
+        }
+        footer a { color: var(--fed-blue); }
+        .mu-chart-wrap {
+            background: var(--light-bg);
+            border: 1px solid var(--border-color);
+            border-radius: 8px;
+            padding: 16px 20px 12px;
+        }
+        .mu-chart-title {
+            font-size: 0.85rem;
+            font-weight: 600;
+            color: var(--fed-blue);
+            margin-bottom: 10px;
+        }
+        .mu-chart-latest {
+            font-weight: 400;
+            color: #555;
+            margin-left: 8px;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>📊 New Residential Sales</h1>
+        <div class="subtitle">Economist Analyst Note</div>
+        <div class="meta">Generated 2026-12-23 · Data: FRED · Model: Gemma 4 31B</div>
+    </header>
+
+    <div class="summary-cards">
+        
+        <div class="card">
+            <h3>757.000</h3>
+            <p>CONTEXT: 10Y REGIME: 5.8th Percentile | Z-Score: -1.25σ | 10Y Range:</p>
+            <p class="card-period">2025-11</p>
+        </div>
+        <div class="card">
+            <h3>402500.000</h3>
+            <p>CONTEXT: 10Y REGIME: 61.7th Percentile | Z-Score: +0.75σ | 10Y Range:</p>
+            <p class="card-period">2025-11</p>
+        </div>
+    </div>
+
+    
+    <div class="mu-charts" style="display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-bottom:32px;">
+        
+        <div class="mu-chart-wrap">
+            <div class="mu-chart-title">New One-Family Houses Sold
+                <span class="mu-chart-latest">562</span>
+            </div>
+            <canvas id="mu_chart_0" height="120"></canvas>
+            <script>
+            (function(){
+                new Chart(document.getElementById('mu_chart_0'), {
+                    type: 'line',
+                    data: {
+                        labels: ["2024-12", "2025-01", "2025-02", "2025-03", "2025-04", "2025-05", "2025-06", "2025-07", "2025-08", "2025-09", "2025-10", "2025-11", "2025-12", "2026-01", "2026-02", "2026-03", "2026-04", "2026-05", "2026-06", "2026-07", "2026-08", "2026-09", "2026-10", "2026-11"],
+                        datasets: [{
+                            data: [702.0, 665.0, 641.0, 656.0, 701.0, 622.0, 665.0, 648.0, 698.0, 714.0, 652.0, 757.0, 723.0, 576.0, 630.0, 659.0, 641.0, 636.0, 680.0, 644.0, 665.0, 615.0, 632.0, 562.0],
+                            borderColor: '#003366',
+                            backgroundColor: 'rgba(0,51,102,0.07)',
+                            borderWidth: 2,
+                            pointRadius: 2.5,
+                            pointHoverRadius: 5,
+                            fill: true,
+                            tension: 0.3
+                        }]
+                    },
+                    options: {
+                        responsive: true,
+                        plugins: {
+                            legend: { display: false },
+                            tooltip: {
+                                callbacks: {
+                                    label: function(c) {
+                                        return c.parsed.y.toLocaleString(undefined, {maximumFractionDigits: 3});
+                                    }
+                                }
+                            }
+                        },
+                        scales: {
+                            x: {
+                                ticks: { maxTicksLimit: 8, font: { size: 11 } },
+                                grid: { display: false }
+                            },
+                            y: {
+                                ticks: {
+                                    font: { size: 11 },
+                                    callback: function(v) {
+                                        if (Math.abs(v) >= 1000000) return (v/1000000).toFixed(1)+'M';
+                                        if (Math.abs(v) >= 1000)    return (v/1000).toFixed(0)+'K';
+                                        return v.toLocaleString(undefined,{maximumFractionDigits:2});
+                                    }
+                                },
+                                grid: { color: 'rgba(0,0,0,0.06)' }
+                            }
+                        }
+                    }
+                });
+            })();
+            </script>
+        </div>
+        <div class="mu-chart-wrap">
+            <div class="mu-chart-title">New Home Median Sales Price
+                <span class="mu-chart-latest">411,800</span>
+            </div>
+            <canvas id="mu_chart_1" height="120"></canvas>
+            <script>
+            (function(){
+                new Chart(document.getElementById('mu_chart_1'), {
+                    type: 'line',
+                    data: {
+                        labels: ["2024-12", "2025-01", "2025-02", "2025-03", "2025-04", "2025-05", "2025-06", "2025-07", "2025-08", "2025-09", "2025-10", "2025-11", "2025-12", "2026-01", "2026-02", "2026-03", "2026-04", "2026-05", "2026-06", "2026-07", "2026-08", "2026-09", "2026-10", "2026-11"],
+                        datasets: [{
+                            data: [423000.0, 429600.0, 415100.0, 412900.0, 413600.0, 424800.0, 409200.0, 397300.0, 417900.0, 416800.0, 404200.0, 402500.0, 429100.0, 416200.0, 412000.0, 398700.0, 415700.0, 414300.0, 410200.0, 397000.0, 389200.0, 391500.0, 388900.0, 411800.0],
+                            borderColor: '#003366',
+                            backgroundColor: 'rgba(0,51,102,0.07)',
+                            borderWidth: 2,
+                            pointRadius: 2.5,
+                            pointHoverRadius: 5,
+                            fill: true,
+                            tension: 0.3
+                        }]
+                    },
+                    options: {
+                        responsive: true,
+                        plugins: {
+                            legend: { display: false },
+                            tooltip: {
+                                callbacks: {
+                                    label: function(c) {
+                                        return c.parsed.y.toLocaleString(undefined, {maximumFractionDigits: 3});
+                                    }
+                                }
+                            }
+                        },
+                        scales: {
+                            x: {
+                                ticks: { maxTicksLimit: 8, font: { size: 11 } },
+                                grid: { display: false }
+                            },
+                            y: {
+                                ticks: {
+                                    font: { size: 11 },
+                                    callback: function(v) {
+                                        if (Math.abs(v) >= 1000000) return (v/1000000).toFixed(1)+'M';
+                                        if (Math.abs(v) >= 1000)    return (v/1000).toFixed(0)+'K';
+                                        return v.toLocaleString(undefined,{maximumFractionDigits:2});
+                                    }
+                                },
+                                grid: { color: 'rgba(0,0,0,0.06)' }
+                            }
+                        }
+                    }
+                });
+            })();
+            </script>
+        </div>
+    </div>
+
+    <div class="note-body">
+        <p><strong>To: Institutional Clients</strong></p>
+<p><strong>From: Economics Strategy Group</strong></p>
+<p><strong>Subject: New Residential Sales – November Print and Cycle Implications</strong></p>
+
+<h3>1. Executive Summary</h3>
+<p>The November data for new residential sales indicates a sharp contraction in volume, with units falling to 562k (SAAR), the lowest level in the current sequence. This print suggests a significant cooling in the housing sector, as the volume of new one-family home sales has dropped 11.4% month-on-month from October. </p>
+
+<p>The disconnect between plummeting volumes and a sudden spike in median sales prices ($411.8k, up 5.6% MoM) suggests a supply-side constraint rather than a demand-driven rally. This "low-volume, high-price" regime signals a restrictive environment where affordability continues to act as a primary headwind to growth.</p>
+
+<h3>2. Five Main Views</h3>
+<ul>
+<li><strong>Volume Collapse:</strong> New home sales have hit a cyclical trough at 562k, placing the series in the 5.8th percentile of the 10-year range.</li>
+<li><strong>Price Divergence:</strong> The median sales price surged to $411.8k in November, reversing a multi-month downward trend and suggesting a lack of inventory to meet even diminished demand.</li>
+<li><strong>Negative Momentum:</strong> The 10-year Z-score of -1.25$\sigma$ for volumes confirms a sustained deviation below the long-term mean, indicating a depressed housing market.</li>
+<li><strong>Affordability Lock-in:</strong> The inverse correlation between falling volumes and rising prices suggests that buyers are either priced out or that sellers are holding out for higher premiums despite lower demand.</li>
+<li><strong>Fragile Recovery:</strong> The recovery seen between February and June 2026 has been entirely erased, with November figures falling well below the January 2026 low of 576k.</li>
+</ul>
+
+<h3>3. Macro Characterization</h3>
+<p><strong>(i) Growth:</strong> The data points to a significant drag on residential investment. With sales volumes trending toward the bottom of the 10-year range, the contribution of new housing to GDP is likely contracting, reflecting a broader slowdown in construction activity.</p>
+
+<p><strong>(ii) Labor Market:</strong> While not a direct measure of employment, the collapse in new home sales typically precedes a slowdown in construction payrolls. The current volume trajectory suggests a looming softening in the residential construction labor segment.</p>
+
+<p><strong>(iii) Inflation:</strong> The median price spike to $411.8k provides a cautionary signal. Despite falling demand, the lack of price elasticity in new homes suggests that "shelter" inflation remains sticky and resistant to the downward pressure of lower volumes.</p>
+
+<h3>4. Cyclical Alignment</h3>
+<p>With a volume Z-score of -1.25$\sigma$ and a price Z-score of +0.75$\sigma$, the current regime is classified as a <strong>'mid-cycle' pause</strong> transitioning toward a structural <strong>'regime shift.'</strong> While the Z-scores do not yet hit the $\pm 2.0\sigma$ threshold for a definitive crisis event, the 5.8th percentile ranking for volumes is extreme. We are seeing a structural shift where high nominal prices are decoupling from transaction volumes, characteristic of a "frozen" market.</p>
+
+<h3>5. Policy Outlook</h3>
+<p>The data supports a dovish tilt for the Federal Reserve. The collapse in new home sales is a clear signal of the restrictive impact of current real rates on the most interest-sensitive sector of the economy. Given the severe volume contraction and the risk to residential investment, we forecast a <strong>25bps rate cut at the next FOMC meeting</strong>. The balance of risks has shifted toward growth downside, and the Fed will likely prioritize stabilizing the housing market over the marginal risk of price stickiness in median home values.</p>
+    </div>
+
+    <details class="data-block">
+        <summary>Raw data fed to model</summary>
+--- NEW RESIDENTIAL SALES: CYCLE-AWARE SUMMARY ---
+
+SERIES: New One-Family Houses Sold (SAAR, thousands) [HSN1F]
+CONTEXT: 10Y REGIME: 5.8th Percentile | Z-Score: -1.25σ | 10Y Range: [535.00, 1,031.00]
+DATA:
+  2025-11       757.000
+  2025-12       723.000
+  2026-01       576.000
+  2026-02       630.000
+  2026-03       659.000
+  2026-04       641.000
+  2026-05       636.000
+  2026-06       680.000
+  2026-07       644.000
+  2026-08       665.000
+  2026-09       615.000
+  2026-10       632.000
+  2026-11       562.000
+----------------------------------------
+SERIES: New Home Median Sales Price ($) [MSPNHSUS]
+CONTEXT: 10Y REGIME: 61.7th Percentile | Z-Score: +0.75σ | 10Y Range: [298,000.00, 460,300.00]
+DATA:
+  2025-11    402500.000
+  2025-12    429100.000
+  2026-01    416200.000
+  2026-02    412000.000
+  2026-03    398700.000
+  2026-04    415700.000
+  2026-05    414300.000
+  2026-06    410200.000
+  2026-07    397000.000
+  2026-08    389200.000
+  2026-09    391500.000
+  2026-10    388900.000
+  2026-11    411800.000
+----------------------------------------
+    </details>
+
+    <footer>
+        <p>Data sourced from <a href="https://fred.stlouisfed.org">FRED</a> ·
+        Analysis generated by <a href="https://huggingface.co/google/gemma-4-31B-it">Gemma 4 31B-IT</a> ·
+        <a href="index.html">← All reports</a></p>
+    </footer>
+</body>
+</html>
