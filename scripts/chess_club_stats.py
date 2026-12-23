@@ -307,8 +307,8 @@ function sx(x) {{ return M.left + (x - xMin) / (xMax - xMin) * plotW; }}
 function sy(y) {{ return M.top + plotH - (y - yMin) / (yMax - yMin) * plotH; }}
 function el(tag, attrs) {{ const e = document.createElementNS(NS, tag); for (const k in attrs) e.setAttribute(k, attrs[k]); return e; }}
 
-const xStep = Math.max(50, Math.round((xMax - xMin) / 8 / 50) * 50);
-const yStep = Math.max(50, Math.round(yMax / 8 / 50) * 50);
+const xStep = 100;
+const yStep = 100;
 const xTicks = []; for (let v = xMin; v <= xMax; v += xStep) xTicks.push(v);
 const yTicks = []; for (let v = 0; v <= yMax; v += yStep) yTicks.push(v);
 
