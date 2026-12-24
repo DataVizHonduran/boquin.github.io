@@ -22,26 +22,40 @@ jobs:
           git config --local user.email "alberto.boquin@gmail.com"
           git config --local user.name "Alberto Jose Boquin"
 
-      - name: Fetch latest Pricing Power Report from earnings-recaps
+      - name: Fetch and enhance latest Pricing Power Report from earnings-recaps
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
           mkdir -p reports/pricing-power
 
           DOWNLOAD_URL=$(curl -sf \
+            -H "Authorization: Bearer ${GITHUB_TOKEN}" \
             "https://api.github.com/repos/DataVizHonduran/earnings-recaps/contents/industry_reports" \
             | python3 -c "
-          import sys, json
+          import sys, json, re
+          def parse_date(name):
+              m = re.search(r'pricing_power_(\d{2})-(\d{2})-(\d{2})\.html$', name)
+              if not m:
+                  return (0, 0, 0)
+              mm, dd, yy = int(m.group(1)), int(m.group(2)), int(m.group(3))
+              return (2000 + yy, mm, dd)
           files = [f for f in json.load(sys.stdin)
                    if f['name'].startswith('pricing_power_') and f['name'].endswith('.html')]
           if not files:
               print('ERROR: no pricing_power_*.html found', file=sys.stderr)
               sys.exit(1)
-          files.sort(key=lambda x: x['name'], reverse=True)
+          files.sort(key=lambda x: parse_date(x['name']), reverse=True)
           print(files[0]['download_url'])
           ")
 
           echo "Fetching: $DOWNLOAD_URL"
-          curl -sf "$DOWNLOAD_URL" -o reports/pricing-power/index.html
-          echo "Done — $(wc -c < reports/pricing-power/index.html) bytes"
+          curl -sf "$DOWNLOAD_URL" -o /tmp/pricing_power_raw.html
+          echo "Raw download — $(wc -c < /tmp/pricing_power_raw.html) bytes"
+
+          python3 scripts/enhance_pricing_power.py \
+            --input /tmp/pricing_power_raw.html \
+            --output reports/pricing-power/index.html
+          echo "Enhanced output — $(wc -c < reports/pricing-power/index.html) bytes"
 
       - name: Commit and push
         run: |
