@@ -1,8 +1,9 @@
 # boquin.xyz Site Structure Reference
 
-**Repo:** `git@github.com:DataVizHonduran/boquin.github.io.git`  
-**Live:** `https://boquin.xyz` (GitHub Pages, CNAME set)  
-**Local path:** `/Users/macproajb/claude_projects/boquin.github.io/`
+**Repo:** `DataVizHonduran/boquin.github.io` (`git@github.com:DataVizHonduran/boquin.github.io.git`)  
+**Live:** `https://boquin.xyz` (GitHub Pages + Cloudflare CDN, `CNAME` set)  
+**Local Mac path:** `/Users/macproajb/claude_projects/boquin.github.io/`  
+**Agent playbook:** See [`AGENTS.md`](AGENTS.md) for git/PR workflow, Cloudflare cache-busting, and automated workflow guardrails.
 
 ---
 
@@ -10,9 +11,10 @@
 
 | File | Purpose |
 |------|---------|
-| `index.html` | Main dashboard homepage — collapsible section groups, each card is `<article class="dashboard-card">` |
-| `styles.css` | Site-wide stylesheet |
+| `index.html` | Main dashboard homepage — Clean Swiss Light layout with Dark Mode toggle, Flagship Desk bento strip, instant `/` search, Macro (83) / Lab & Fun (16) workspaces, and Grid/List views |
+| `styles.css` | Site-wide stylesheet (loaded in `index.html` with `?v=...` cache-buster for Cloudflare's 4-hour CSS edge cache) |
 | `about.html` | About page |
+| `AGENTS.md` | Git/PR, caching, and publishing guide for AI coding agents & contributors |
 | `CNAME` | `boquin.xyz` |
 | `requirements.txt` | Python deps for generator scripts |
 
@@ -25,92 +27,92 @@ boquin.github.io/
 ├── index.html
 ├── styles.css
 ├── about.html
-├── scripts/          # Python generators (one per report type)
-├── reports/          # All published output lives here
-│   ├── earnings/     # Earnings tearsheets (.md files + auto-generated index)
-│   ├── sovereign/    # EM sovereign credit notes (.md files)
+├── AGENTS.md
+├── SITE_STRUCTURE.md
+├── .github/workflows/          # Scheduled daily/weekly updaters + pages-deploy.yml
+├── scripts/                    # Python generators & post-processors
+│   ├── enhance_pricing_power.py  # Post-processor for reports/pricing-power/index.html
+│   ├── generate_earnings_index.py
+│   └── generate_<slug>.py
+├── reports/                    # All published dashboards & reports
+│   ├── earnings/               # Earnings tearsheets (.md files + auto-generated index)
+│   ├── earnings-tearsheets/    # 350+ S&P 500 HTML tearsheets (<TICKER>_<YYYY-MM-DD>.html)
+│   ├── pricing-power/          # Weekly S&P 500 Pricing Power Monitor
+│   ├── beige-book/             # Weekly S&P 500 Beige Book
+│   ├── macro-equity-themes/    # US Macro Equity Themes Atlas
+│   ├── global-country-equities/# Global Country Equities Atlas
+│   ├── sovereign/              # EM sovereign credit notes (.md files)
 │   ├── markets-update/
 │   ├── newsletters/
-│   └── <slug>/       # One dir per dashboard type (index.html inside)
+│   └── <slug>/                 # One directory per dashboard (index.html inside)
 └── data/
 ```
 
 ---
 
-## index.html Section Groups
+## `index.html` Workspaces & Pillars
 
-Each collapsible section has `id="section-<name>"` and an `<h2>` label:
+Each section is `<section class="pillar-section" id="pillar-<id>" data-workspace="<ws>" data-pillar="<id>">`:
 
-| id | Label |
-|----|-------|
-| `section-risk` | 🎯 Risk Regimes |
-| `section-fx` | 💱 Currencies |
-| `section-treasuries` | 🏛️ US Treasuries |
-| `section-fixed-income` | 📊 Other Fixed Income |
-| `section-macro` | 📊 Macro Indicators |
-| `section-em` | 🌍 Country Research |
-| `section-central-banks` | 🏦 Central Banks |
-| `section-commodities` | 🛢️ Commodities & Geopolitics |
-| `section-equities` | 📈 Equities |
-| `section-rafa` | 🎲 Rafa |
+### Global Macro (`data-workspace="macro"`)
+| Section ID | Number & Label | Subcategories Included |
+|---|---|---|
+| `pillar-fx-risk` | `01` · FX & Risk Regimes | Risk Regimes, Currencies |
+| `pillar-rates-credit` | `02` · Rates & Credit | US Treasuries, Fixed Income |
+| `pillar-macro-cb` | `03` · Macro & Central Banks | Macro Indicators, Central Banks |
+| `pillar-equities` | `04` · Equities & Earnings | Equities, Earnings, Beige Book, Pricing Power |
+| `pillar-commodities-em` | `05` · Commodities & EM | Country Research, Commodities & Geopolitics |
+| `pillar-news` | `06` · News & Risk Feeds | News Feed, Systemic Risk |
+
+### Lab & Side Projects (`data-workspace="lab"`)
+| Section ID | Number & Label |
+|---|---|
+| `pillar-rafa` | `01` · Rafa & Sports |
+| `pillar-weather` | `02` · Weather & Climate |
+| `pillar-data-stories` | `03` · Data Stories |
 
 ---
 
-## Dashboard Card Template
+## Dashboard Card Template (`index.html`)
 
 ```html
-<article class="dashboard-card">
-    <div class="card-header">
-        <h3>EMOJI Title</h3>
-        <p>One-line description</p>
+<article class="dash-card" data-workspace="macro" data-pillar="equities" data-search="lowercase title description equities reports/slug/index.html">
+    <div class="dash-card-top">
+        <h3><a class="dash-card-link" href="reports/<slug>/index.html">EMOJI Dashboard Title</a></h3>
+        <span class="card-arrow" aria-hidden="true">↗</span>
     </div>
-    <div class="card-actions">
-        <a href="reports/<slug>/index.html" class="btn btn-primary">Launch Dashboard</a>
+    <p>Concise one- to two-line description.</p>
+    <div class="dash-card-foot">
+        <span class="subcat-tag">Equities</span>
     </div>
 </article>
 ```
-
-Button text variants: `Launch Dashboard` / `View Reports` / `View Digest`
 
 ---
 
 ## Adding a New Report — Checklist
 
-1. `git pull` first (prevents index.html merge conflicts)
-2. Create `reports/<slug>/` and put output file(s) inside
-3. Add `<article class="dashboard-card">` to the correct section in `index.html`
-4. If it's an **earnings tearsheet**: run `python3 scripts/generate_earnings_index.py` after copying the `.md` file to `reports/earnings/`
-5. `git add` → `git commit` → `git pull --rebase` → `git push`
+1. Branch off latest `main`: `git fetch origin && git checkout -b <branch> origin/main`
+2. Create `reports/<slug>/index.html`
+3. Add `<article class="dash-card">` to the right pillar in `index.html` and increment the static counts (workspace badge, masthead eyebrow, search placeholder/banner, pillar pill, `#resultCount`, rail count, `.pillar-meta`)
+4. If you edited `styles.css`, bump `?v=...` on `<link rel="stylesheet" href="styles.css?v=...">` in `index.html`
+5. If it's an **earnings tearsheet**: run `python3 scripts/generate_earnings_index.py` after copying the `.md` file to `reports/earnings/`
+6. Commit, push branch, and open a PR with `gh pr create`
 
 ---
 
-## Key Generator Scripts
+## Key Scripts
 
 | Script | Output |
-|--------|--------|
+|---|---|
+| `scripts/enhance_pricing_power.py` | Post-processes raw Gemma 4 HTML into upgraded `reports/pricing-power/index.html` (called weekly by `update-pricing-power.yml`) |
 | `scripts/generate_earnings_index.py` | Rebuilds `reports/earnings/index.html` from all `.md` files |
-| `scripts/generate_index.py` | Rebuilds `index.html` (use with caution — manual edits may conflict) |
-| `scripts/generate_<slug>.py` | One-off generators per dashboard |
+| `scripts/generate_index.py` | Rebuilds `reports/cta-signals/index.html` (CTA positioning dashboard — **not** root `index.html`) |
+| `scripts/generate_<slug>.py` | Individual dashboard generators |
 
 ---
 
-## Earnings Tearsheets
+## Git Remotes & Workflow
 
-- Files: `reports/earnings/<TICKER>-<YYYY-MM-DD>.md`
-- Index auto-generated by `generate_earnings_index.py`
-- **Never manually edit** `reports/earnings/index.html`
-
-## Sovereign Notes
-
-- Files: `reports/sovereign/<country>-<YYYY-MM-DD>.md`
-- Published by the `tools:em-sovereign-credit-note` skill
-
----
-
-## Git Remote
-
-```bash
-git@github.com:DataVizHonduran/boquin.github.io.git
-```
-
-Always use SSH. Standard workflow: `git add` → `git commit` → `git pull --rebase` → `git push`
+- **PR-first workflow (recommended):** branch off `origin/main` → commit → push → `gh pr create`
+- **Local SSH remote:** `git@github.com:DataVizHonduran/boquin.github.io.git`
