@@ -1,0 +1,617 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>US JOLTS Hires Rate by Industry — boquin.xyz</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem('boquin-theme');
+        if (saved === 'dark' || (!saved && window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
+          document.documentElement.setAttribute('data-theme', 'dark');
+          document.documentElement.classList.add('dark');
+        }
+      } catch (e) {}
+    })();
+  </script>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    :root {
+      --bg: #ffffff;
+      --fg: #0f172a;
+      --card: #f8fafc;
+      --card-elev: #ffffff;
+      --border: #e2e8f0;
+      --muted: #64748b;
+      --primary: #2563eb;
+      --primary-fg: #ffffff;
+      --accent-bar: #2563eb;
+      --pos: #15803d;
+      --neg: #dc2626;
+      --recession: rgba(148, 163, 184, 0.18);
+    }
+    html.dark,
+    html[data-theme="dark"] {
+      --bg: #0b0f17;
+      --fg: #f1f5f9;
+      --card: #111827;
+      --card-elev: #151e2e;
+      --border: #1f2937;
+      --muted: #94a3b8;
+      --primary: #3b82f6;
+      --primary-fg: #ffffff;
+      --accent-bar: #3b82f6;
+      --pos: #22c55e;
+      --neg: #f87171;
+      --recession: rgba(148, 163, 184, 0.13);
+    }
+    * { box-sizing: border-box; }
+    body {
+      font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--fg);
+    }
+  </style>
+</head>
+<body class="antialiased m-0 p-0">
+  <div class="max-w-[1280px] mx-auto px-3 sm:px-6 py-5 space-y-5">
+
+    <!-- Header -->
+    <header class="flex flex-col md:flex-row md:items-end justify-between gap-3 pb-4 border-b border-[var(--border)]">
+      <div class="space-y-1">
+        <div class="flex items-center gap-2 flex-wrap">
+          <a href="../../index.html" class="text-xs px-2.5 py-1 rounded-md bg-[var(--card)] border border-[var(--border)] text-[var(--muted)] hover:text-[var(--fg)] hover:border-[var(--primary)] transition font-medium no-underline">← boquin.xyz</a>
+          <span class="text-xs px-2.5 py-1 rounded-full bg-[var(--card)] border border-[var(--border)] text-[var(--muted)] font-mono">BLS JOLTS · FRED · Through Oct 2026</span>
+        </div>
+        <h1 class="text-xl sm:text-2xl font-bold tracking-tight">US JOLTS Hires Rate by Industry</h1>
+        <p class="text-xs sm:text-sm text-[var(--muted)] max-w-3xl">
+          Current trailing 12-month average hires rate (Nov 2025 – Oct 2026) vs. key historical baselines across all 11 NAICS supersectors and 13 subsectors. Click any row to inspect its 25-year trend.
+        </p>
+      </div>
+      <div class="flex items-center gap-2 self-start md:self-end">
+        <button id="themeToggle" type="button" class="text-xs px-2.5 py-1.5 rounded-md bg-[var(--card)] border border-[var(--border)] text-[var(--muted)] hover:text-[var(--fg)] hover:border-[var(--primary)] transition cursor-pointer font-medium" aria-label="Toggle light and dark theme">
+          <span id="themeIcon">☾</span> Theme
+        </button>
+      </div>
+    </header>
+
+    <!-- KPI Strip -->
+    <section id="kpi-strip" class="grid grid-cols-2 lg:grid-cols-4 gap-3"></section>
+
+    <!-- Main Interactive Grid -->
+    <section class="grid grid-cols-1 lg:grid-cols-12 gap-4 items-start">
+
+      <!-- Left: Bar Chart Panel -->
+      <div class="lg:col-span-7 rounded-xl bg-[var(--card)] border border-[var(--border)] p-3.5 sm:p-4 space-y-3 min-w-0">
+        <!-- Controls -->
+        <div class="flex flex-wrap items-center justify-between gap-2 pb-2.5 border-b border-[var(--border)] text-xs">
+          <div class="flex items-center gap-1.5 flex-wrap">
+            <span class="text-[var(--muted)] font-medium">vs.</span>
+            <div id="baseline-group" class="inline-flex rounded-lg border border-[var(--border)] bg-[var(--bg)] p-0.5" role="group" aria-label="Baseline period">
+              <button data-base="2009" type="button" class="px-2.5 py-1 rounded-md text-xs font-medium transition cursor-pointer">2009</button>
+              <button data-base="2019" type="button" class="px-2.5 py-1 rounded-md text-xs font-medium transition cursor-pointer">2019</button>
+              <button data-base="2021" type="button" class="px-2.5 py-1 rounded-md text-xs font-medium transition cursor-pointer">2021</button>
+              <button data-base="avg"  type="button" class="px-2.5 py-1 rounded-md text-xs font-medium transition cursor-pointer">25y avg</button>
+            </div>
+          </div>
+
+          <div class="flex items-center gap-1.5 flex-wrap">
+            <div class="inline-flex rounded-lg border border-[var(--border)] bg-[var(--bg)] p-0.5" role="group" aria-label="Chart mode">
+              <button id="btn-diff"  type="button" class="px-2.5 py-1 rounded-md text-xs font-medium transition cursor-pointer">Diff (pp)</button>
+              <button id="btn-rates" type="button" class="px-2.5 py-1 rounded-md text-xs font-medium transition cursor-pointer">Rates (%)</button>
+            </div>
+            <div class="inline-flex rounded-lg border border-[var(--border)] bg-[var(--bg)] p-0.5" role="group" aria-label="Industry scope">
+              <button id="btn-major" type="button" class="px-2.5 py-1 rounded-md text-xs font-medium transition cursor-pointer">Major</button>
+              <button id="btn-sub"   type="button" class="px-2.5 py-1 rounded-md text-xs font-medium transition cursor-pointer">Subsectors</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Axis Header -->
+        <div id="axis-header" class="flex items-center gap-2 px-1.5 text-xs text-[var(--muted)]"></div>
+
+        <!-- Bar Rows -->
+        <div id="chart" class="space-y-1 min-w-0"></div>
+      </div>
+
+      <!-- Right: Selected Industry 25-Year Trend Panel -->
+      <div class="lg:col-span-5 rounded-xl bg-[var(--card)] border border-[var(--border)] p-3.5 sm:p-4 space-y-3 min-w-0">
+        <div class="flex items-start justify-between gap-2 pb-2.5 border-b border-[var(--border)]">
+          <div class="min-w-0">
+            <div class="text-xs text-[var(--muted)] font-medium uppercase tracking-wider">Selected Industry · 2001–2026</div>
+            <h2 id="trend-title" class="text-base sm:text-lg font-bold tracking-tight truncate mt-0.5">Prof. &amp; Business Services</h2>
+          </div>
+          <a id="trend-fred-link" href="https://fred.stlouisfed.org/series/JTS540099HIR" target="_blank" rel="noopener"
+             class="shrink-0 text-xs font-mono px-2 py-1 rounded-md bg-[var(--bg)] border border-[var(--border)] text-[var(--muted)] hover:text-[var(--fg)] hover:border-[var(--primary)] transition no-underline">
+            JTS540099HIR ↗
+          </a>
+        </div>
+
+        <!-- Trend Metrics Grid -->
+        <div id="trend-stats" class="grid grid-cols-3 gap-2 text-xs"></div>
+
+        <!-- SVG 25-Year Line Chart -->
+        <div class="rounded-lg bg-[var(--bg)] border border-[var(--border)] p-2.5">
+          <div id="trend-svg-wrap" class="w-full"></div>
+          <div id="trend-legend" class="flex flex-wrap items-center justify-between gap-2 mt-2 pt-2 border-t border-[var(--border)] text-xs text-[var(--muted)]"></div>
+        </div>
+
+        <!-- Quick Context Note for Selected Sector -->
+        <p id="trend-note" class="text-xs text-[var(--muted)] leading-relaxed"></p>
+      </div>
+    </section>
+
+    <!-- Analytical Deep Dive: Construction Paradox -->
+    <section class="rounded-xl bg-[var(--card)] border border-[var(--border)] p-4 sm:p-5 space-y-3">
+      <div class="flex flex-wrap items-center justify-between gap-2">
+        <h2 class="text-sm sm:text-base font-bold tracking-tight">Why Is Construction Below 2009 Despite the AI Capex Buildout?</h2>
+        <span class="text-xs font-mono text-[var(--muted)]">FRED: USCONS · JTS2300HIR · JTS2300TSR</span>
+      </div>
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-4 text-xs sm:text-sm text-[var(--muted)] leading-relaxed">
+        <div class="lg:col-span-7 space-y-2">
+          <p>
+            Construction's hires rate sits <strong class="text-[var(--fg)]">1.32 pp below 2009</strong>—yet total Construction employment (<code class="font-mono text-xs text-[var(--fg)]">USCONS</code>) is near a record <strong class="text-[var(--fg)]">8.37M</strong> (+39% above 2009's 6.02M). The paradox comes down to <strong class="text-[var(--fg)]">collapsed churn (labor hoarding)</strong> and a much larger denominator:
+          </p>
+          <ul class="list-disc pl-5 space-y-1">
+            <li><strong class="text-[var(--fg)]">2009 had extreme layoff-rehire churn:</strong> Construction hires averaged 5.33%/mo in 2009 only because separations ran at 6.77%/mo (net <span class="font-mono text-[var(--neg)]">-1.44 pp/mo</span>) as contractors cycled crews off and on short jobs.</li>
+            <li><strong class="text-[var(--fg)]">Today, contractors hoard skilled trades:</strong> Separations fell to 3.82%/mo, reducing replacement hiring even while net payroll expansion (<span class="font-mono text-[var(--pos)]">+0.14 pp/mo</span>) matches the 2019 boom (<span class="font-mono">+0.15 pp/mo</span>).</li>
+            <li><strong class="text-[var(--fg)]">AI capex is hardware-heavy, not headcount-heavy:</strong> Most headline AI spend goes to GPUs, servers, and electrical gear. Nonresidential building employment is at highs (951k), while rate-sensitive residential and traditional office construction cooled.</li>
+          </ul>
+        </div>
+        <div class="lg:col-span-5">
+          <div class="rounded-lg bg-[var(--bg)] border border-[var(--border)] overflow-x-auto">
+            <table class="w-full text-xs text-left border-collapse">
+              <thead>
+                <tr class="border-b border-[var(--border)] text-[var(--muted)]">
+                  <th class="py-2 px-3 font-medium">Construction (SA)</th>
+                  <th class="py-2 px-2.5 text-right font-medium">Hires</th>
+                  <th class="py-2 px-2.5 text-right font-medium">Sep.</th>
+                  <th class="py-2 px-3 text-right font-medium">Net</th>
+                </tr>
+              </thead>
+              <tbody class="font-mono tabular-nums divide-y divide-[var(--border)]">
+                <tr>
+                  <td class="py-2 px-3 font-sans text-[var(--fg)]">2009 avg</td>
+                  <td class="py-2 px-2.5 text-right">5.33%</td>
+                  <td class="py-2 px-2.5 text-right">6.77%</td>
+                  <td class="py-2 px-3 text-right font-semibold text-[var(--neg)]">-1.44 pp</td>
+                </tr>
+                <tr>
+                  <td class="py-2 px-3 font-sans text-[var(--fg)]">2019 avg</td>
+                  <td class="py-2 px-2.5 text-right">5.56%</td>
+                  <td class="py-2 px-2.5 text-right">5.41%</td>
+                  <td class="py-2 px-3 text-right font-semibold text-[var(--pos)]">+0.15 pp</td>
+                </tr>
+                <tr class="bg-[var(--card)]/70">
+                  <td class="py-2 px-3 font-sans font-semibold text-[var(--fg)]">Now (12m avg)</td>
+                  <td class="py-2 px-2.5 text-right font-semibold text-[var(--fg)]">3.96%</td>
+                  <td class="py-2 px-2.5 text-right font-semibold text-[var(--fg)]">3.82%</td>
+                  <td class="py-2 px-3 text-right font-semibold text-[var(--pos)]">+0.14 pp</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <p class="text-xs text-[var(--muted)] mt-2">
+            Raw monthly hires (<code class="font-mono">JTS2300HIL</code>): <strong class="text-[var(--fg)]">330k/mo</strong> trailing avg (378k in Oct '26) vs. 321k/mo in 2009.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Methodology Footer -->
+    <footer class="pt-3 border-t border-[var(--border)] flex flex-col sm:flex-row sm:items-center justify-between gap-2 text-xs text-[var(--muted)]">
+      <div>
+        <strong class="text-[var(--fg)]">Methodology:</strong> Hires Rate = (Monthly Hires / CES Payroll Employment) × 100. Trailing 12-month averages (Nov 2025 – Oct 2026) vs. full-year averages use BLS JOLTS NSA series (<code class="font-mono">JTU*HIR</code>) so all 11 supersectors and 13 subsectors are directly comparable with zero seasonal distortion.
+      </div>
+      <div class="shrink-0 font-mono">Source: BLS JOLTS via FRED</div>
+    </footer>
+  </div>
+
+  <script>
+    const START_YEAR = 2001;
+
+    const BASELINES = {
+      "2009": { label: "2009",        short: "'09", desc: "2009 avg (Recession)" },
+      "2019": { label: "2019",        short: "'19", desc: "2019 avg (Pre-COVID)" },
+      "2021": { label: "2021",        short: "'21", desc: "2021 avg (Boom peak)" },
+      "avg":  { label: "2001–25 avg", short: "Avg", desc: "2001–25 avg" },
+    };
+
+    const DATA = {
+      major: [
+        { name: "Leisure & Hospitality",      short: "Leisure & Hosp.",      rNow: 5.66, octSA: 5.9,  id: "JTU7000HIR",   saId: "JTS7000HIR",   years: [7.38,6.68,6.74,7.04,7.08,7.09,6.87,6.08,4.95,5.03,5.37,5.54,5.64,5.98,6.38,6.49,6.33,6.52,6.74,8.92,8.42,7.42,6.52,5.58,5.63], note: "Structurally the highest-turnover sector. Still +0.71 pp above 2009, but sharply down from both 2019 (6.74%) and the 2021 reopening surge (8.42%)." },
+        { name: "Prof. & Business Services",  short: "Prof. & Bus. Svcs.",   rNow: 4.43, octSA: 4.4,  id: "JTU540099HIR", saId: "JTS540099HIR", highlight: true, years: [5.48,5.23,5.02,5.08,5.54,5.71,5.63,5.01,4.22,4.91,5.33,5.08,5.00,5.32,5.48,5.54,5.46,5.47,5.41,5.51,5.88,5.53,4.58,4.34,4.56], note: "Core white-collar proxy (consulting, legal, accounting, tech services, staffing). Hovering near its 2009 recession average (+0.21 pp) and nearly a full point below 2019 (-0.98 pp)." },
+        { name: "Construction",               short: "Construction",         rNow: 3.98, octSA: 4.5,  id: "JTU2300HIR",   saId: "JTS2300HIR",   years: [6.82,6.48,6.71,6.66,6.69,6.02,5.44,5.27,5.30,6.02,6.38,5.92,5.60,5.04,5.13,5.03,5.52,5.18,5.53,5.73,4.88,4.76,4.62,4.19,4.02], note: "Lowest hires rate in JOLTS history—not from contraction, but from collapsed layoff-rehire churn as contractors hoard skilled trades at record employment (8.37M)." },
+        { name: "Trade, Transp. & Utilities", short: "Trade, Transp. & Ut.", rNow: 3.75, octSA: 3.7,  id: "JTU4000HIR",   saId: "JTS4000HIR",   years: [4.33,4.13,3.99,4.41,4.53,4.40,4.23,3.73,3.16,3.37,3.43,3.50,3.64,4.07,4.05,3.94,3.85,4.12,4.18,4.84,4.88,4.54,4.10,3.65,3.44], note: "Supported above 2009 by structural growth in warehousing and logistics (Transp., Warehousing & Utilities is +1.22 pp above 2009)." },
+        { name: "Other Services",             short: "Other Services",       rNow: 3.58, octSA: null, id: "JTU8100HIR",   saId: null,           years: [3.62,3.61,3.72,3.83,4.02,3.64,3.48,3.27,3.27,3.06,3.51,3.43,3.45,3.33,3.71,3.38,3.88,3.72,3.70,4.87,4.23,3.95,3.66,3.73,3.38], note: "Personal services, repair/maintenance, and associations. Modestly above 2009 (+0.31 pp) and very close to its 25-year historical average." },
+        { name: "Mining & Logging",           short: "Mining & Logging",     rNow: 3.45, octSA: null, id: "JTU110099HIR", saId: null,           years: [3.82,3.27,3.68,3.81,3.86,3.82,3.87,4.15,2.45,3.43,3.58,3.73,3.49,3.68,3.11,3.68,4.60,5.13,3.48,2.76,3.40,3.82,3.82,3.02,3.12], note: "Highly cyclical commodity sector. Well above the 2009 oil-crash trough (+1.00 pp) and virtually in line with 2019 (3.48%)." },
+        { name: "Total Nonfarm",              short: "Total Nonfarm",        rNow: 3.32, octSA: 3.4,  id: "JTUHIR",       saId: "JTSHIR",       benchmark: true, years: [3.93,3.71,3.64,3.83,3.96,3.97,3.86,3.42,2.97,3.15,3.27,3.31,3.36,3.54,3.68,3.68,3.73,3.84,3.88,4.28,4.34,4.20,3.77,3.40,3.31], note: "Headline US benchmark. Above the 2009 recession trough (+0.35 pp), but 0.56 pp below 2019 and 1.02 pp below the 2021 peak—classic low-hire, low-fire labor market." },
+        { name: "Information",                short: "Information",          rNow: 2.88, octSA: null, id: "JTU5100HIR",   saId: null,           years: [3.29,2.64,2.65,2.52,2.83,3.07,2.71,2.18,2.20,2.14,2.32,2.43,2.91,3.04,2.98,2.92,3.02,3.18,3.31,3.02,3.90,3.46,2.42,2.57,2.62], note: "Includes software publishing, telecom, media, and data processing. Rebounded from its 2023 tech-layoff trough (2.42%) but remains -0.43 pp below 2019 and -1.02 pp below 2021." },
+        { name: "Education & Health",         short: "Educ. & Health",       rNow: 2.80, octSA: 2.7,  id: "JTU6000HIR",   saId: "JTS6000HIR",   years: [3.28,2.96,2.90,2.85,2.94,2.95,2.93,2.84,2.60,2.49,2.42,2.53,2.58,2.71,2.83,2.82,2.88,2.99,2.98,3.36,3.28,3.52,3.53,3.22,2.98], note: "Acyclical hiring anchor. Moderated from the post-COVID healthcare staffing surge (3.53% in 2023) back toward its long-run 2.8–3.0% range." },
+        { name: "Manufacturing",              short: "Manufacturing",        rNow: 2.43, octSA: 2.5,  id: "JTU3000HIR",   saId: "JTS3000HIR",   years: [2.44,2.57,2.45,2.68,2.68,2.66,2.72,2.25,1.95,2.28,2.22,2.12,2.05,2.15,2.18,2.25,2.68,2.88,2.62,3.31,3.61,3.57,3.04,2.58,2.36], note: "Significantly healthier than 2009 (+0.48 pp), when factory hiring collapsed, though cooled by over a percentage point from 2021–2022." },
+        { name: "Financial Activities",       short: "Financial Activities", rNow: 1.93, octSA: null, id: "JTU510099HIR", saId: null,           years: [2.90,2.69,2.61,2.86,2.83,3.05,2.98,2.60,2.10,2.21,2.06,2.37,2.55,2.41,2.43,2.42,2.49,2.43,2.52,2.54,2.60,2.68,2.18,2.17,2.27], note: "One of only two major sectors hiring at a slower rate than in 2009 (-0.17 pp)—dragged down heavily by frozen Real Estate & Rental turnover under higher interest rates." },
+        { name: "Government",                 short: "Government",           rNow: 1.39, octSA: 1.4,  id: "JTU9000HIR",   saId: "JTS9000HIR",   years: [1.63,1.54,1.38,1.48,1.52,1.66,1.68,1.33,1.24,1.45,1.18,1.36,1.32,1.38,1.55,1.62,1.53,1.62,1.62,1.59,1.71,1.82,1.72,1.57,1.38], note: "Lowest baseline turnover in the economy. Modest State & Local hiring (+0.23 pp vs 2009) offsets a sharp contraction in Federal Government hiring (-0.31 pp vs 2009)." },
+      ],
+      sub: [
+        { name: "Accommodation & Food",       short: "Accomm. & Food",       rNow: 5.65, octSA: 5.9,  id: "JTU7200HIR",   saId: "JTS7200HIR",   years: [7.31,6.59,6.56,6.92,7.00,7.12,6.85,6.00,4.92,4.90,5.17,5.33,5.48,5.82,6.28,6.41,6.17,6.32,6.74,9.07,8.46,7.47,6.51,5.45,5.51], note: "Restaurants and hotels. Still +0.73 pp above 2009 but well below pre-COVID 2019 (6.74%) as hospitality quits normalized." },
+        { name: "Arts, Ent. & Recreation",    short: "Arts, Ent. & Rec.",    rNow: 5.64, octSA: 5.8,  id: "JTU7100HIR",   saId: "JTS7100HIR",   years: [7.83,7.17,7.82,7.67,7.64,7.02,7.08,6.48,5.15,5.79,6.42,6.85,6.57,7.01,7.11,7.01,7.22,7.65,6.82,8.07,8.30,7.23,6.67,6.28,6.29], note: "Seasonal venues, sports, and live entertainment. Above 2009 (+0.49 pp) but more than a full point below 2019 and its 25-year average." },
+        { name: "Retail Trade",               short: "Retail Trade",         rNow: 4.12, octSA: 3.9,  id: "JTU4400HIR",   saId: "JTS4400HIR",   years: [5.40,4.98,4.82,5.24,5.38,5.28,5.13,4.48,3.72,3.95,4.01,4.02,4.37,4.82,4.84,4.62,4.48,4.78,4.81,5.56,5.58,5.01,4.53,3.97,3.75], note: "Above 2009 (+0.40 pp) and ticking up slightly from 2025, though structurally lower than the 4.8%+ norm of 2014–2019." },
+        { name: "Transp., Warehousing & Ut.", short: "Transp. & Wareh.",     rNow: 4.04, octSA: null, id: "JTU480099HIR", saId: null,           years: [3.02,3.01,2.91,3.52,3.86,3.55,3.02,2.89,2.82,2.89,2.88,3.24,3.17,3.56,3.55,3.61,3.63,4.04,4.15,5.14,4.78,4.73,4.33,4.07,3.83], note: "Biggest gainer vs 2009 (+1.22 pp) and one of the few sectors still above its 25-year average, reflecting e-commerce fulfillment churn." },
+        { name: "Health Care & Social Asst.", short: "Health Care",          rNow: 2.88, octSA: 2.7,  id: "JTU6200HIR",   saId: "JTS6200HIR",   years: [3.37,3.07,2.93,2.90,3.02,3.00,2.97,2.86,2.63,2.48,2.39,2.56,2.59,2.71,2.89,2.87,2.93,3.09,3.04,3.48,3.36,3.68,3.68,3.36,3.12], note: "Steady hiring pace slightly above 2009 (+0.25 pp) and just shy of 2019 (3.04%) after cooling from the 2022–2023 post-pandemic catch-up." },
+        { name: "Nondurable Goods Mfg.",      short: "Nondurable Mfg.",      rNow: 2.71, octSA: 2.5,  id: "JTU3400HIR",   saId: "JTS3400HIR",   years: [3.02,2.84,2.55,2.66,2.66,2.94,3.10,2.57,2.45,2.56,2.44,2.28,2.21,2.39,2.44,2.57,3.10,3.31,3.10,3.77,4.26,4.27,3.82,3.02,2.63], note: "Food, chemicals, pharma, and consumer staples manufacturing. Above 2009 (+0.26 pp) and near its long-run average." },
+        { name: "Wholesale Trade",            short: "Wholesale Trade",      rNow: 2.52, octSA: null, id: "JTU4200HIR",   saId: null,           years: [2.62,2.78,2.60,3.01,2.87,2.82,2.91,2.43,2.02,2.17,2.35,2.38,2.12,2.50,2.38,2.36,2.37,2.51,2.52,2.69,3.10,3.06,2.66,2.32,2.24], note: "Matches 2019 exactly (2.52%) and sits +0.50 pp above 2009." },
+        { name: "Private Educational Svcs.",  short: "Private Education",    rNow: 2.38, octSA: null, id: "JTU6100HIR",   saId: null,           years: [2.85,2.40,2.67,2.52,2.63,2.72,2.75,2.73,2.50,2.50,2.66,2.47,2.55,2.65,2.68,2.65,2.61,2.63,2.62,2.78,2.94,2.66,2.66,2.48,2.25], note: "Private universities, K–12, and training institutions. Below every baseline including 2009 (-0.12 pp)." },
+        { name: "Real Estate & Rental",       short: "Real Estate",          rNow: 2.37, octSA: null, id: "JTU5300HIR",   saId: null,           years: [3.59,3.60,3.93,4.23,4.02,4.24,3.84,3.48,3.26,2.93,3.03,3.36,3.49,3.16,3.12,3.13,3.32,3.18,3.49,3.74,3.38,3.50,3.09,2.85,2.64], note: "Lowest hiring pace in the 25-year series (-0.89 pp vs 2009, -1.12 pp vs 2019) amid muted real estate transaction volumes." },
+        { name: "Durable Goods Mfg.",         short: "Durable Mfg.",         rNow: 2.25, octSA: 2.5,  id: "JTU3200HIR",   saId: "JTS3200HIR",   years: [2.15,2.41,2.40,2.73,2.69,2.52,2.49,2.04,1.66,2.11,2.05,2.03,1.98,2.01,2.02,2.08,2.42,2.64,2.37,3.02,3.20,3.17,2.58,2.33,2.20], note: "Aerospace, machinery, autos, electronics. Well above 2009 (+0.59 pp) and close to 2019 (2.37%)." },
+        { name: "Finance & Insurance",        short: "Finance & Insurance",  rNow: 1.75, octSA: null, id: "JTU5200HIR",   saId: null,           years: [2.66,2.41,2.18,2.40,2.40,2.62,2.68,2.28,1.72,1.97,1.74,2.05,2.22,2.17,2.20,2.17,2.20,2.13,2.18,2.14,2.32,2.38,1.85,1.92,2.13], note: "Basically tied with 2009 (+0.03 pp) and noticeably below 2019 (-0.43 pp), reflecting cautious hiring across banking and insurance." },
+        { name: "State & Local Government",   short: "State & Local Gov.",   rNow: 1.45, octSA: 1.5,  id: "JTU9200HIR",   saId: "JTS9200HIR",   years: [1.68,1.53,1.41,1.51,1.54,1.63,1.60,1.38,1.22,1.23,1.22,1.41,1.38,1.42,1.59,1.65,1.58,1.67,1.66,1.44,1.72,1.90,1.76,1.65,1.47], note: "Public schools, municipalities, and state agencies. Above 2009 (+0.23 pp) when state budgets were under severe fiscal strain." },
+        { name: "Federal Government",         short: "Federal Gov.",         rNow: 1.05, octSA: null, id: "JTU9100HIR",   saId: null,           years: [1.32,1.63,1.29,1.39,1.45,1.88,2.25,0.99,1.36,2.76,0.90,1.00,0.90,1.02,1.25,1.24,1.13,1.25,1.47,2.47,1.50,1.46,1.53,1.18,0.91], note: "Well below 2009 (-0.31 pp) and 2019 (-0.42 pp) following federal hiring freezes and workforce reductions." },
+      ]
+    };
+
+    let baseline = "2009";
+    let mode = "diff";
+    let scope = "major";
+    let activeItem = DATA.major[1];
+
+    const baseBtns = Array.from(document.querySelectorAll("#baseline-group button"));
+    const btnDiff  = document.getElementById("btn-diff");
+    const btnRates = document.getElementById("btn-rates");
+    const btnMajor = document.getElementById("btn-major");
+    const btnSub   = document.getElementById("btn-sub");
+    const axisEl   = document.getElementById("axis-header");
+    const chartEl  = document.getElementById("chart");
+    const kpiEl    = document.getElementById("kpi-strip");
+
+    const trendTitle    = document.getElementById("trend-title");
+    const trendFredLink = document.getElementById("trend-fred-link");
+    const trendStats    = document.getElementById("trend-stats");
+    const trendSvgWrap  = document.getElementById("trend-svg-wrap");
+    const trendLegend   = document.getElementById("trend-legend");
+    const trendNote     = document.getElementById("trend-note");
+
+    // Theme toggle synced with boquin.xyz homepage
+    const themeToggle = document.getElementById("themeToggle");
+    const themeIcon   = document.getElementById("themeIcon");
+    function syncThemeIcon() {
+      const dark = document.documentElement.classList.contains("dark") || document.documentElement.getAttribute("data-theme") === "dark";
+      themeIcon.textContent = dark ? "☀" : "☾";
+    }
+    themeToggle.addEventListener("click", () => {
+      const isDark = document.documentElement.classList.toggle("dark");
+      document.documentElement.setAttribute("data-theme", isDark ? "dark" : "light");
+      try { localStorage.setItem("boquin-theme", isDark ? "dark" : "light"); } catch (e) {}
+      syncThemeIcon();
+    });
+    syncThemeIcon();
+
+    function setBtnState(btn, active) {
+      btn.className = active
+        ? "px-2.5 py-1 rounded-md text-xs font-medium bg-[var(--primary)] text-[var(--primary-fg)] transition cursor-pointer"
+        : "px-2.5 py-1 rounded-md text-xs font-medium text-[var(--muted)] hover:text-[var(--fg)] transition cursor-pointer";
+    }
+
+    function refVal(d) {
+      if (baseline === "avg") {
+        return d.years.reduce((sum, v) => sum + v, 0) / d.years.length;
+      }
+      return d.years[Number(baseline) - START_YEAR];
+    }
+
+    function diffPP(d) {
+      return d.rNow - refVal(d);
+    }
+
+    function fmtSign(v) {
+      return (v >= 0 ? "+" : "") + v.toFixed(2) + " pp";
+    }
+
+    function renderKPIs() {
+      const bMeta = BASELINES[baseline];
+      const total = DATA.major.find(d => d.benchmark);
+      const pbs   = DATA.major.find(d => d.highlight);
+      const sectorsOnly = DATA[scope].filter(d => !d.benchmark);
+      const belowCount = sectorsOnly.filter(d => diffPP(d) < 0).length;
+      const worst = [...sectorsOnly].sort((a, b) => diffPP(a) - diffPP(b))[0];
+
+      const cards = [
+        {
+          label: "Total Nonfarm",
+          val: total.rNow.toFixed(2) + "%",
+          sub: fmtSign(diffPP(total)) + " vs " + bMeta.label,
+          cls: diffPP(total) < 0 ? "text-[var(--neg)]" : "text-[var(--pos)]",
+        },
+        {
+          label: "Prof. & Bus. Services",
+          val: pbs.rNow.toFixed(2) + "%",
+          sub: fmtSign(diffPP(pbs)) + " vs " + bMeta.label,
+          cls: diffPP(pbs) < 0 ? "text-[var(--neg)]" : "text-[var(--pos)]",
+        },
+        {
+          label: `Below ${bMeta.label}`,
+          val: `${belowCount} of ${sectorsOnly.length}`,
+          sub: scope === "major" ? "major supersectors" : "detailed subsectors",
+          cls: "text-[var(--muted)]",
+        },
+        {
+          label: `Lowest vs ${bMeta.short}`,
+          val: worst.short,
+          sub: fmtSign(diffPP(worst)) + ` (${worst.rNow.toFixed(1)}% vs ${refVal(worst).toFixed(1)}%)`,
+          cls: diffPP(worst) < 0 ? "text-[var(--neg)]" : "text-[var(--pos)]",
+        },
+      ];
+
+      kpiEl.innerHTML = cards.map(c => `
+        <div class="rounded-xl bg-[var(--card)] border border-[var(--border)] px-3.5 py-3">
+          <div class="text-xs text-[var(--muted)] font-medium truncate">${c.label}</div>
+          <div class="text-lg sm:text-xl font-bold font-mono tabular-nums tracking-tight mt-0.5 truncate">${c.val}</div>
+          <div class="text-xs font-mono tabular-nums mt-0.5 ${c.cls} truncate">${c.sub}</div>
+        </div>
+      `).join("");
+    }
+
+    function renderTrend(d) {
+      activeItem = d;
+      const bMeta = BASELINES[baseline];
+      const rRef = refVal(d);
+      const diff = diffPP(d);
+      const colorCls = diff < 0 ? "text-[var(--neg)]" : "text-[var(--pos)]";
+      const fredId = d.saId || d.id;
+
+      trendTitle.textContent = d.name;
+      trendFredLink.textContent = fredId + " ↗";
+      trendFredLink.href = "https://fred.stlouisfed.org/series/" + fredId;
+      trendNote.textContent = d.note || "";
+
+      const allVals = [...d.years, d.rNow];
+      const minVal = Math.min(...allVals);
+      const maxVal = Math.max(...allVals);
+      const minYr = allVals.indexOf(minVal) + START_YEAR;
+      const maxYr = allVals.indexOf(maxVal) + START_YEAR;
+
+      trendStats.innerHTML = `
+        <div class="rounded-lg bg-[var(--bg)] border border-[var(--border)] px-2.5 py-2">
+          <div class="text-[var(--muted)]">Now (12m avg)</div>
+          <div class="font-mono tabular-nums font-bold text-sm mt-0.5">${d.rNow.toFixed(2)}%</div>
+          <div class="font-mono text-[var(--muted)]">${d.octSA !== null ? "Oct SA: " + d.octSA.toFixed(1) + "%" : "NSA series"}</div>
+        </div>
+        <div class="rounded-lg bg-[var(--bg)] border border-[var(--border)] px-2.5 py-2">
+          <div class="text-[var(--muted)]">vs ${bMeta.label}</div>
+          <div class="font-mono tabular-nums font-bold text-sm mt-0.5 ${colorCls}">${fmtSign(diff)}</div>
+          <div class="font-mono text-[var(--muted)]">Ref: ${rRef.toFixed(2)}%</div>
+        </div>
+        <div class="rounded-lg bg-[var(--bg)] border border-[var(--border)] px-2.5 py-2">
+          <div class="text-[var(--muted)]">25Y Range</div>
+          <div class="font-mono tabular-nums font-bold text-sm mt-0.5">${minVal.toFixed(1)}–${maxVal.toFixed(1)}%</div>
+          <div class="font-mono text-[var(--muted)]">'${String(minYr).slice(2)} low · '${String(maxYr).slice(2)} hi</div>
+        </div>
+      `;
+
+      // Build clean responsive SVG line chart (2001–2026)
+      const W = 440, H = 205;
+      const pad = { top: 14, right: 16, bottom: 24, left: 36 };
+      const cw = W - pad.left - pad.right;
+      const ch = H - pad.top - pad.bottom;
+
+      const yMin = Math.max(0, Math.floor((minVal - 0.4) * 2) / 2);
+      const yMax = Math.ceil((maxVal + 0.4) * 2) / 2;
+      const ySpan = Math.max(1, yMax - yMin);
+
+      const xScale = (yr) => pad.left + ((yr - START_YEAR) / 25) * cw;
+      const yScale = (v)  => pad.top + ch - ((v - yMin) / ySpan) * ch;
+
+      // Recession bands (2001, 2008-09, 2020)
+      const recessions = [
+        [2001.17, 2001.85],
+        [2007.92, 2009.45],
+        [2020.10, 2020.35],
+      ];
+      const recSvg = recessions.map(([a, b]) => {
+        const x1 = xScale(a), x2 = xScale(b);
+        return `<rect x="${x1.toFixed(1)}" y="${pad.top}" width="${Math.max(3, x2 - x1).toFixed(1)}" height="${ch}" fill="var(--recession)" />`;
+      }).join("");
+
+      // Y gridlines (4 ticks)
+      const ticks = 4;
+      let gridSvg = "";
+      for (let i = 0; i <= ticks; i++) {
+        const val = yMin + (ySpan * i) / ticks;
+        const y = yScale(val);
+        gridSvg += `
+          <line x1="${pad.left}" y1="${y.toFixed(1)}" x2="${W - pad.right}" y2="${y.toFixed(1)}" stroke="var(--border)" stroke-width="1" />
+          <text x="${pad.left - 6}" y="${(y + 4).toFixed(1)}" text-anchor="end" fill="var(--muted)" font-size="11" font-family="ui-monospace, monospace">${val.toFixed(1)}</text>
+        `;
+      }
+
+      // X axis labels
+      const xTicks = [2001, 2005, 2009, 2014, 2019, 2026];
+      const xAxisSvg = xTicks.map(yr => `
+        <text x="${xScale(yr).toFixed(1)}" y="${H - 6}" text-anchor="middle" fill="var(--muted)" font-size="11" font-family="ui-monospace, monospace">${yr === 2026 ? "'26" : yr}</text>
+      `).join("");
+
+      // Line path (2001..2025 + 2026 trailing 12m)
+      const pts = allVals.map((v, idx) => [xScale(START_YEAR + idx), yScale(v)]);
+      const pathD = pts.map((p, i) => `${i === 0 ? "M" : "L"}${p[0].toFixed(1)},${p[1].toFixed(1)}`).join(" ");
+
+      // Baseline dashed horizontal line
+      const yRef = yScale(rRef);
+      const refLineSvg = `
+        <line x1="${pad.left}" y1="${yRef.toFixed(1)}" x2="${W - pad.right}" y2="${yRef.toFixed(1)}"
+              stroke="var(--muted)" stroke-width="1.25" stroke-dasharray="4 3" />
+      `;
+
+      // Highlight dot for baseline year (if single year) + latest 2026 point
+      let refDotSvg = "";
+      if (baseline !== "avg") {
+        const yrNum = Number(baseline);
+        refDotSvg = `<circle cx="${xScale(yrNum).toFixed(1)}" cy="${yScale(rRef).toFixed(1)}" r="3.5" fill="var(--bg)" stroke="var(--muted)" stroke-width="2" />`;
+      }
+      const lastPt = pts[pts.length - 1];
+      const lastColor = diff < 0 ? "var(--neg)" : "var(--pos)";
+      const lastDotSvg = `<circle cx="${lastPt[0].toFixed(1)}" cy="${lastPt[1].toFixed(1)}" r="4" fill="${lastColor}" stroke="var(--bg)" stroke-width="1.5" />`;
+
+      trendSvgWrap.innerHTML = `
+        <svg viewBox="0 0 ${W} ${H}" class="w-full h-auto block" role="img" aria-label="${d.name} hires rate 2001 to 2026">
+          ${recSvg}
+          ${gridSvg}
+          ${refLineSvg}
+          <path d="${pathD}" fill="none" stroke="var(--primary)" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" />
+          ${refDotSvg}
+          ${lastDotSvg}
+          ${xAxisSvg}
+        </svg>
+      `;
+
+      trendLegend.innerHTML = `
+        <span class="inline-flex items-center gap-1.5"><span class="w-3 h-0.5 bg-[var(--primary)] inline-block"></span>Annual avg (%)</span>
+        <span class="inline-flex items-center gap-1.5"><span class="w-3 border-t border-dashed border-[var(--muted)] inline-block"></span>${bMeta.label} (${rRef.toFixed(2)}%)</span>
+        <span class="inline-flex items-center gap-1.5"><span class="w-2.5 h-2.5 rounded-sm inline-block" style="background:var(--recession)"></span>Recession</span>
+      `;
+    }
+
+    function render() {
+      baseBtns.forEach((b) => setBtnState(b, b.dataset.base === baseline));
+      setBtnState(btnDiff,  mode === "diff");
+      setBtnState(btnRates, mode === "rates");
+      setBtnState(btnMajor, scope === "major");
+      setBtnState(btnSub,   scope === "sub");
+
+      const base = DATA[scope];
+      const items = [...base].sort((a, b) =>
+        mode === "rates"
+          ? b.rNow - a.rNow
+          : diffPP(b) - diffPP(a)
+      );
+
+      if (!items.includes(activeItem)) {
+        activeItem = scope === "major" ? DATA.major[1] : DATA.sub[0];
+      }
+
+      const maxAbsDiffRaw = Math.max(...items.map(d => Math.abs(diffPP(d))));
+      const maxAbsDiff = Math.max(1.5, Math.ceil(maxAbsDiffRaw * 2) / 2);
+      const maxRateRaw = Math.max(...items.map(d => Math.max(d.rNow, refVal(d))));
+      const maxRate = Math.max(6, Math.ceil(maxRateRaw));
+      const bMeta = BASELINES[baseline];
+
+      if (mode === "diff") {
+        axisEl.innerHTML = `
+          <div class="w-[132px] sm:w-[186px] shrink-0 truncate font-medium">Now vs ${bMeta.desc}</div>
+          <div class="flex-1 min-w-0 flex items-center justify-between font-mono tabular-nums">
+            <span>-${maxAbsDiff.toFixed(1)}</span>
+            <span>0 pp</span>
+            <span>+${maxAbsDiff.toFixed(1)}</span>
+          </div>
+          <div class="w-[70px] sm:w-[78px] shrink-0 text-right font-medium">Diff</div>
+        `;
+      } else {
+        axisEl.innerHTML = `
+          <div class="w-[132px] sm:w-[186px] shrink-0 flex items-center gap-2.5">
+            <span class="inline-flex items-center gap-1"><span class="w-2.5 h-2 rounded-sm bg-[var(--accent-bar)] inline-block"></span>Now</span>
+            <span class="inline-flex items-center gap-1"><span class="w-2.5 h-2 rounded-sm bg-[var(--muted)] opacity-45 inline-block"></span>${bMeta.short}</span>
+          </div>
+          <div class="flex-1 min-w-0 flex items-center justify-between font-mono tabular-nums">
+            <span>0%</span>
+            <span>${(maxRate / 2).toFixed(0)}%</span>
+            <span>${maxRate}%</span>
+          </div>
+          <div class="w-[84px] sm:w-[96px] shrink-0 text-right font-mono">Now / ${bMeta.short}</div>
+        `;
+      }
+
+      chartEl.innerHTML = "";
+      items.forEach((d) => {
+        const row = document.createElement("button");
+        row.type = "button";
+        const isSelected = d === activeItem;
+        const isKeyRow = d.highlight || d.benchmark;
+        const rowCls = isSelected
+          ? "bg-[var(--bg)] border-l-2 border-[var(--primary)] shadow-sm"
+          : d.benchmark
+            ? "bg-[var(--bg)]/50 border-l-2 border-[var(--muted)] hover:bg-[var(--bg)]"
+            : "border-l-2 border-transparent hover:bg-[var(--bg)]/80";
+
+        row.className = `w-full text-left flex items-center gap-2 px-2 py-1.5 rounded-r-md transition cursor-pointer ${rowCls}`;
+
+        const rRef = refVal(d);
+        const diff = diffPP(d);
+        let barsHtml = "";
+        let valueHtml = "";
+
+        if (mode === "rates") {
+          const wNow = Math.min(100, (d.rNow / maxRate) * 100);
+          const wRef = Math.min(100, (rRef / maxRate) * 100);
+          const below = d.rNow < rRef;
+          barsHtml = `
+            <div class="flex-1 min-w-0 flex flex-col gap-[3px]">
+              <div class="w-full h-[8px] rounded-r bg-[var(--border)]/60 overflow-hidden">
+                <div class="h-full rounded-r ${below ? "bg-[var(--neg)]" : "bg-[var(--accent-bar)]"}" style="width:${wNow.toFixed(1)}%"></div>
+              </div>
+              <div class="w-full h-[6px] rounded-r bg-[var(--border)]/40 overflow-hidden">
+                <div class="h-full rounded-r bg-[var(--muted)] opacity-45" style="width:${wRef.toFixed(1)}%"></div>
+              </div>
+            </div>
+          `;
+          valueHtml = `
+            <div class="w-[84px] sm:w-[96px] shrink-0 text-right font-mono text-xs tabular-nums leading-none flex items-baseline justify-end gap-1">
+              <span class="font-semibold ${below ? "text-[var(--neg)]" : "text-[var(--fg)]"}">${d.rNow.toFixed(1)}%</span>
+              <span class="text-[var(--muted)]">/ ${rRef.toFixed(1)}</span>
+            </div>
+          `;
+        } else {
+          const zeroPos = 50;
+          const isNeg = diff < 0;
+          const barWidth = Math.min(50, (Math.abs(diff) / maxAbsDiff) * 50);
+          const barLeft = isNeg ? zeroPos - barWidth : zeroPos;
+
+          barsHtml = `
+            <div class="flex-1 min-w-0 relative h-[14px] flex items-center">
+              <div class="absolute top-0 bottom-0 w-px bg-[var(--border)]" style="left:${zeroPos}%"></div>
+              <div class="absolute h-[10px] ${isNeg ? "rounded-l bg-[var(--neg)]" : "rounded-r bg-[var(--pos)]"}" style="left:${barLeft.toFixed(1)}%; width:${Math.max(barWidth, 0.9).toFixed(1)}%"></div>
+            </div>
+          `;
+          const sign = diff >= 0 ? "+" : "";
+          valueHtml = `
+            <div class="w-[70px] sm:w-[78px] shrink-0 text-right font-mono text-xs tabular-nums font-semibold ${isNeg ? "text-[var(--neg)]" : "text-[var(--pos)]"}">
+              ${sign}${diff.toFixed(2)} pp
+            </div>
+          `;
+        }
+
+        row.innerHTML = `
+          <div class="w-[132px] sm:w-[186px] shrink-0 truncate text-xs ${isKeyRow || isSelected ? "font-semibold text-[var(--fg)]" : "text-[var(--fg)]"}">
+            <span class="sm:hidden">${d.short}</span>
+            <span class="hidden sm:inline">${d.name}</span>
+          </div>
+          ${barsHtml}
+          ${valueHtml}
+        `;
+
+        row.addEventListener("click", () => {
+          activeItem = d;
+          render();
+        });
+        row.addEventListener("mouseenter", () => renderTrend(d));
+        chartEl.appendChild(row);
+      });
+
+      renderKPIs();
+      renderTrend(activeItem);
+    }
+
+    baseBtns.forEach((b) => b.addEventListener("click", () => {
+      baseline = b.dataset.base;
+      render();
+    }));
+    btnDiff.addEventListener("click",  () => { mode = "diff";  render(); });
+    btnRates.addEventListener("click", () => { mode = "rates"; render(); });
+    btnMajor.addEventListener("click", () => { scope = "major"; render(); });
+    btnSub.addEventListener("click",   () => { scope = "sub";   render(); });
+
+    render();
+  </script>
+</body>
+</html>
