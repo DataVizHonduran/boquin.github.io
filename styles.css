@@ -305,9 +305,8 @@ a {
     color: var(--subtle);
     margin-bottom: 8px;
     display: flex;
-    align-items: center;
-    gap: 10px;
-    flex-wrap: wrap;
+    align-items: flex-start;
+    gap: 8px;
 }
 
 .live-dot {
@@ -316,6 +315,8 @@ a {
     border-radius: 50%;
     background: var(--signal);
     display: inline-block;
+    flex-shrink: 0;
+    margin-top: 5px;
     box-shadow: 0 0 0 3px var(--signal-bg);
 }
 
