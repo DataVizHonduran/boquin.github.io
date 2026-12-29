@@ -1,34 +1,36 @@
 # 🇪🇺 ECB & Eurozone Central Bank Monitor — December 2026 (Month to Date)
 
-**Coverage Period:** Month to date: December 2026 (16 articles) | **Institutions:** ECB, DBB, BDF, BDI, BDE, DNB, CBI
+**Coverage Period:** Month to date: December 2026 (17 articles) | **Institutions:** ECB, DBB, BDF, BDI, BDE, DNB, CBI
 
 ---
 
 ## 🔦 Today's Most Interesting Insights
 
-Here are the most analytically significant publications from the recent window, selected for their implications on monetary policy transmission, fiscal sustainability, and structural growth.
+Here are the most analytically significant publications from the recent monitoring window, selected for their implications on monetary transmission, fiscal sustainability, and structural growth.
 
-1. **Can growth stabilize debt? A fiscal theory perspective [ECB]**
-This paper explores the critical $r > g$ dynamic, arguing that unfunded fiscal expansions can trigger debt instability when real rates exceed trend growth. It highlights the precarious balance between monetary tightening and fiscal sustainability, suggesting that growth-enhancing R&D is a primary lever to avoid fiscal dominance.
+1. **Deposit stickiness and market power (ECB):** This research reveals that banks with "sticky" deposits captured more market power during the 2022 tightening cycle, effectively insulating themselves from rate pass-through. This suggests that monetary policy transmission is uneven across the banking sector, potentially creating competitive distortions and pockets of inefficiency in how rates reach the real economy.
 
-2. **Financing gaps, investment, and monetary policy transmission [ECB]**
-By introducing a new financing-gap index, the ECB is quantifying how credit constraints are currently hindering investment across the euro area. This is vital for the investment team to monitor, as it indicates where monetary policy transmission is "leaking" and where credit tightening is most likely to stifle real GDP growth.
+2. **Can growth stabilize debt? A fiscal theory perspective (ECB):** The paper explores the critical $r > g$ dynamic, arguing that unfunded fiscal expansions can stimulate debt in a New Keynesian framework. This is vital for the Eurozone's outlook as it highlights the precarious balance between monetary tightening and fiscal sustainability for highly indebted member states.
 
-3. **AI at work: perceived productivity gains and expectations [ECB]**
-This study utilizes survey data to gauge the actual productivity impact of AI on the Eurozone workforce. Understanding whether AI delivers a genuine productivity frontier shift or merely replaces labor is essential for forecasting long-term potential growth and the resulting neutral rate ($r^*$).
+3. **Financing gaps, investment, and monetary policy transmission (ECB):** By introducing a new financing-gap index, the ECB is better quantifying how credit constraints hinder investment. This tool allows policymakers to identify whether a slowdown in investment is a result of high rates (intended) or structural financing gaps (a market failure), refining the calibration of future policy shifts.
 
-4. **Macro-prudential policy under asymmetric risks [ECB]**
-The use of a Bayesian structural quantile VAR allows policymakers to better assess "tail risks" and downside asymmetries in the financial system. This suggests the ECB is shifting toward a more granular, risk-managed approach to financial stability, which may lead to more targeted macro-prudential interventions.
+4. **AI at work: perceived productivity gains and expectations (ECB):** Using the Consumer Expectations Survey, this study tracks the real-time perception of AI-driven productivity. If these perceived gains translate into actual output growth, it could shift the "neutral rate" of interest higher and provide a cushion against the Eurozone's long-term demographic headwinds.
 
-5. **Different banks, different climate risk adjustments [DBB]**
-This research reveals heterogeneity in how German banks price transition risks into their lending weights. For the markets, this implies that "green" capital allocation is not uniform, potentially creating pockets of systemic vulnerability as lagging banks face sudden asset repricing.
+5. **Central bank losses and inflation: 350 years of evidence (DBB):** This historical analysis addresses the critical issue of central bank balance sheet losses resulting from the current high-rate environment. Understanding the long-term inflationary implications of these losses is essential for maintaining the credibility of the ECB's mandate and managing expectations around institutional independence.
 
-**Synthesis:** The research indicates a pivot toward understanding the "non-linear" risks of the current regime, specifically the intersection of high real rates, fiscal fragility, and the uneven adoption of AI. The overarching theme is a move toward more sophisticated, data-driven monitoring of transmission gaps and tail risks to prevent systemic instability.
+**Synthesis:** The collective research highlights a complex transition where monetary policy transmission is hampered by banking sector asymmetries and fiscal vulnerabilities. However, the potential for AI-driven productivity gains offers a structural counterbalance to these headwinds, provided the ECB can navigate the institutional risks of balance sheet losses.
 
 ---
 
 ## European Central Bank
-**Content Type:** Working Papers, Research Bulletin & Blog | **New:** 0 of 11
+**Content Type:** Working Papers, Research Bulletin & Blog | **New:** 0 of 12
+
+### (cached) [Deposit stickiness and market power: evidence from the ECB tightening cycle](https://www.ecb.europa.eu//pub/pdf/scpwps/ecb.wp3322~af2cd4e6cc.en.pdf)
+**Published:** 2026-12-29 | **Authors:** 
+
+The paper analyzes how banks with higher proportions of stable retail deposits maintained or increased market power during the ECB's 2022 interest rate hikes. It suggests that deposit stickiness allows certain banks to decouple their funding costs from market rates, creating a competitive advantage.
+
+**Tags:** monetary policy · interest rates · banking · eurozone · credit
 
 ### (cached) [Estimating nonlinear heterogeneous agent models with neural networks](https://www.ecb.europa.eu//pub/pdf/scpwps/ecb.wp3321~7942429a8d.en.pdf)
 **Published:** 2026-12-21 | **Authors:** 
@@ -149,5 +151,5 @@ The paper develops a statistical framework for simultaneous inference bands appl
 
 ## Cache Update Summary
 - Items added: 0
-- Already cached: 16
-- Total cache size: 16 items
+- Already cached: 17
+- Total cache size: 17 items
