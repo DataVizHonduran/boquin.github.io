@@ -1,29 +1,44 @@
 # 🇪🇺 ECB & Eurozone Central Bank Monitor — December 2026 (Month to Date)
 
-**Coverage Period:** Month to date: December 2026 (17 articles) | **Institutions:** ECB, DBB, BDF, BDI, BDE, DNB, CBI
+**Coverage Period:** Month to date: December 2026 (18 articles) | **Institutions:** ECB, DBB, BDF, BDI, BDE, DNB, CBI
 
 ---
 
 ## 🔦 Today's Most Interesting Insights
 
-Here are the most analytically significant publications from the recent monitoring window, selected for their implications on monetary transmission, fiscal sustainability, and structural growth.
+**To: Investment Committee**
+**From: Senior Eurozone Economist**
+**Date: December 30, 2026**
+**Subject: Analysis of Recent ECB/NCB Research Cycle**
 
-1. **Deposit stickiness and market power (ECB):** This research reveals that banks with "sticky" deposits captured more market power during the 2022 tightening cycle, effectively insulating themselves from rate pass-through. This suggests that monetary policy transmission is uneven across the banking sector, potentially creating competitive distortions and pockets of inefficiency in how rates reach the real economy.
+I have reviewed the latest research output from the Eurosystem. While much of the output is methodological, several papers provide critical insights into the transmission of monetary policy and the structural headwinds facing the bloc. Here are the most analytically significant publications for our positioning:
 
-2. **Can growth stabilize debt? A fiscal theory perspective (ECB):** The paper explores the critical $r > g$ dynamic, arguing that unfunded fiscal expansions can stimulate debt in a New Keynesian framework. This is vital for the Eurozone's outlook as it highlights the precarious balance between monetary tightening and fiscal sustainability for highly indebted member states.
+1. **Deposit Stickiness and Market Power (ECB):** This paper reveals that banks with "sticky" deposits captured significant market power during the tightening cycle, effectively insulating themselves from competition. For us, this suggests that the transmission of rate cuts to depositors will be slower and more uneven than the reverse, potentially sustaining bank margins longer than historical models predict.
 
-3. **Financing gaps, investment, and monetary policy transmission (ECB):** By introducing a new financing-gap index, the ECB is better quantifying how credit constraints hinder investment. This tool allows policymakers to identify whether a slowdown in investment is a result of high rates (intended) or structural financing gaps (a market failure), refining the calibration of future policy shifts.
+2. **Can Growth Stabilize Debt? A Fiscal Theory Perspective (ECB):** This study examines the $r > g$ regime (real rates exceeding growth), concluding that unfunded fiscal expansions in this environment can be counterproductive. It underscores a growing concern within the ECB that fiscal dominance is becoming a risk, signaling that the ECB may be less inclined to provide "fiscal space" via suppressed rates if growth remains stagnant.
 
-4. **AI at work: perceived productivity gains and expectations (ECB):** Using the Consumer Expectations Survey, this study tracks the real-time perception of AI-driven productivity. If these perceived gains translate into actual output growth, it could shift the "neutral rate" of interest higher and provide a cushion against the Eurozone's long-term demographic headwinds.
+3. **Financing Gaps and Monetary Policy Transmission (ECB):** By integrating SAFE survey data with market info, the ECB has created a new index to track credit bottlenecks. This is a vital tool for our team to monitor; a widening gap here would indicate that despite nominal rate cuts, the "real" economy is still starved of credit, suggesting a lagged or impaired recovery.
 
-5. **Central bank losses and inflation: 350 years of evidence (DBB):** This historical analysis addresses the critical issue of central bank balance sheet losses resulting from the current high-rate environment. Understanding the long-term inflationary implications of these losses is essential for maintaining the credibility of the ECB's mandate and managing expectations around institutional independence.
+4. **AI at Work: Perceived Productivity Gains (ECB):** Using consumer expectations data, the ECB is quantifying the perceived productivity boost from AI. If these perceptions translate into actual output gains, it provides the only viable path for the Eurozone to escape its low-growth trap without triggering an inflationary wage-price spiral.
 
-**Synthesis:** The collective research highlights a complex transition where monetary policy transmission is hampered by banking sector asymmetries and fiscal vulnerabilities. However, the potential for AI-driven productivity gains offers a structural counterbalance to these headwinds, provided the ECB can navigate the institutional risks of balance sheet losses.
+5. **Central Bank Losses and Inflation (DBB):** This historical analysis of 350 years of data addresses the current tension regarding NCB losses. It provides the intellectual framework for how the ECB manages its balance sheet deficits without compromising its inflation mandate, which is critical for our sovereign bond pricing and inflation expectations.
+
+6. **The Relevance of Observable Risk Factors for Bund Yields (DBB):** This paper refines the term structure of German Bunds by identifying key observable risk factors. For our fixed-income desk, this provides a more precise lens for pricing the "safe-haven" premium and predicting shifts in the Eurozone's benchmark curve.
+
+**Synthesis:**
+The research indicates a shift toward analyzing "friction-heavy" transmission, where bank market power and financing gaps hinder the efficacy of policy. Simultaneously, the focus on $r > g$ and AI productivity suggests the ECB is deeply concerned that structural stagnation is the primary threat to long-term debt sustainability.
 
 ---
 
 ## European Central Bank
-**Content Type:** Working Papers, Research Bulletin & Blog | **New:** 0 of 12
+**Content Type:** Working Papers, Research Bulletin & Blog | **New:** 0 of 13
+
+### (cached) [Ample reserves for whom? The role of foreign banks in U.S. Monetary policy implementation](https://www.ecb.europa.eu//pub/pdf/scpwps/ecb.wp3323~8759502048.en.pdf)
+**Published:** 2026-12-30 | **Authors:** 
+
+The paper analyzes how the reserve demands of foreign banks influence the Federal Reserve's balance-sheet normalization process. It identifies an asymmetry in reserve adjustments, suggesting that foreign banks' holdings can constrain the implementation of an ample-reserves framework.
+
+**Tags:** monetary policy · banking · interest rates · credit · financial stability
 
 ### (cached) [Deposit stickiness and market power: evidence from the ECB tightening cycle](https://www.ecb.europa.eu//pub/pdf/scpwps/ecb.wp3322~af2cd4e6cc.en.pdf)
 **Published:** 2026-12-29 | **Authors:** 
@@ -151,5 +166,5 @@ The paper develops a statistical framework for simultaneous inference bands appl
 
 ## Cache Update Summary
 - Items added: 0
-- Already cached: 17
-- Total cache size: 17 items
+- Already cached: 18
+- Total cache size: 18 items
