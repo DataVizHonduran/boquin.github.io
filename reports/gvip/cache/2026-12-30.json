@@ -1,0 +1,203 @@
+{
+  "date": "2026-12-30",
+  "holdings_as_of": "2026-12-30",
+  "holdings": [
+    {
+      "rank": 1,
+      "ticker": "TLN",
+      "name": "Talen Energy Corporation",
+      "weight": 2.42,
+      "shares": 28127
+    },
+    {
+      "rank": 2,
+      "ticker": "AVGO",
+      "name": "Broadcom Inc.",
+      "weight": 2.37,
+      "shares": 30349
+    },
+    {
+      "rank": 3,
+      "ticker": "APP",
+      "name": "AppLovin Corporation",
+      "weight": 2.35,
+      "shares": 24369
+    },
+    {
+      "rank": 4,
+      "ticker": "FTAI",
+      "name": "FTAI Aviation Ltd.",
+      "weight": 2.32,
+      "shares": 59586
+    },
+    {
+      "rank": 5,
+      "ticker": "META",
+      "name": "Meta Platforms, Inc.",
+      "weight": 2.28,
+      "shares": 16153
+    },
+    {
+      "rank": 6,
+      "ticker": "VST",
+      "name": "Vistra Corp.",
+      "weight": 2.23,
+      "shares": 77731
+    },
+    {
+      "rank": 7,
+      "ticker": "CVNA",
+      "name": "Carvana Co.",
+      "weight": 2.21,
+      "shares": 143025
+    },
+    {
+      "rank": 8,
+      "ticker": "SPCX",
+      "name": "Space Exploration Technologies Corp.",
+      "weight": 2.2,
+      "shares": 73655
+    },
+    {
+      "rank": 9,
+      "ticker": "APG",
+      "name": "APi Group Corporation",
+      "weight": 2.15,
+      "shares": 236665
+    },
+    {
+      "rank": 10,
+      "ticker": "RVMD",
+      "name": "Revolution Medicines, Inc.",
+      "weight": 2.12,
+      "shares": 60633
+    },
+    {
+      "rank": 11,
+      "ticker": "TDG",
+      "name": "TransDigm Group Incorporated",
+      "weight": 2.12,
+      "shares": 8407
+    },
+    {
+      "rank": 12,
+      "ticker": "SNOW",
+      "name": "Snowflake Inc.",
+      "weight": 2.11,
+      "shares": 36066
+    },
+    {
+      "rank": 13,
+      "ticker": "AMZN",
+      "name": "Amazon.com, Inc.",
+      "weight": 2.08,
+      "shares": 39253
+    },
+    {
+      "rank": 14,
+      "ticker": "INTC",
+      "name": "Intel Corporation",
+      "weight": 2.06,
+      "shares": 182396
+    },
+    {
+      "rank": 15,
+      "ticker": "V",
+      "name": "Visa Inc.",
+      "weight": 2.05,
+      "shares": 23725
+    },
+    {
+      "rank": 16,
+      "ticker": "APH",
+      "name": "Amphenol Corporation",
+      "weight": 2.05,
+      "shares": 134130
+    },
+    {
+      "rank": 17,
+      "ticker": "NU",
+      "name": "Nu Holdings Ltd.",
+      "weight": 2.04,
+      "shares": 797909
+    },
+    {
+      "rank": 18,
+      "ticker": "DHR",
+      "name": "Danaher Corporation",
+      "weight": 2.04,
+      "shares": 44006
+    },
+    {
+      "rank": 19,
+      "ticker": "MU",
+      "name": "Micron Technology, Inc.",
+      "weight": 2.03,
+      "shares": 14073
+    },
+    {
+      "rank": 20,
+      "ticker": "U",
+      "name": "Unity Software Inc.",
+      "weight": 2.03,
+      "shares": 195018
+    },
+    {
+      "rank": 21,
+      "ticker": "MELI",
+      "name": "MercadoLibre, Inc.",
+      "weight": 2.03,
+      "shares": 6921
+    },
+    {
+      "rank": 22,
+      "ticker": "COMP",
+      "name": "Compass, Inc.",
+      "weight": 2.02,
+      "shares": 994835
+    },
+    {
+      "rank": 23,
+      "ticker": "MA",
+      "name": "Mastercard Incorporated",
+      "weight": 2.02,
+      "shares": 15288
+    },
+    {
+      "rank": 24,
+      "ticker": "AER",
+      "name": "AerCap Holdings N.V.",
+      "weight": 2.01,
+      "shares": 58406
+    },
+    {
+      "rank": 25,
+      "ticker": "FWONK",
+      "name": "Formula One Group",
+      "weight": 2.0,
+      "shares": 92001
+    }
+  ],
+  "performance": {
+    "price": 155.51,
+    "aum": 520665728,
+    "ret_1m": 0.92,
+    "ret_3m": -8.79,
+    "ret_ytd": -0.44,
+    "ret_1y": null,
+    "week52_low": 138.73,
+    "week52_high": 192.13,
+    "avg_volume": 10704,
+    "as_of": "2026-12-30"
+  },
+  "sectors": {
+    "realestate": 2.09,
+    "consumer_cyclical": 8.31,
+    "technology": 29.46,
+    "communication_services": 12.03,
+    "financial_services": 15.92,
+    "utilities": 4.06,
+    "industrials": 14.23,
+    "healthcare": 13.9
+  }
+}
