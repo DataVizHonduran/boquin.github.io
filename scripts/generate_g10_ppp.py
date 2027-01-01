@@ -434,6 +434,7 @@ def run(pair: str, cache: dict) -> dict:
         pair=pair, slug=slug, label=label, current_fx=current_fx, current_ppp=current_ppp,
         misalignment=misalignment, half_life=half_life,
         half_life_unit="qtr" if PAIRS.get(pair, {}).get("freq") == "QS" else "mo",
+        last_date=res.index[-1],
         adj_misalignment=adj_misalignment, adj_year=adj_year,
     )
 
@@ -482,8 +483,13 @@ def run_cross(foreign: str, cache: dict) -> dict:
         pair=label, slug=slug, label=label, current_fx=current_fx, current_ppp=current_ppp,
         misalignment=misalignment, half_life=half_life,
         half_life_unit="qtr" if foreign in ("AUD", "NZD") else "mo",
+        last_date=m.index[-1],
         adj_misalignment=adj_misalignment, adj_year=adj_year,
     )
+
+
+def _data_through(ts: pd.Timestamp, unit: str) -> str:
+    return f"Q{ts.quarter} {ts.year}" if unit == "qtr" else ts.strftime("%b %Y")
 
 
 def _misalignment_table_rows(rows: list[dict]) -> str:
@@ -494,6 +500,7 @@ def _misalignment_table_rows(rows: list[dict]) -> str:
         adj_cell = f'{r["adj_misalignment"]:+.1f}% ({r["adj_year"]})' if r.get("adj_misalignment") is not None else "—"
         out.append(
             f'<tr><td><a class="pair-link" href="{r["slug"]}.html">{r["label"]}</a></td>'
+            f'<td class="num">{_data_through(r["last_date"], r["half_life_unit"])}</td>'
             f'<td class="num">{r["current_fx"]:.4f}</td><td class="num">{r["current_ppp"]:.4f}</td>'
             f'<td class="num misalign">{r["misalignment"]:+.1f}%</td><td class="num">{hl}</td>'
             f'<td class="num">{adj_cell}</td></tr>'
@@ -557,7 +564,7 @@ a.pair-link:hover{{text-decoration:underline}}
   <div class="card">
     <div class="card-title">Current Misalignment vs. PPP</div>
     <table>
-      <thead><tr><th>Pair</th><th class="num">Current Rate</th><th class="num">PPP-Implied</th><th class="num">Misalignment</th><th class="num">Half-Life</th><th class="num">Adj. Misalignment</th></tr></thead>
+      <thead><tr><th>Pair</th><th class="num">Data Through</th><th class="num">Current Rate</th><th class="num">PPP-Implied</th><th class="num">Misalignment</th><th class="num">Half-Life</th><th class="num">Adj. Misalignment</th></tr></thead>
       <tbody>
         {''.join(table_rows)}
       </tbody>
@@ -577,7 +584,7 @@ a.pair-link:hover{{text-decoration:underline}}
   <div class="card">
     <div class="card-title">JPY Crosses — Current Misalignment vs. PPP</div>
     <table>
-      <thead><tr><th>Pair</th><th class="num">Current Rate</th><th class="num">PPP-Implied</th><th class="num">Misalignment</th><th class="num">Half-Life</th><th class="num">Adj. Misalignment</th></tr></thead>
+      <thead><tr><th>Pair</th><th class="num">Data Through</th><th class="num">Current Rate</th><th class="num">PPP-Implied</th><th class="num">Misalignment</th><th class="num">Half-Life</th><th class="num">Adj. Misalignment</th></tr></thead>
       <tbody>
         {cross_table_rows}
       </tbody>
