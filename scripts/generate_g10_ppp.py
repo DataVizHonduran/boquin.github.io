@@ -13,8 +13,9 @@ a quote-direction normalization to market convention.
 
 Non-US CPI is sourced from OECD's live SDMX prices API (not FRED's stale "MEI"
 CPI mirrors). Filter pattern for the all-items index level:
-"{AREA}.{FREQ}.N.CPI.IX._T.N._Z" — Japan needs the newer COICOP2018 dataflow
-(its legacy COICOP99 series stopped in 2021-06); the rest use the legacy one.
+"{AREA}.{FREQ}.N.CPI.IX._T.N._Z" — Japan, Switzerland, Sweden and Norway need the
+newer COICOP2018 dataflow (their legacy COICOP99 series stopped in 2021-06 for
+Japan, 2025-12 for the others); the rest use the legacy one.
 
 Run from the repo root:
     python3 scripts/generate_g10_ppp.py
@@ -45,12 +46,12 @@ _COICOP2018_PRICES = "DSD_PRICES_COICOP2018@DF_PRICES_C2018_ALL"
 PAIRS = {
     "JPY": dict(fred_fx="EXJPUS", invert=True, oecd_area="JPN", oecd_flow=_COICOP2018_PRICES, freq="MS"),
     "GBP": dict(fred_fx="EXUSUK", invert=False, oecd_area="GBR", oecd_flow=_LEGACY_PRICES, freq="MS"),
-    "CHF": dict(fred_fx="EXSZUS", invert=True, oecd_area="CHE", oecd_flow=_LEGACY_PRICES, freq="MS"),
+    "CHF": dict(fred_fx="EXSZUS", invert=True, oecd_area="CHE", oecd_flow=_COICOP2018_PRICES, freq="MS"),
     "CAD": dict(fred_fx="EXCAUS", invert=True, oecd_area="CAN", oecd_flow=_LEGACY_PRICES, freq="MS"),
     "AUD": dict(fred_fx="DEXUSAL", invert=False, oecd_area="AUS", oecd_flow=_LEGACY_PRICES, freq="QS"),
     "NZD": dict(fred_fx="DEXUSNZ", invert=False, oecd_area="NZL", oecd_flow=_LEGACY_PRICES, freq="QS"),
-    "SEK": dict(fred_fx="EXSDUS", invert=True, oecd_area="SWE", oecd_flow=_LEGACY_PRICES, freq="MS"),
-    "NOK": dict(fred_fx="EXNOUS", invert=True, oecd_area="NOR", oecd_flow=_LEGACY_PRICES, freq="MS"),
+    "SEK": dict(fred_fx="EXSDUS", invert=True, oecd_area="SWE", oecd_flow=_COICOP2018_PRICES, freq="MS"),
+    "NOK": dict(fred_fx="EXNOUS", invert=True, oecd_area="NOR", oecd_flow=_COICOP2018_PRICES, freq="MS"),
 }
 ALL_PAIRS = ["EUR"] + list(PAIRS)
 
@@ -108,11 +109,14 @@ def oecd_cpi_level(area: str, dataflow: str, freq: str, start: str = "1990-01") 
     return df["OBS_VALUE"].astype(float).resample(freq).last()
 
 
-def eurostat_hicp_ea19(geo: str = "EA19", coicop: str = "CP00", unit: str = "I15", start: str = "1996") -> pd.Series:
-    """Eurostat HICP all-items index for the euro area, minimal JSON-stat parse."""
-    url = "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/prc_hicp_midx"
+def eurostat_hicp_ea19(geo: str = "EA19", coicop: str = "TOTAL", unit: str = "I15", start: str = "1996") -> pd.Series:
+    """Eurostat HICP all-items index for the euro area, minimal JSON-stat parse.
+
+    Uses prc_hicp_minr (ECOICOP v2); its predecessor prc_hicp_midx ended 2025-12.
+    """
+    url = "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/prc_hicp_minr"
     resp = requests.get(
-        url, params={"format": "JSON", "geo": geo, "coicop": coicop, "unit": unit, "sinceTimePeriod": start},
+        url, params={"format": "JSON", "geo": geo, "coicop18": coicop, "unit": unit, "sinceTimePeriod": start},
         timeout=30,
     )
     resp.raise_for_status()
@@ -233,7 +237,7 @@ def fetch_eur() -> pd.DataFrame:
     synthetic_eurusd = DEM_PER_EUR / exgeus
     fx = pd.concat([synthetic_eurusd[:EURO_LAUNCH].iloc[:-1], exuseu]).sort_index()
 
-    splice_month = "1996-01-01"
+    splice_month = "1996-12-01"  # first month of EA19 in prc_hicp_minr
     scale = ea_cpi_eurostat.loc[splice_month] / ea_cpi_oecd.loc[splice_month]
     foreign_cpi = pd.concat([ea_cpi_oecd[:splice_month].iloc[:-1] * scale, ea_cpi_eurostat]).sort_index()
 
