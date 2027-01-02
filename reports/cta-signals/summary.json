@@ -1,6 +1,6 @@
 {
   "fast": {
-    "generated_at": "2027-01-01T09:29:46.769447",
+    "generated_at": "2027-01-02T08:54:22.955844",
     "mode": "fast",
     "windows": "20/50/100",
     "currencies": 25,
@@ -7795,7 +7795,7 @@
     }
   },
   "slow": {
-    "generated_at": "2027-01-01T09:29:54.646288",
+    "generated_at": "2027-01-02T08:54:30.803174",
     "mode": "slow",
     "windows": "50/100/200",
     "currencies": 25,
